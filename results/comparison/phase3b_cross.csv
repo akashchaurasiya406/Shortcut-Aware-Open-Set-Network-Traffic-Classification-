@@ -1,0 +1,9 @@
+,,with other,with other,without other,without other
+,,Darknet->ours,ours->Darknet,Darknet->ours,ours->Darknet
+features,model,,,,
+cleaned (all 75),HistGB,0.526,0.005,0.526,0.393
+cleaned (all 75),RF,0.502,0.0,0.502,0.415
+cleaned - init window,HistGB,0.534,0.004,0.534,0.44
+cleaned - init window,RF,0.527,0.001,0.527,0.42
+invariant,HistGB,0.577,0.003,0.577,0.422
+invariant,RF,0.573,0.004,0.573,0.422

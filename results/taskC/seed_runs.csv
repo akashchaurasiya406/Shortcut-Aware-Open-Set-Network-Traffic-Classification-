@@ -1,0 +1,31 @@
+experiment,variant,features,seed,mean_recall,DNS,FTP,HTTPS,SSH,VPN
+ours->Darknet,with other,cleaned - init window,0,0.0002,0.0011,0.0,0.0,0.0,0.0
+ours->Darknet,with other,cleaned - init window,1,0.0015,0.0077,0.0,0.0,0.0,0.0
+ours->Darknet,with other,cleaned - init window,2,0.0,0.0,0.0,0.0,0.0,0.0
+ours->Darknet,with other,cleaned - init window,3,0.0004,0.0022,0.0,0.0,0.0,0.0
+ours->Darknet,with other,cleaned - init window,4,0.0,0.0,0.0,0.0,0.0,0.0
+ours->Darknet,with other,invariant,0,0.0027,0.0135,0.0,0.0,0.0,0.0
+ours->Darknet,with other,invariant,1,0.0028,0.0142,0.0,0.0,0.0,0.0
+ours->Darknet,with other,invariant,2,0.0027,0.0137,0.0,0.0,0.0,0.0
+ours->Darknet,with other,invariant,3,0.0027,0.0136,0.0,0.0,0.0,0.0
+ours->Darknet,with other,invariant,4,0.0027,0.0135,0.0,0.0,0.0,0.0
+unseen host,without other,cleaned - init window,0,0.9771,,0.9997,0.9593,0.9723,
+ours->Darknet,without other,cleaned - init window,0,0.3971,0.9999,0.0104,0.8108,0.1009,0.0635
+unseen host,without other,cleaned - init window,1,0.9584,,0.9877,0.9172,0.9702,
+ours->Darknet,without other,cleaned - init window,1,0.4522,1.0,0.2292,0.8765,0.1101,0.045
+unseen host,without other,cleaned - init window,2,0.9605,,1.0,0.9092,0.9723,
+ours->Darknet,without other,cleaned - init window,2,0.4054,0.9997,0.0,0.8394,0.1101,0.0778
+unseen host,without other,cleaned - init window,3,0.9777,,1.0,0.963,0.9702,
+ours->Darknet,without other,cleaned - init window,3,0.3977,1.0,0.0,0.9145,0.0459,0.0279
+unseen host,without other,cleaned - init window,4,0.9613,,1.0,0.9115,0.9723,
+ours->Darknet,without other,cleaned - init window,4,0.3959,0.9998,0.0,0.7808,0.1468,0.0524
+unseen host,without other,invariant,0,0.6469,,0.1583,0.8121,0.9702,
+ours->Darknet,without other,invariant,0,0.417,1.0,0.0,0.9058,0.1284,0.051
+unseen host,without other,invariant,1,0.9272,,0.9992,0.8121,0.9702,
+ours->Darknet,without other,invariant,1,0.4227,1.0,0.0208,0.9155,0.1376,0.0395
+unseen host,without other,invariant,2,0.9268,,0.999,0.8114,0.9702,
+ours->Darknet,without other,invariant,2,0.4221,0.9997,0.0208,0.7731,0.1284,0.1884
+unseen host,without other,invariant,3,0.9257,,0.9991,0.8078,0.9702,
+ours->Darknet,without other,invariant,3,0.4239,1.0,0.0,0.9369,0.1468,0.0359
+unseen host,without other,invariant,4,0.9265,,0.9986,0.8108,0.9702,
+ours->Darknet,without other,invariant,4,0.4238,1.0,0.0,0.9016,0.1376,0.0799

@@ -1,0 +1,70 @@
+235,213 flows, 75 candidate features
+
+A. Single-feature macro-F1 (chance ~0.17). Top 20:
+                   feature  macro_f1
+    Bwd Packet Length Mean  0.989322
+      Bwd Segment Size Avg  0.989322
+         Packet Length Max  0.981344
+     Fwd Packet Length Max  0.978433
+       Average Packet Size  0.973278
+        Packet Length Mean  0.973262
+    Fwd Packet Length Mean  0.969065
+      Fwd Segment Size Avg  0.969065
+         Bwd Header Length  0.967688
+         Packet Length Std  0.966152
+    Packet Length Variance  0.966152
+     Bwd Packet Length Max  0.964319
+         Fwd Act Data Pkts  0.957737
+Total Length of Bwd Packet  0.953279
+         Subflow Bwd Bytes  0.953279
+             Bwd Packets/s  0.944620
+       Subflow Bwd Packets  0.937718
+         Total Bwd packets  0.937718
+         Subflow Fwd Bytes  0.934403
+Total Length of Fwd Packet  0.934403
+
+Features with single-feature macro-F1 >= 0.80 (35): ['Bwd Packet Length Mean', 'Bwd Segment Size Avg', 'Packet Length Max', 'Fwd Packet Length Max', 'Average Packet Size', 'Packet Length Mean', 'Fwd Packet Length Mean', 'Fwd Segment Size Avg', 'Bwd Header Length', 'Packet Length Std', 'Packet Length Variance', 'Bwd Packet Length Max', 'Fwd Act Data Pkts', 'Total Length of Bwd Packet', 'Subflow Bwd Bytes', 'Bwd Packets/s', 'Subflow Bwd Packets', 'Total Bwd packets', 'Subflow Fwd Bytes', 'Total Length of Fwd Packet', 'Down/Up Ratio', 'Fwd IAT Total', 'Fwd IAT Mean', 'Flow Duration', 'Flow IAT Std', 'Flow IAT Mean', 'Flow Packets/s', 'Fwd IAT Std', 'Flow Bytes/s', 'Flow IAT Max', 'Fwd Packets/s', 'Fwd IAT Max', 'Fwd Header Length', 'Total Fwd Packet', 'Subflow Fwd Packets']
+
+B. Normalised mutual information between label and confounder (1 = label fully determined):
+  meta_host  NMI = 0.868
+  Dst Port   NMI = 0.872
+  meta_day   NMI = 0.819
+  meta_unit  NMI = 0.396
+
+Time unit is part of the capture:
+meta_unit      s     us
+Label                  
+DNS            0  61212
+FTP        39607   7643
+HTTPS      24507      0
+SSH        24564  21079
+VPN        56601      0
+
+FTP: unit by top source hosts
+meta_unit         s    us
+meta_host                
+127.0.0.1     39607     0
+192.168.0.22      0  7643
+
+SSH: unit by top source hosts
+meta_unit          s     us
+meta_host                  
+192.168.10.96  24105  21068
+192.168.0.22     459     11
+
+C. Can features identify the environment inside one class? (macro-F1 vs chance)
+class confounder  n_groups  chance_f1  macro_f1
+  DNS   meta_day         2      0.500    0.6053
+  FTP  meta_host         2      0.500    1.0000
+  FTP  meta_unit         2      0.500    1.0000
+HTTPS  meta_host        18      0.056    0.8078
+HTTPS   meta_day         3      0.333    0.8592
+  SSH  meta_host         2      0.500    0.9953
+  SSH   meta_day         3      0.333    0.8140
+  SSH  meta_unit         2      0.500    0.9998
+
+D. Random Forest, 70/30 random split:
+  raw, with ports+protocol            macro-F1 = 0.9998
+  raw, no IP/port/time                macro-F1 = 0.9997
+  clean, no IP/port/time              macro-F1 = 0.9997
+  clean, flagged features removed     macro-F1 = 0.9997

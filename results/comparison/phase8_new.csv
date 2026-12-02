@@ -1,0 +1,21 @@
+,,,with other,without other
+,,,new_recall,new_recall
+features,method,k,,
+cleaned (all 75),add_trees,10,0.335,0.38
+cleaned (all 75),add_trees,50,0.771,0.759
+cleaned (all 75),add_trees,100,0.792,0.777
+cleaned (all 75),prototype,10,0.635,0.695
+cleaned (all 75),prototype,50,0.695,0.755
+cleaned (all 75),prototype,100,0.69,0.747
+cleaned (all 75),retrain,10,0.825,0.834
+cleaned (all 75),retrain,50,0.983,0.981
+cleaned (all 75),retrain,100,0.989,0.985
+invariant,add_trees,10,0.281,0.395
+invariant,add_trees,50,0.751,0.571
+invariant,add_trees,100,0.771,0.583
+invariant,prototype,10,0.672,0.929
+invariant,prototype,50,0.744,0.754
+invariant,prototype,100,0.649,0.751
+invariant,retrain,10,0.856,0.829
+invariant,retrain,50,0.966,0.958
+invariant,retrain,100,0.978,0.977

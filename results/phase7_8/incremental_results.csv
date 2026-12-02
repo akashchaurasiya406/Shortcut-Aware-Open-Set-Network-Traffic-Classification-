@@ -1,0 +1,109 @@
+features,new_class,k,method,new_recall,old_mean_recall
+cleaned (all 75),DNS,10,retrain,0.9644,0.9988
+cleaned (all 75),DNS,10,add_trees,0.9644,0.9983
+cleaned (all 75),DNS,10,prototype,0.999,0.6481
+cleaned (all 75),DNS,50,retrain,0.999,0.9986
+cleaned (all 75),DNS,50,add_trees,0.9647,0.9994
+cleaned (all 75),DNS,50,prototype,0.999,0.6481
+cleaned (all 75),DNS,100,retrain,0.9997,0.9981
+cleaned (all 75),DNS,100,add_trees,0.9997,0.9992
+cleaned (all 75),DNS,100,prototype,0.999,0.6481
+cleaned (all 75),FTP,10,retrain,0.9363,0.9992
+cleaned (all 75),FTP,10,add_trees,0.4026,0.9984
+cleaned (all 75),FTP,10,prototype,0.9996,0.6465
+cleaned (all 75),FTP,50,retrain,0.9769,0.9996
+cleaned (all 75),FTP,50,add_trees,0.8826,0.9984
+cleaned (all 75),FTP,50,prototype,0.9996,0.6457
+cleaned (all 75),FTP,100,retrain,0.9802,0.9986
+cleaned (all 75),FTP,100,add_trees,0.9292,0.9984
+cleaned (all 75),FTP,100,prototype,0.9996,0.6456
+cleaned (all 75),HTTPS,10,retrain,0.8351,0.9999
+cleaned (all 75),HTTPS,10,add_trees,0.5563,0.9998
+cleaned (all 75),HTTPS,10,prototype,0.6824,0.7084
+cleaned (all 75),HTTPS,50,retrain,0.9778,0.9998
+cleaned (all 75),HTTPS,50,add_trees,0.9348,0.9998
+cleaned (all 75),HTTPS,50,prototype,0.6638,0.7084
+cleaned (all 75),HTTPS,100,retrain,0.9803,0.9998
+cleaned (all 75),HTTPS,100,add_trees,0.8931,0.9997
+cleaned (all 75),HTTPS,100,prototype,0.6595,0.708
+cleaned (all 75),SSH,10,retrain,0.9994,0.9996
+cleaned (all 75),SSH,10,add_trees,0.0,0.9995
+cleaned (all 75),SSH,10,prototype,0.0,0.8341
+cleaned (all 75),SSH,50,retrain,0.9996,0.9996
+cleaned (all 75),SSH,50,add_trees,0.8893,0.9994
+cleaned (all 75),SSH,50,prototype,0.0,0.8341
+cleaned (all 75),SSH,100,retrain,0.9996,0.9996
+cleaned (all 75),SSH,100,add_trees,0.9013,0.9994
+cleaned (all 75),SSH,100,prototype,0.0,0.8341
+cleaned (all 75),VPN,10,retrain,0.5831,0.9988
+cleaned (all 75),VPN,10,add_trees,0.0355,0.9985
+cleaned (all 75),VPN,10,prototype,0.9977,0.6486
+cleaned (all 75),VPN,50,retrain,0.9487,0.9998
+cleaned (all 75),VPN,50,add_trees,0.0372,0.9984
+cleaned (all 75),VPN,50,prototype,0.9977,0.6486
+cleaned (all 75),VPN,100,retrain,0.9737,0.9999
+cleaned (all 75),VPN,100,add_trees,0.0441,0.9983
+cleaned (all 75),VPN,100,prototype,0.9977,0.6486
+cleaned (all 75),other,10,retrain,0.6316,0.9984
+cleaned (all 75),other,10,add_trees,0.0487,0.9994
+cleaned (all 75),other,10,prototype,0.1297,0.7321
+cleaned (all 75),other,50,retrain,0.9981,0.998
+cleaned (all 75),other,50,add_trees,0.9155,0.9994
+cleaned (all 75),other,50,prototype,0.5122,0.7321
+cleaned (all 75),other,100,retrain,0.9994,0.9994
+cleaned (all 75),other,100,add_trees,0.9865,0.9994
+cleaned (all 75),other,100,prototype,0.4862,0.7321
+invariant,DNS,10,retrain,0.9987,0.9996
+invariant,DNS,10,add_trees,0.9644,0.9983
+invariant,DNS,10,prototype,0.999,0.6627
+invariant,DNS,50,retrain,0.9997,0.9989
+invariant,DNS,50,add_trees,0.9986,0.9983
+invariant,DNS,50,prototype,0.9992,0.6627
+invariant,DNS,100,retrain,0.9997,0.9984
+invariant,DNS,100,add_trees,0.9997,0.9982
+invariant,DNS,100,prototype,0.9991,0.6627
+invariant,FTP,10,retrain,0.9744,0.9984
+invariant,FTP,10,add_trees,0.0004,0.9983
+invariant,FTP,10,prototype,0.9918,0.6596
+invariant,FTP,50,retrain,0.9918,0.999
+invariant,FTP,50,add_trees,0.8736,0.9978
+invariant,FTP,50,prototype,0.9919,0.644
+invariant,FTP,100,retrain,0.9915,0.9979
+invariant,FTP,100,add_trees,0.9005,0.9978
+invariant,FTP,100,prototype,0.9919,0.6449
+invariant,HTTPS,10,retrain,0.7115,0.9999
+invariant,HTTPS,10,add_trees,0.7156,0.9998
+invariant,HTTPS,10,prototype,0.7856,0.7121
+invariant,HTTPS,50,retrain,0.9591,0.9998
+invariant,HTTPS,50,add_trees,0.9608,0.9998
+invariant,HTTPS,50,prototype,0.8702,0.7382
+invariant,HTTPS,100,retrain,0.977,0.9998
+invariant,HTTPS,100,add_trees,0.975,0.9998
+invariant,HTTPS,100,prototype,0.4914,0.736
+invariant,SSH,10,retrain,0.9996,0.9989
+invariant,SSH,10,add_trees,0.0,0.9987
+invariant,SSH,10,prototype,0.0,0.7842
+invariant,SSH,50,retrain,0.9996,0.9989
+invariant,SSH,50,add_trees,0.8173,0.9989
+invariant,SSH,50,prototype,0.0,0.7841
+invariant,SSH,100,retrain,0.9996,0.999
+invariant,SSH,100,add_trees,0.8812,0.9988
+invariant,SSH,100,prototype,0.0,0.7841
+invariant,VPN,10,retrain,0.5183,0.9992
+invariant,VPN,10,add_trees,0.0017,0.9981
+invariant,VPN,10,prototype,0.9977,0.6206
+invariant,VPN,50,retrain,0.9112,0.9983
+invariant,VPN,50,add_trees,0.0289,0.9981
+invariant,VPN,50,prototype,0.9977,0.6271
+invariant,VPN,100,retrain,0.9579,0.9981
+invariant,VPN,100,add_trees,0.0455,0.9981
+invariant,VPN,100,prototype,0.9977,0.6278
+invariant,other,10,retrain,0.9356,0.9994
+invariant,other,10,add_trees,0.0066,0.9992
+invariant,other,10,prototype,0.2604,0.7565
+invariant,other,50,retrain,0.9328,0.9994
+invariant,other,50,add_trees,0.8244,0.9987
+invariant,other,50,prototype,0.6077,0.7565
+invariant,other,100,retrain,0.9441,0.9994
+invariant,other,100,add_trees,0.8226,0.9989
+invariant,other,100,prototype,0.4124,0.7558

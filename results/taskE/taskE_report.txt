@@ -1,0 +1,36 @@
+Incremental learning, averaged over the 5 classes (without 'other'):
+                                new_recall  old_mean_recall  fit_seconds
+features         method    k                                            
+cleaned (all 75) add_trees 10        0.380            0.999        0.199
+                           50        0.759            0.999        0.144
+                           100       0.777            0.999        0.151
+                 gated     10        0.968            0.999        0.274
+                           50        0.992            0.999        0.248
+                           100       0.996            0.999        0.247
+                 replay_rf 10        0.974            0.997        0.288
+                           50        0.997            0.997        0.265
+                           100       0.997            0.997        0.270
+                 retrain   10        0.834            0.999        2.409
+                           50        0.981            0.999        2.006
+                           100       0.985            1.000        1.952
+invariant        add_trees 10        0.395            0.999        0.143
+                           50        0.571            0.999        0.141
+                           100       0.583            0.999        0.149
+                 gated     10        0.943            0.999        0.259
+                           50        0.996            0.999        0.234
+                           100       0.996            0.999        0.244
+                 replay_rf 10        0.987            0.997        0.258
+                           50        0.996            0.997        0.254
+                           100       0.997            0.996        0.255
+                 retrain   10        0.829            0.999        1.567
+                           50        0.958            0.999        1.325
+                           100       0.977            0.999        1.203
+
+New-class recall per class, k=50, invariant features:
+method     add_trees  gated  replay_rf  retrain
+new_class                                      
+DNS            0.999  1.000      1.000    1.000
+FTP            0.853  0.992      0.998    0.992
+HTTPS          0.890  0.992      0.986    0.963
+SSH            0.079  1.000      1.000    1.000
+VPN            0.035  0.998      0.998    0.838

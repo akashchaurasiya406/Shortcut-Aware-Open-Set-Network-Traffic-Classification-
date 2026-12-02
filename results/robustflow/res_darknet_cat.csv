@@ -1,0 +1,19 @@
+id,dataset,task,split,variant,macro_f1,bal_acc,classes,info
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,random_clean,standard,0.9494663127979606,0.9396888940435861,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,random_clean,R1,0.9428972262166831,0.9334202291713042,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,random_clean,R1+W,0.9417191709198003,0.9351580860824651,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,random_clean,R1+P,0.944444923479022,0.9353099194620547,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,random_clean,R1+W+P,0.942456991860129,0.9353184344109907,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,random_clean,select,0.944444923479022,0.9353099194620547,4,"R1+P (R1 0.783, R1+W 0.771, R1+P 0.784, R1+W+P 0.772)"
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,host_disjoint,standard,0.6400755240991358,0.6832425961764188,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,host_disjoint,R1,0.8509106374565846,0.8632306161602377,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,host_disjoint,R1+W,0.8634187475946709,0.8763328929536018,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,host_disjoint,R1+P,0.850948674603493,0.8647945172464022,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,host_disjoint,R1+W+P,0.8633439053674765,0.8761848830478338,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,host_disjoint,select,0.850948674603493,0.8647945172464022,4,"R1+P (R1 0.537, R1+W 0.495, R1+P 0.548, R1+W+P 0.521)"
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,time_forward,standard,0.8973077153014491,0.8982375173872492,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,time_forward,R1,0.8860493308915458,0.8946985130363567,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,time_forward,R1+W,0.8927702960019865,0.8999294950062617,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,time_forward,R1+P,0.8833420825439995,0.8927905286236743,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,time_forward,R1+W+P,0.8959436331941646,0.9012620718635496,4,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,time_forward,select,0.8959436331941646,0.9012620718635496,4,"R1+W+P (R1 0.637, R1+W 0.662, R1+P 0.627, R1+W+P 0.674)"

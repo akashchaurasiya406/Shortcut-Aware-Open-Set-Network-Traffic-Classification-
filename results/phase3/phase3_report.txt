@@ -1,0 +1,30 @@
+
+[RF, cleaned features] random 70/30: train 172,080 / test 73,749 flows
+  recall per class: DNS=1.000, FTP=1.000, HTTPS=0.999, SSH=1.000, VPN=1.000, other=1.000   | mean recall = 1.000
+
+[RF, cleaned features] time-forward (earliest 70% -> latest 30%, per class): train 172,083 / test 73,746 flows
+  recall per class: DNS=1.000, FTP=1.000, HTTPS=0.998, SSH=1.000, VPN=0.999, other=1.000   | mean recall = 1.000
+
+[RF, cleaned features] unseen host (train on each class's main host): train 223,921 / test 19,042 flows
+  recall per class: FTP=1.000, HTTPS=0.854, SSH=0.970, other=0.881   | mean recall = 0.926
+
+[RF, cleaned features] unseen day (last capture day of each multi-day class): train 190,521 / test 55,308 flows
+  recall per class: DNS=1.000, HTTPS=1.000, SSH=1.000, other=1.000   | mean recall = 1.000
+
+Recall per class and split (NaN = class not in that test set):
+       random_split  time_forward  unseen_host  unseen_day
+DNS           1.000         1.000          NaN         1.0
+FTP           1.000         1.000        1.000         NaN
+HTTPS         0.999         0.998        0.854         1.0
+SSH           1.000         1.000        0.970         1.0
+VPN           1.000         0.999          NaN         NaN
+other         1.000         1.000        0.881         1.0
+
+Shortcut gap (random recall - environment recall):
+       time_forward  unseen_host  unseen_day
+DNS           0.000          NaN       0.000
+FTP           0.000        0.000         NaN
+HTTPS         0.001        0.145      -0.001
+SSH          -0.000        0.030      -0.000
+VPN           0.000          NaN         NaN
+other        -0.000        0.118      -0.000

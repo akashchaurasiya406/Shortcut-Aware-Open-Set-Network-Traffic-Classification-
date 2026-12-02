@@ -1,0 +1,15 @@
+,,with other,without other
+,,unseen_host,unseen_host
+features,model,,
+cleaned (all 75),HistGB,0.698,0.65
+cleaned (all 75),MLP,0.965,0.963
+cleaned (all 75),RF,0.926,0.941
+cleaned (all 75),kNN,0.86,0.842
+cleaned - init window,HistGB,0.675,0.626
+cleaned - init window,MLP,0.953,0.634
+cleaned - init window,RF,0.97,0.965
+cleaned - init window,kNN,0.763,0.684
+invariant,HistGB,0.9,0.874
+invariant,MLP,0.669,0.567
+invariant,RF,0.913,0.926
+invariant,kNN,0.668,0.575

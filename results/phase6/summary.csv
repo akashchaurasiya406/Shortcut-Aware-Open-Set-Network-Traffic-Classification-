@@ -1,0 +1,13 @@
+features,model,random_split,time_forward,unseen_host,unseen_day,worst_env_split
+cleaned (all 75),HistGB,0.9997,0.9996,0.6982,0.9998,0.6982
+cleaned (all 75),MLP,0.999,0.9991,0.9648,0.9994,0.9648
+cleaned (all 75),RF,0.9997,0.9996,0.9264,0.9999,0.9264
+cleaned (all 75),kNN,0.999,0.998,0.8601,0.9987,0.8601
+cleaned - init window,HistGB,0.9997,0.9996,0.675,0.9998,0.675
+cleaned - init window,MLP,0.9993,0.9992,0.9526,0.9994,0.9526
+cleaned - init window,RF,0.9997,0.9998,0.9696,0.9999,0.9696
+cleaned - init window,kNN,0.999,0.9985,0.7631,0.9989,0.7631
+invariant,HistGB,0.9998,0.9993,0.8995,0.9993,0.8995
+invariant,MLP,0.9985,0.9995,0.6691,0.9999,0.6691
+invariant,RF,0.9998,0.9998,0.9133,0.9999,0.9133
+invariant,kNN,0.999,0.9976,0.6676,0.9989,0.6676

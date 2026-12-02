@@ -1,0 +1,73 @@
+245,829 flows, 75 candidate features
+
+A. Single-feature macro-F1 (chance ~0.17). Top 20:
+               feature  macro_f1
+     Packet Length Max  0.958668
+  Fwd Segment Size Avg  0.911635
+Fwd Packet Length Mean  0.911635
+     Subflow Fwd Bytes  0.909476
+ Fwd Packet Length Max  0.901424
+   Average Packet Size  0.865001
+    Packet Length Mean  0.862554
+   Subflow Fwd Packets  0.853034
+     Subflow Bwd Bytes  0.852150
+     Bwd Header Length  0.846984
+              Dst Port  0.843560
+          Flow IAT Std  0.838557
+     Fwd Act Data Pkts  0.838497
+           Fwd IAT Std  0.827974
+          Fwd IAT Mean  0.823102
+     Packet Length Std  0.815948
+Packet Length Variance  0.815925
+Bwd Packet Length Mean  0.799822
+  Bwd Segment Size Avg  0.799822
+     Fwd Header Length  0.788072
+
+Features with single-feature macro-F1 >= 0.80 (16): ['Packet Length Max', 'Fwd Segment Size Avg', 'Fwd Packet Length Mean', 'Subflow Fwd Bytes', 'Fwd Packet Length Max', 'Average Packet Size', 'Packet Length Mean', 'Subflow Fwd Packets', 'Subflow Bwd Bytes', 'Bwd Header Length', 'Flow IAT Std', 'Fwd Act Data Pkts', 'Fwd IAT Std', 'Fwd IAT Mean', 'Packet Length Std', 'Packet Length Variance']
+
+B. Normalised mutual information between label and confounder (1 = label fully determined):
+  meta_host  NMI = 0.866
+  Dst Port   NMI = 0.881
+  meta_day   NMI = 0.818
+  meta_unit  NMI = 0.393
+
+Time unit is part of the capture:
+meta_unit      s     us
+Label                  
+DNS            0  61212
+FTP        39607   7643
+HTTPS      24507      0
+SSH        24564  21079
+VPN        56601      0
+other          0  10616
+
+FTP: unit by top source hosts
+meta_unit         s    us
+meta_host                
+127.0.0.1     39607     0
+192.168.0.22      0  7643
+
+SSH: unit by top source hosts
+meta_unit          s     us
+meta_host                  
+192.168.10.96  24105  21068
+192.168.0.22     459     11
+
+C. Can features identify the environment inside one class? (macro-F1 vs chance)
+class confounder  n_groups  chance_f1  macro_f1
+  DNS   meta_day         2      0.500    0.6053
+  FTP  meta_host         2      0.500    1.0000
+  FTP  meta_unit         2      0.500    1.0000
+HTTPS  meta_host        18      0.056    0.8078
+HTTPS   meta_day         3      0.333    0.8592
+  SSH  meta_host         2      0.500    0.9953
+  SSH   meta_day         3      0.333    0.8140
+  SSH  meta_unit         2      0.500    0.9998
+other  meta_host         7      0.143    0.8651
+other   meta_day        12      0.083    0.5346
+
+D. Random Forest, 70/30 random split:
+  raw, with ports+protocol            macro-F1 = 0.9998
+  raw, no IP/port/time                macro-F1 = 0.9997
+  clean, no IP/port/time              macro-F1 = 0.9998
+  clean, flagged features removed     macro-F1 = 0.9997

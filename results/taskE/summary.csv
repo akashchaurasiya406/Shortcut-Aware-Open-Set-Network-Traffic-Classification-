@@ -1,0 +1,25 @@
+features,method,k,new_recall,old_mean_recall,fit_seconds
+cleaned (all 75),add_trees,10,0.38,0.999,0.199
+cleaned (all 75),add_trees,50,0.759,0.999,0.144
+cleaned (all 75),add_trees,100,0.777,0.999,0.151
+cleaned (all 75),gated,10,0.968,0.999,0.274
+cleaned (all 75),gated,50,0.992,0.999,0.248
+cleaned (all 75),gated,100,0.996,0.999,0.247
+cleaned (all 75),replay_rf,10,0.974,0.997,0.288
+cleaned (all 75),replay_rf,50,0.997,0.997,0.265
+cleaned (all 75),replay_rf,100,0.997,0.997,0.27
+cleaned (all 75),retrain,10,0.834,0.999,2.409
+cleaned (all 75),retrain,50,0.981,0.999,2.006
+cleaned (all 75),retrain,100,0.985,1.0,1.952
+invariant,add_trees,10,0.395,0.999,0.143
+invariant,add_trees,50,0.571,0.999,0.141
+invariant,add_trees,100,0.583,0.999,0.149
+invariant,gated,10,0.943,0.999,0.259
+invariant,gated,50,0.996,0.999,0.234
+invariant,gated,100,0.996,0.999,0.244
+invariant,replay_rf,10,0.987,0.997,0.258
+invariant,replay_rf,50,0.996,0.997,0.254
+invariant,replay_rf,100,0.997,0.996,0.255
+invariant,retrain,10,0.829,0.999,1.567
+invariant,retrain,50,0.958,0.999,1.325
+invariant,retrain,100,0.977,0.999,1.203

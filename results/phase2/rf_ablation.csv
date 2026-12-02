@@ -1,0 +1,5 @@
+setting,macro_f1
+"raw, with ports+protocol",0.999837590227429
+"raw, no IP/port/time",0.9997378119324662
+"clean, no IP/port/time",0.999770232996921
+"clean, flagged features removed",0.9996879244253929

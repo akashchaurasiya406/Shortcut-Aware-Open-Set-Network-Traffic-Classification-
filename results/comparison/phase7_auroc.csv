@@ -1,0 +1,9 @@
+,,with other,without other
+,,auroc,auroc
+features,method,,
+cleaned (all 75),iforest,0.902,0.939
+cleaned (all 75),knn_dist,0.973,0.884
+cleaned (all 75),maxprob,0.915,0.899
+invariant,iforest,0.935,0.969
+invariant,knn_dist,0.972,0.875
+invariant,maxprob,0.917,0.814

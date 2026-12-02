@@ -1,0 +1,13 @@
+id,dataset,task,split,variant,macro_f1,bal_acc,classes,info
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),random_clean,standard,0.9878702976331197,0.9855482414697405,2,
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),random_clean,R1,0.9781212699217923,0.9758035727031491,2,
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),random_clean,R1+W,0.9767185080802301,0.9752478936633624,2,
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),random_clean,R1+P,0.9831667780921027,0.9805690776944171,2,
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),random_clean,R1+W+P,0.9825888133914025,0.9799942275345006,2,
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),random_clean,select,0.9825888133914025,0.9799942275345006,2,"R1+W+P (R1 0.564, R1+W 0.572, R1+P 0.572, R1+W+P 0.577)"
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),host_disjoint,standard,0.40416230804245457,0.4950356142933236,2,
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),host_disjoint,R1,0.7845752573865301,0.7549082324470744,2,
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),host_disjoint,R1+W,0.8499833517573125,0.8220354433540502,2,
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),host_disjoint,R1+P,0.9223303668428049,0.9034535859034024,2,
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),host_disjoint,R1+W+P,0.9347536042231747,0.9197281132096387,2,
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),host_disjoint,select,0.7845752573865301,0.7549082324470744,2,"R1 (R1 0.566, R1+W 0.558, R1+P 0.559, R1+W+P 0.560)"

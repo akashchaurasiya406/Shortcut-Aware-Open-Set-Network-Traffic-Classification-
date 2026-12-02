@@ -1,0 +1,108 @@
+cleaned (all 75)       RF      random_split  mean recall 0.9997  DNS=1.000 FTP=1.000 HTTPS=0.999 SSH=1.000 VPN=1.000 other=1.000
+cleaned (all 75)       RF      time_forward  mean recall 0.9996  DNS=1.000 FTP=1.000 HTTPS=0.998 SSH=1.000 VPN=0.999 other=1.000
+cleaned (all 75)       RF      unseen_host   mean recall 0.9264  FTP=1.000 HTTPS=0.854 SSH=0.970 other=0.881
+cleaned (all 75)       RF      unseen_day    mean recall 0.9999  DNS=1.000 HTTPS=1.000 SSH=1.000 other=1.000
+cleaned (all 75)       HistGB  random_split  mean recall 0.9997  DNS=1.000 FTP=1.000 HTTPS=0.999 SSH=1.000 VPN=1.000 other=1.000
+cleaned (all 75)       HistGB  time_forward  mean recall 0.9996  DNS=1.000 FTP=1.000 HTTPS=0.999 SSH=1.000 VPN=0.999 other=1.000
+cleaned (all 75)       HistGB  unseen_host   mean recall 0.6982  FTP=1.000 HTTPS=0.902 SSH=0.017 other=0.874
+cleaned (all 75)       HistGB  unseen_day    mean recall 0.9998  DNS=1.000 HTTPS=0.999 SSH=1.000 other=1.000
+cleaned (all 75)       kNN     random_split  mean recall 0.9990  DNS=1.000 FTP=1.000 HTTPS=0.997 SSH=0.999 VPN=0.999 other=1.000
+cleaned (all 75)       kNN     time_forward  mean recall 0.9980  DNS=1.000 FTP=1.000 HTTPS=0.993 SSH=1.000 VPN=0.998 other=0.997
+cleaned (all 75)       kNN     unseen_host   mean recall 0.8601  FTP=0.535 HTTPS=0.966 SSH=0.970 other=0.969
+cleaned (all 75)       kNN     unseen_day    mean recall 0.9987  DNS=1.000 HTTPS=0.996 SSH=0.999 other=1.000
+cleaned (all 75)       MLP     random_split  mean recall 0.9990  DNS=1.000 FTP=1.000 HTTPS=0.996 SSH=0.999 VPN=0.999 other=1.000
+cleaned (all 75)       MLP     time_forward  mean recall 0.9991  DNS=1.000 FTP=1.000 HTTPS=1.000 SSH=1.000 VPN=0.996 other=1.000
+cleaned (all 75)       MLP     unseen_host   mean recall 0.9648  FTP=0.953 HTTPS=0.936 SSH=0.972 other=0.998
+cleaned (all 75)       MLP     unseen_day    mean recall 0.9994  DNS=1.000 HTTPS=0.998 SSH=1.000 other=1.000
+cleaned - init window  RF      random_split  mean recall 0.9997  DNS=1.000 FTP=1.000 HTTPS=0.999 SSH=1.000 VPN=1.000 other=1.000
+cleaned - init window  RF      time_forward  mean recall 0.9998  DNS=1.000 FTP=1.000 HTTPS=0.999 SSH=1.000 VPN=0.999 other=1.000
+cleaned - init window  RF      unseen_host   mean recall 0.9696  FTP=1.000 HTTPS=0.930 SSH=0.970 other=0.978
+cleaned - init window  RF      unseen_day    mean recall 0.9999  DNS=1.000 HTTPS=1.000 SSH=1.000 other=1.000
+cleaned - init window  HistGB  random_split  mean recall 0.9997  DNS=1.000 FTP=1.000 HTTPS=0.999 SSH=1.000 VPN=1.000 other=1.000
+cleaned - init window  HistGB  time_forward  mean recall 0.9996  DNS=1.000 FTP=1.000 HTTPS=0.998 SSH=1.000 VPN=0.999 other=1.000
+cleaned - init window  HistGB  unseen_host   mean recall 0.6750  FTP=0.920 HTTPS=0.896 SSH=0.011 other=0.874
+cleaned - init window  HistGB  unseen_day    mean recall 0.9998  DNS=1.000 HTTPS=0.999 SSH=1.000 other=1.000
+cleaned - init window  kNN     random_split  mean recall 0.9990  DNS=1.000 FTP=1.000 HTTPS=0.997 SSH=0.999 VPN=0.999 other=1.000
+cleaned - init window  kNN     time_forward  mean recall 0.9985  DNS=1.000 FTP=1.000 HTTPS=0.996 SSH=1.000 VPN=0.998 other=0.997
+cleaned - init window  kNN     unseen_host   mean recall 0.7631  FTP=0.132 HTTPS=0.967 SSH=0.970 other=0.983
+cleaned - init window  kNN     unseen_day    mean recall 0.9989  DNS=1.000 HTTPS=0.996 SSH=0.999 other=1.000
+cleaned - init window  MLP     random_split  mean recall 0.9993  DNS=1.000 FTP=1.000 HTTPS=0.999 SSH=1.000 VPN=0.998 other=0.999
+cleaned - init window  MLP     time_forward  mean recall 0.9992  DNS=1.000 FTP=1.000 HTTPS=1.000 SSH=1.000 VPN=0.996 other=1.000
+cleaned - init window  MLP     unseen_host   mean recall 0.9526  FTP=0.921 HTTPS=0.934 SSH=0.972 other=0.983
+cleaned - init window  MLP     unseen_day    mean recall 0.9994  DNS=1.000 HTTPS=0.998 SSH=1.000 other=1.000
+invariant              RF      random_split  mean recall 0.9998  DNS=1.000 FTP=1.000 HTTPS=0.999 SSH=1.000 VPN=1.000 other=1.000
+invariant              RF      time_forward  mean recall 0.9998  DNS=1.000 FTP=1.000 HTTPS=1.000 SSH=1.000 VPN=0.999 other=1.000
+invariant              RF      unseen_host   mean recall 0.9133  FTP=0.998 HTTPS=0.812 SSH=0.970 other=0.873
+invariant              RF      unseen_day    mean recall 0.9999  DNS=1.000 HTTPS=1.000 SSH=1.000 other=1.000
+invariant              HistGB  random_split  mean recall 0.9998  DNS=1.000 FTP=1.000 HTTPS=0.999 SSH=1.000 VPN=1.000 other=1.000
+invariant              HistGB  time_forward  mean recall 0.9993  DNS=1.000 FTP=1.000 HTTPS=0.998 SSH=1.000 VPN=0.999 other=0.999
+invariant              HistGB  unseen_host   mean recall 0.8995  FTP=0.985 HTTPS=0.771 SSH=0.970 other=0.872
+invariant              HistGB  unseen_day    mean recall 0.9993  DNS=1.000 HTTPS=0.997 SSH=1.000 other=1.000
+invariant              kNN     random_split  mean recall 0.9990  DNS=1.000 FTP=1.000 HTTPS=0.998 SSH=0.999 VPN=0.999 other=0.999
+invariant              kNN     time_forward  mean recall 0.9976  DNS=1.000 FTP=0.999 HTTPS=0.991 SSH=1.000 VPN=0.998 other=0.997
+invariant              kNN     unseen_host   mean recall 0.6676  FTP=0.000 HTTPS=0.850 SSH=0.966 other=0.855
+invariant              kNN     unseen_day    mean recall 0.9989  DNS=1.000 HTTPS=0.996 SSH=1.000 other=1.000
+invariant              MLP     random_split  mean recall 0.9985  DNS=1.000 FTP=1.000 HTTPS=0.995 SSH=0.999 VPN=0.999 other=0.998
+invariant              MLP     time_forward  mean recall 0.9995  DNS=1.000 FTP=1.000 HTTPS=0.999 SSH=1.000 VPN=0.999 other=1.000
+invariant              MLP     unseen_host   mean recall 0.6691  FTP=0.000 HTTPS=0.831 SSH=0.972 other=0.873
+invariant              MLP     unseen_day    mean recall 0.9999  DNS=1.000 HTTPS=1.000 SSH=1.000 other=1.000
+
+Mean per-class recall by feature set, model and split:
+split                         random_split  time_forward  unseen_host  unseen_day  worst_env_split
+features              model                                                                       
+cleaned (all 75)      HistGB         1.000         1.000        0.698       1.000            0.698
+                      MLP            0.999         0.999        0.965       0.999            0.965
+                      RF             1.000         1.000        0.926       1.000            0.926
+                      kNN            0.999         0.998        0.860       0.999            0.860
+cleaned - init window HistGB         1.000         1.000        0.675       1.000            0.675
+                      MLP            0.999         0.999        0.953       0.999            0.953
+                      RF             1.000         1.000        0.970       1.000            0.970
+                      kNN            0.999         0.998        0.763       0.999            0.763
+invariant             HistGB         1.000         0.999        0.899       0.999            0.899
+                      MLP            0.999         1.000        0.669       1.000            0.669
+                      RF             1.000         1.000        0.913       1.000            0.913
+                      kNN            0.999         0.998        0.668       0.999            0.668
+
+Unseen-host recall per class:
+                                FTP  HTTPS    SSH  other
+features              model                             
+cleaned (all 75)      HistGB  1.000  0.902  0.017  0.874
+                      MLP     0.953  0.936  0.972  0.998
+                      RF      1.000  0.854  0.970  0.881
+                      kNN     0.535  0.966  0.970  0.969
+cleaned - init window HistGB  0.920  0.896  0.011  0.874
+                      MLP     0.921  0.934  0.972  0.983
+                      RF      1.000  0.930  0.970  0.978
+                      kNN     0.132  0.967  0.970  0.983
+invariant             HistGB  0.985  0.771  0.970  0.872
+                      MLP     0.000  0.831  0.972  0.873
+                      RF      0.998  0.812  0.970  0.873
+                      kNN     0.000  0.850  0.966  0.855
+
+Top 12 features on unseen hosts, RF + cleaned (all 75) (drop in balanced accuracy):
+Bwd Packet Length Min    0.0025
+Packet Length Std        0.0017
+Fwd IAT Std              0.0014
+Bwd IAT Min              0.0008
+Bwd IAT Total            0.0007
+Flow IAT Min             0.0007
+Subflow Fwd Packets      0.0007
+Fwd Packet Length Max    0.0006
+Flow Duration            0.0005
+Subflow Bwd Bytes        0.0005
+Flow IAT Max             0.0004
+Bwd IAT Max              0.0004
+
+Top 12 features on unseen hosts, RF + invariant (drop in balanced accuracy):
+Bwd Packet Length Min     0.0511
+Packet Length Min         0.0446
+Fwd Packet Length Std     0.0135
+Fwd Packet Length Max     0.0078
+iat_min_over_mean         0.0017
+Fwd Packet Length Mean    0.0011
+bwd_iat_cv                0.0003
+Packet Length Max         0.0003
+log_packets               0.0002
+ECE Flag per pkt          0.0000
+RST Flag per pkt          0.0000
+URG Flag per pkt          0.0000

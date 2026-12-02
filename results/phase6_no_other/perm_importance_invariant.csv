@@ -1,0 +1,41 @@
+,0
+fwd_payload_pkt_share,0.0731
+bwd_iat_cv,0.049
+Fwd Packet Length Max,0.0368
+Fwd Packet Length Std,0.0248
+fwd_byte_share,0.0163
+Bwd Packet Length Max,0.0029
+Packet Length Std,0.0026
+Packet Length Max,0.0026
+log_packets,0.0021
+fwd_psh_per_pkt,0.001
+flow_iat_cv,0.0008
+Bwd Packet Length Mean,0.0006
+iat_min_over_mean,0.0005
+Bwd Packet Length Std,0.0004
+RST Flag per pkt,0.0003
+bwd_fwd_byte_ratio,0.0001
+fwd_hdr_per_pkt,0.0
+bwd_hdr_per_pkt,0.0
+SYN Flag per pkt,0.0
+idle_share,0.0
+ECE Flag per pkt,0.0
+CWE Flag per pkt,0.0
+URG Flag per pkt,0.0
+fwd_seg_size_min,0.0
+Bwd Packet Length Min,-0.0
+FIN Flag per pkt,-0.0
+bwd_iat_share,-0.0001
+Packet Length Mean,-0.0003
+Fwd Packet Length Mean,-0.0004
+fwd_iat_cv,-0.0004
+iat_max_share,-0.0005
+log_bytes,-0.0011
+Average Packet Size,-0.0016
+fwd_iat_share,-0.0018
+Packet Length Min,-0.002
+PSH Flag per pkt,-0.0022
+fwd_pkt_share,-0.0022
+bwd_fwd_pkt_ratio,-0.0025
+ACK Flag per pkt,-0.0055
+Fwd Packet Length Min,-0.0093

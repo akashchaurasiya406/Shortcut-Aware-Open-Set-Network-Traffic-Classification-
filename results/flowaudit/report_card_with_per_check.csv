@@ -1,0 +1,25 @@
+id,dataset,task,extractor,flows,D1,D2,D3,D4,E1,E2,S1,S2,C1,C2,C3,as_published,random_clean,host_disjoint,time_forward,worst_honest,inflation
+darknet_app,CIC-Darknet2020,8 application categories,CICFlowMeter-V3,158616,FAIL,WARN,WARN,WARN,FAIL,OK,OK,OK,WARN,FAIL,WARN,0.804,0.756,0.472,0.466,0.466,0.338
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,CICFlowMeter-V3,158616,FAIL,WARN,WARN,WARN,FAIL,OK,OK,OK,WARN,FAIL,FAIL,0.965,0.943,0.833,0.799,0.799,0.166
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,DoHLyzer,120000,FAIL,WARN,WARN,OK,N/A,N/A,FAIL,WARN,WARN,WARN,FAIL,0.995,0.994,0.855,0.994,0.855,0.14
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,DoHLyzer,79807,WARN,OK,WARN,OK,N/A,N/A,FAIL,WARN,WARN,WARN,FAIL,0.999,0.999,0.998,0.947,0.947,0.052
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",ISCXFlowMeter (time-based),18758,FAIL,WARN,WARN,OK,N/A,N/A,OK,,N/A,N/A,,0.863,0.873,,,0.873,-0.01
+own,Own dataset (case study),6 protocol classes,CICFlowMeter (two versions),249792,FAIL,WARN,WARN,WARN,FAIL,FAIL,FAIL,WARN,FAIL,FAIL,WARN,1.0,1.0,0.68,1.0,0.68,0.32
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),ISCXFlowMeter (5 s windows),84194,FAIL,WARN,WARN,WARN,OK,N/A,WARN,WARN,WARN,N/A,WARN,0.989,0.978,0.792,,0.792,0.197
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),ISCXFlowMeter (5 s windows),14508,WARN,WARN,WARN,WARN,OK,N/A,OK,OK,WARN,N/A,FAIL,0.929,0.72,0.203,,0.203,0.726
+vnat,VNAT (MIT Lincoln Lab),5 application categories,own extraction from VNAT packet lists,33711,FAIL,OK,WARN,OK,N/A,N/A,WARN,WARN,FAIL,FAIL,OK,0.997,0.997,0.783,0.992,0.783,0.214
+
+"PER-CHECK EFFECT: macro-F1 of the Random Forest after each fix is applied on top of the previous ones (change = difference from the step above; skipped = check not applicable)"
+id,dataset,task,step,fix,note,random_f1,honest_f1,honest_test,random_change,honest_change
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,baseline,as published (nothing removed),"59,998 flows sampled",0.958,0.603,unseen host,,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,D1,Exact duplicates removed,"10,538 rows removed",0.94,0.621,unseen host,-0.017,0.018
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,D2,Conflicting duplicates removed,199 rows removed,0.941,0.57,unseen host,0.0,-0.051
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,D3,Invalid values cleaned,38 NaN/inf cells and 185 negative times set to 0,0.941,0.587,unseen host,0.001,0.017
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,D4,Constant columns dropped,15 columns dropped,0.944,0.621,unseen host,0.002,0.034
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,E1,Idle timestamp bug zeroed,55.1% of rows fixed,0.925,0.573,unseen host,-0.019,-0.048
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,E2,Time units unified,units already consistent (no change),0.925,0.573,unseen host,0.0,0.0
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,S1,Single-feature shortcuts dropped,no feature above 0.90 (no change),0.925,0.573,unseen host,0.0,0.0
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,S2,Ports/protocol dropped,"dropped Src Port, Dst Port, Protocol",0.921,0.725,unseen host,-0.004,0.152
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,C1,Host weighting,"2,058 hosts",0.914,0.748,unseen host,-0.007,0.024
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,C2,Day weighting,27 days,0.914,0.735,unseen host,0.0,-0.013
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,C3,log1p (speed fingerprint),log1p on heavy-tailed features,0.91,0.738,unseen host,-0.004,0.003

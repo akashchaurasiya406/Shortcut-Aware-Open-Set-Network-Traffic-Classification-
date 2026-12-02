@@ -1,0 +1,7 @@
+experiment,variant,features,mean_recall,DNS,FTP,HTTPS,SSH,VPN
+ours->Darknet,with other,cleaned - init window,0.000 ± 0.001,0.002 ± 0.003,0.000 ± 0.000,0.000 ± 0.000,0.000 ± 0.000,0.000 ± 0.000
+ours->Darknet,with other,invariant,0.003 ± 0.000,0.014 ± 0.000,0.000 ± 0.000,0.000 ± 0.000,0.000 ± 0.000,0.000 ± 0.000
+ours->Darknet,without other,cleaned - init window,0.410 ± 0.024,1.000 ± 0.000,0.048 ± 0.101,0.844 ± 0.053,0.103 ± 0.036,0.053 ± 0.019
+ours->Darknet,without other,invariant,0.422 ± 0.003,1.000 ± 0.000,0.008 ± 0.011,0.887 ± 0.065,0.136 ± 0.008,0.079 ± 0.064
+unseen host,without other,cleaned - init window,0.967 ± 0.010,nan ± nan,0.997 ± 0.005,0.932 ± 0.027,0.971 ± 0.001,nan ± nan
+unseen host,without other,invariant,0.871 ± 0.125,nan ± nan,0.831 ± 0.376,0.811 ± 0.002,0.970 ± 0.000,nan ± nan

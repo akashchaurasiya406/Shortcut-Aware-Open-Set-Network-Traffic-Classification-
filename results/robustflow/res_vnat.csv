@@ -1,0 +1,19 @@
+id,dataset,task,split,variant,macro_f1,bal_acc,classes,info
+vnat,VNAT (MIT Lincoln Lab),5 application categories,random_clean,standard,0.9970994437681341,0.9980541273163694,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,random_clean,R1,0.9969834801920265,0.9981150665101,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,random_clean,R1+W,0.9968250728472696,0.9978834788522057,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,random_clean,R1+P,0.9967817156104608,0.9979444180459363,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,random_clean,R1+W+P,0.9967507726074066,0.9978834788522057,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,random_clean,select,0.9967507726074066,0.9978834788522057,5,"R1+W+P (R1 0.971, R1+W 0.969, R1+P 0.970, R1+W+P 0.975)"
+vnat,VNAT (MIT Lincoln Lab),5 application categories,host_disjoint,standard,0.7143050492696197,0.7975276878069167,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,host_disjoint,R1,0.783813358620288,0.798196584127987,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,host_disjoint,R1+W,0.7777901221493073,0.7977053077003448,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,host_disjoint,R1+P,0.7144101494534125,0.7967923936892697,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,host_disjoint,R1+W+P,0.7797743842858139,0.7984406018179919,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,host_disjoint,select,0.7797743842858139,0.7984406018179919,5,"R1+W+P (R1 0.894, R1+W 0.900, R1+P 0.903, R1+W+P 0.907)"
+vnat,VNAT (MIT Lincoln Lab),5 application categories,time_forward,standard,0.994419822161112,0.9952788745164792,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,time_forward,R1,0.9890311775664749,0.9869432828266648,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,time_forward,R1+W,0.9903951941780313,0.9871674575426621,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,time_forward,R1+P,0.9947668717633217,0.9954496687094766,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,time_forward,R1+W+P,0.9958541818930788,0.9958832773693587,5,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,time_forward,select,0.9958541818930788,0.9958832773693587,5,"R1+W+P (R1 0.697, R1+W 0.713, R1+P 0.718, R1+W+P 0.720)"

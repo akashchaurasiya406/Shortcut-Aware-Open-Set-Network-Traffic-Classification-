@@ -1,0 +1,51 @@
+cleaned (all 75)   unknown=DNS    AUROC maxprob=0.998 iforest=0.866 knn_dist=1.000
+cleaned (all 75)   unknown=FTP    AUROC maxprob=0.988 iforest=0.970 knn_dist=0.997
+cleaned (all 75)   unknown=HTTPS  AUROC maxprob=1.000 iforest=0.988 knn_dist=1.000
+cleaned (all 75)   unknown=SSH    AUROC maxprob=0.990 iforest=0.950 knn_dist=0.992
+cleaned (all 75)   unknown=VPN    AUROC maxprob=0.518 iforest=0.922 knn_dist=0.432
+invariant          unknown=DNS    AUROC maxprob=0.999 iforest=0.987 knn_dist=1.000
+invariant          unknown=FTP    AUROC maxprob=0.975 iforest=0.943 knn_dist=0.980
+invariant          unknown=HTTPS  AUROC maxprob=1.000 iforest=0.967 knn_dist=1.000
+invariant          unknown=SSH    AUROC maxprob=0.580 iforest=0.961 knn_dist=0.993
+invariant          unknown=VPN    AUROC maxprob=0.516 iforest=0.990 knn_dist=0.401
+
+Phase 7 - open-set, averaged over the 6 held-out classes:
+                           auroc  unknown_detected@95known  known_kept
+features         method                                               
+cleaned (all 75) iforest   0.939                     0.368       0.970
+                 knn_dist  0.884                     0.812       0.948
+                 maxprob   0.899                     0.809       0.983
+invariant        iforest   0.969                     0.508       0.966
+                 knn_dist  0.875                     0.805       0.948
+                 maxprob   0.814                     0.642       0.982
+
+Phase 7 - AUROC per held-out class (invariant features):
+method   iforest  knn_dist  maxprob
+unknown                            
+DNS        0.987     1.000    0.999
+FTP        0.943     0.980    0.975
+HTTPS      0.967     1.000    1.000
+SSH        0.961     0.993    0.580
+VPN        0.990     0.401    0.516
+
+Phase 8 - incremental learning, averaged over the 6 new classes:
+                                new_recall  old_mean_recall
+features         method    k                               
+cleaned (all 75) add_trees 10        0.380            0.999
+                           50        0.759            0.999
+                           100       0.777            0.999
+                 prototype 10        0.695            0.787
+                           50        0.755            0.740
+                           100       0.747            0.740
+                 retrain   10        0.834            0.999
+                           50        0.981            0.999
+                           100       0.985            1.000
+invariant        add_trees 10        0.395            0.999
+                           50        0.571            0.999
+                           100       0.583            0.999
+                 prototype 10        0.929            0.804
+                           50        0.754            0.755
+                           100       0.751            0.755
+                 retrain   10        0.829            0.999
+                           50        0.958            0.999
+                           100       0.977            0.999

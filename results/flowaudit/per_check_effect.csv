@@ -1,0 +1,109 @@
+id,dataset,task,step,fix,note,random_f1,honest_f1,honest_test,random_change,honest_change
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,baseline,as published (nothing removed),"59,998 flows sampled",0.958,0.603,unseen host,,
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,D1,Exact duplicates removed,"10,538 rows removed",0.94,0.621,unseen host,-0.017,0.018
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,D2,Conflicting duplicates removed,199 rows removed,0.941,0.57,unseen host,0.0,-0.051
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,D3,Invalid values cleaned,38 NaN/inf cells and 185 negative times set to 0,0.941,0.587,unseen host,0.001,0.017
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,D4,Constant columns dropped,15 columns dropped,0.944,0.621,unseen host,0.002,0.034
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,E1,Idle timestamp bug zeroed,55.1% of rows fixed,0.925,0.573,unseen host,-0.019,-0.048
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,E2,Time units unified,units already consistent (no change),0.925,0.573,unseen host,0.0,0.0
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,S1,Single-feature shortcuts dropped,no feature above 0.90 (no change),0.925,0.573,unseen host,0.0,0.0
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,S2,Ports/protocol dropped,"dropped Src Port, Dst Port, Protocol",0.921,0.725,unseen host,-0.004,0.152
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,C1,Host weighting,"2,058 hosts",0.914,0.748,unseen host,-0.007,0.024
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,C2,Day weighting,27 days,0.914,0.735,unseen host,0.0,-0.013
+darknet_cat,CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,C3,log1p (speed fingerprint),log1p on heavy-tailed features,0.91,0.738,unseen host,-0.004,0.003
+darknet_app,CIC-Darknet2020,8 application categories,baseline,as published (nothing removed),"59,995 flows sampled",0.794,0.458,unseen host,,
+darknet_app,CIC-Darknet2020,8 application categories,D1,Exact duplicates removed,"9,674 rows removed",0.767,0.449,unseen host,-0.027,-0.009
+darknet_app,CIC-Darknet2020,8 application categories,D2,Conflicting duplicates removed,"1,716 rows removed",0.811,0.474,unseen host,0.044,0.024
+darknet_app,CIC-Darknet2020,8 application categories,D3,Invalid values cleaned,30 NaN/inf cells and 189 negative times set to 0,0.812,0.473,unseen host,0.001,-0.0
+darknet_app,CIC-Darknet2020,8 application categories,D4,Constant columns dropped,15 columns dropped,0.815,0.461,unseen host,0.003,-0.013
+darknet_app,CIC-Darknet2020,8 application categories,E1,Idle timestamp bug zeroed,56.1% of rows fixed,0.761,0.435,unseen host,-0.054,-0.025
+darknet_app,CIC-Darknet2020,8 application categories,E2,Time units unified,units already consistent (no change),0.761,0.435,unseen host,0.0,0.0
+darknet_app,CIC-Darknet2020,8 application categories,S1,Single-feature shortcuts dropped,no feature above 0.90 (no change),0.761,0.435,unseen host,0.0,0.0
+darknet_app,CIC-Darknet2020,8 application categories,S2,Ports/protocol dropped,"dropped Src Port, Dst Port, Protocol",0.734,0.423,unseen host,-0.027,-0.013
+darknet_app,CIC-Darknet2020,8 application categories,C1,Host weighting,"1,908 hosts",0.728,0.434,unseen host,-0.006,0.011
+darknet_app,CIC-Darknet2020,8 application categories,C2,Day weighting,27 days,0.713,0.439,unseen host,-0.015,0.005
+darknet_app,CIC-Darknet2020,8 application categories,C3,log1p (speed fingerprint),log1p on heavy-tailed features,0.712,0.445,unseen host,-0.001,0.006
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,baseline,as published (nothing removed),"60,000 flows sampled",0.994,0.988,unseen host,,
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,D1,Exact duplicates removed,"2,371 rows removed",0.994,0.99,unseen host,0.0,0.002
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,D2,Conflicting duplicates removed,50 rows removed,0.994,0.986,unseen host,-0.0,-0.004
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,D3,Invalid values cleaned,"252 NaN/inf cells and 62,945 negative times set to 0",0.994,0.989,unseen host,0.0,0.003
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,D4,Constant columns dropped,0 columns dropped,0.994,0.989,unseen host,0.0,0.0
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,E1,Idle timestamp bug zeroed,skipped (not applicable to this dataset),0.994,0.989,unseen host,0.0,0.0
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,E2,Time units unified,skipped (not applicable to this dataset),0.994,0.989,unseen host,0.0,0.0
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,S1,Single-feature shortcuts dropped,1 dropped: PacketLengthMode,0.993,0.975,unseen host,-0.002,-0.013
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,S2,Ports/protocol dropped,"dropped SourcePort, DestinationPort",0.993,0.977,unseen host,-0.0,0.001
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,C1,Host weighting,577 hosts,0.992,0.978,unseen host,-0.001,0.001
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,C2,Day weighting,28 days,0.991,0.97,unseen host,-0.001,-0.008
+doh_l1,CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,C3,log1p (speed fingerprint),log1p on heavy-tailed features,0.991,0.97,unseen host,0.0,0.0
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,baseline,as published (nothing removed),"59,999 flows sampled",0.999,0.954,unseen host,,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,D1,Exact duplicates removed,481 rows removed,0.999,0.951,unseen host,-0.0,-0.003
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,D2,Conflicting duplicates removed,0 rows removed,0.999,0.951,unseen host,0.0,0.0
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,D3,Invalid values cleaned,"90 NaN/inf cells and 55,592 negative times set to 0",0.999,0.951,unseen host,-0.0,-0.001
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,D4,Constant columns dropped,0 columns dropped,0.999,0.951,unseen host,0.0,0.0
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,E1,Idle timestamp bug zeroed,skipped (not applicable to this dataset),0.999,0.951,unseen host,0.0,0.0
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,E2,Time units unified,skipped (not applicable to this dataset),0.999,0.951,unseen host,0.0,0.0
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,S1,Single-feature shortcuts dropped,"2 dropped: PacketLengthMedian, PacketLengthMode",0.995,0.928,unseen host,-0.003,-0.022
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,S2,Ports/protocol dropped,"dropped SourcePort, DestinationPort",0.996,0.932,unseen host,0.0,0.004
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,C1,Host weighting,21 hosts,0.996,0.921,unseen host,0.0,-0.011
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,C2,Day weighting,28 days,0.996,0.919,unseen host,-0.0,-0.002
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,C3,log1p (speed fingerprint),log1p on heavy-tailed features,0.996,0.919,unseen host,-0.0,0.0
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),baseline,as published (nothing removed),"59,999 flows sampled",0.987,0.703,unseen host,,
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),D1,Exact duplicates removed,"5,723 rows removed",0.986,0.693,unseen host,-0.001,-0.01
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),D2,Conflicting duplicates removed,12 rows removed,0.987,0.681,unseen host,0.001,-0.012
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),D3,Invalid values cleaned,2 NaN/inf cells and 346 negative times set to 0,0.987,0.695,unseen host,0.0,0.014
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),D4,Constant columns dropped,2 columns dropped,0.985,0.701,unseen host,-0.002,0.006
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),E1,Idle timestamp bug zeroed,0.0% of rows fixed,0.985,0.701,unseen host,0.0,0.0
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),E2,Time units unified,skipped (not applicable to this dataset),0.985,0.701,unseen host,0.0,0.0
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),S1,Single-feature shortcuts dropped,no feature above 0.90 (no change),0.985,0.701,unseen host,0.0,0.0
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),S2,Ports/protocol dropped,"dropped Source Port, Destination Port, Protocol",0.976,0.673,unseen host,-0.01,-0.028
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),C1,Host weighting,604 hosts,0.975,0.669,unseen host,-0.001,-0.005
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),C2,Day weighting,skipped (not applicable to this dataset),0.975,0.669,unseen host,0.0,0.0
+tor_a,ISCX-Tor2016,Tor vs non-Tor (scenario A),C3,log1p (speed fingerprint),log1p on heavy-tailed features,0.975,0.668,unseen host,-0.0,-0.0
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),baseline,as published (nothing removed),"14,508 flows sampled",0.931,0.093,unseen host,,
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),D1,Exact duplicates removed,73 rows removed,0.939,0.098,unseen host,0.008,0.004
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),D2,Conflicting duplicates removed,98 rows removed,0.941,0.098,unseen host,0.002,0.0
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),D3,Invalid values cleaned,2 NaN/inf cells and 407 negative times set to 0,0.94,0.102,unseen host,-0.001,0.004
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),D4,Constant columns dropped,2 columns dropped,0.937,0.092,unseen host,-0.003,-0.01
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),E1,Idle timestamp bug zeroed,0.0% of rows fixed,0.937,0.092,unseen host,0.0,0.0
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),E2,Time units unified,skipped (not applicable to this dataset),0.937,0.092,unseen host,0.0,0.0
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),S1,Single-feature shortcuts dropped,no feature above 0.90 (no change),0.937,0.092,unseen host,0.0,0.0
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),S2,Ports/protocol dropped,"dropped Source Port, Destination Port, Protocol",0.743,0.202,unseen host,-0.193,0.11
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),C1,Host weighting,10 hosts,0.743,0.205,unseen host,-0.0,0.003
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),C2,Day weighting,skipped (not applicable to this dataset),0.743,0.205,unseen host,0.0,0.0
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),C3,log1p (speed fingerprint),log1p on heavy-tailed features,0.743,0.206,unseen host,-0.0,0.001
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",baseline,as published (nothing removed),"18,758 flows sampled",0.862,,not testable,,
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",D1,Exact duplicates removed,706 rows removed,0.873,,not testable,0.01,
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",D2,Conflicting duplicates removed,68 rows removed,0.874,,not testable,0.001,
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",D3,Invalid values cleaned,"0 NaN/inf cells and 52,258 negative times set to 0",0.877,,not testable,0.003,
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",D4,Constant columns dropped,0 columns dropped,0.877,,not testable,0.0,
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",E1,Idle timestamp bug zeroed,skipped (not applicable to this dataset),0.877,,not testable,0.0,0.0
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",E2,Time units unified,skipped (not applicable to this dataset),0.877,,not testable,0.0,0.0
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",S1,Single-feature shortcuts dropped,no feature above 0.90 (no change),0.877,,not testable,0.0,
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",S2,Ports/protocol dropped,skipped (not applicable to this dataset),0.877,,not testable,0.0,0.0
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",C1,Host weighting,skipped (not applicable to this dataset),0.877,,not testable,0.0,0.0
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",C2,Day weighting,skipped (not applicable to this dataset),0.877,,not testable,0.0,0.0
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",C3,log1p (speed fingerprint),log1p on heavy-tailed features,0.874,,not testable,-0.002,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,baseline,as published (nothing removed),"33,711 flows sampled",0.996,0.996,unseen host,,
+vnat,VNAT (MIT Lincoln Lab),5 application categories,D1,Exact duplicates removed,"20,199 rows removed",0.997,0.995,unseen host,0.0,-0.001
+vnat,VNAT (MIT Lincoln Lab),5 application categories,D2,Conflicting duplicates removed,0 rows removed,0.997,0.995,unseen host,0.0,0.0
+vnat,VNAT (MIT Lincoln Lab),5 application categories,D3,Invalid values cleaned,0 NaN/inf cells and 246 negative times set to 0,0.997,0.995,unseen host,0.0,0.0
+vnat,VNAT (MIT Lincoln Lab),5 application categories,D4,Constant columns dropped,0 columns dropped,0.997,0.995,unseen host,0.0,0.0
+vnat,VNAT (MIT Lincoln Lab),5 application categories,E1,Idle timestamp bug zeroed,skipped (not applicable to this dataset),0.997,0.995,unseen host,0.0,0.0
+vnat,VNAT (MIT Lincoln Lab),5 application categories,E2,Time units unified,skipped (not applicable to this dataset),0.997,0.995,unseen host,0.0,0.0
+vnat,VNAT (MIT Lincoln Lab),5 application categories,S1,Single-feature shortcuts dropped,no feature above 0.90 (no change),0.997,0.995,unseen host,0.0,0.0
+vnat,VNAT (MIT Lincoln Lab),5 application categories,S2,Ports/protocol dropped,"dropped src_port, dst_port, proto",0.997,0.979,unseen host,0.0,-0.015
+vnat,VNAT (MIT Lincoln Lab),5 application categories,C1,Host weighting,164 hosts,0.997,0.983,unseen host,0.001,0.004
+vnat,VNAT (MIT Lincoln Lab),5 application categories,C2,Day weighting,29 days,0.997,0.995,unseen host,-0.001,0.012
+vnat,VNAT (MIT Lincoln Lab),5 application categories,C3,log1p (speed fingerprint),log1p on heavy-tailed features,0.997,0.997,unseen host,0.0,0.002
+own,Own dataset (case study),6 protocol classes,baseline,as published (nothing removed),"59,997 flows sampled",0.999,0.809,unseen host,,
+own,Own dataset (case study),6 protocol classes,D1,Exact duplicates removed,"9,471 rows removed",1.0,0.827,unseen host,0.0,0.017
+own,Own dataset (case study),6 protocol classes,D2,Conflicting duplicates removed,0 rows removed,1.0,0.827,unseen host,0.0,0.0
+own,Own dataset (case study),6 protocol classes,D3,Invalid values cleaned,"6 NaN/inf cells and 1,069 negative times set to 0",1.0,0.828,unseen host,0.0,0.001
+own,Own dataset (case study),6 protocol classes,D4,Constant columns dropped,1 columns dropped,1.0,0.811,unseen host,0.0,-0.017
+own,Own dataset (case study),6 protocol classes,E1,Idle timestamp bug zeroed,5.0% of rows fixed,0.999,0.801,unseen host,-0.0,-0.01
+own,Own dataset (case study),6 protocol classes,E2,Time units unified,29.6% of rows converted from µs to s,0.999,0.805,unseen host,-0.0,0.004
+own,Own dataset (case study),6 protocol classes,S1,Single-feature shortcuts dropped,"2 dropped: Fwd Packet Length Mean, Fwd Segment Size Avg",1.0,0.806,unseen host,0.0,0.001
+own,Own dataset (case study),6 protocol classes,S2,Ports/protocol dropped,"dropped Src Port, Dst Port, Protocol",0.999,0.701,unseen host,-0.0,-0.104
+own,Own dataset (case study),6 protocol classes,C1,Host weighting,327 hosts,0.999,0.724,unseen host,-0.0,0.022
+own,Own dataset (case study),6 protocol classes,C2,Day weighting,28 days,0.999,0.685,unseen host,0.0,-0.038
+own,Own dataset (case study),6 protocol classes,C3,log1p (speed fingerprint),log1p on heavy-tailed features,0.999,0.713,unseen host,-0.0,0.028

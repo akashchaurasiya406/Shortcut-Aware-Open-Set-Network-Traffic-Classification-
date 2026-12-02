@@ -1,0 +1,111 @@
+{
+ "dataset": "Own dataset (case study)",
+ "task": "6 protocol classes",
+ "extractor": "CICFlowMeter (two versions)",
+ "flows": 249792,
+ "classes": 6,
+ "features": 76,
+ "notes": [
+  "not public; used as the motivating case study"
+ ],
+ "findings": [
+  {
+   "code": "D1",
+   "check": "Exact duplicate rows",
+   "value": 21.96,
+   "severity": "FAIL",
+   "detail": "21.96% of rows are exact copies"
+  },
+  {
+   "code": "D2",
+   "check": "Conflicting duplicates",
+   "value": 0.002,
+   "severity": "WARN",
+   "detail": "0.002% of distinct feature vectors carry more than one label"
+  },
+  {
+   "code": "D3",
+   "check": "Invalid values",
+   "value": 0.0,
+   "severity": "WARN",
+   "detail": "0.000% NaN/inf cells; negative time columns: ['Flow IAT Min', 'Fwd IAT Min', 'Bwd IAT Min']"
+  },
+  {
+   "code": "D4",
+   "check": "Constant columns",
+   "value": 1,
+   "severity": "WARN",
+   "detail": "Bwd URG Flags"
+  },
+  {
+   "code": "E1",
+   "check": "Extractor timestamp bug (Idle > Duration)",
+   "value": 100.0,
+   "severity": "FAIL",
+   "detail": "share of rows per class: other 100%, DNS 0%, FTP 0%, HTTPS 0%"
+  },
+  {
+   "code": "E2",
+   "check": "Mixed time units",
+   "value": 40.3,
+   "severity": "FAIL",
+   "detail": "seconds 60% / microseconds 40% of rows; \u00b5s share per class: DNS 100%, FTP 16%, HTTPS 0%, SSH 43%, VPN 0%, other 100%"
+  },
+  {
+   "code": "S1",
+   "check": "Single-feature predictability",
+   "value": 0.958,
+   "severity": "FAIL",
+   "detail": "best: Packet Length Max (0.958); 15 features > 0.80; chance \u2248 0.17"
+  },
+  {
+   "code": "S2",
+   "check": "Identifier predictability (ports/protocol)",
+   "value": 0.855,
+   "severity": "WARN",
+   "detail": "Dst Port 0.85, Src Port 0.34, Protocol 0.21"
+  },
+  {
+   "code": "C1",
+   "check": "Label vs capture host (NMI)",
+   "value": 0.864,
+   "severity": "FAIL",
+   "detail": "546 hosts"
+  },
+  {
+   "code": "C2",
+   "check": "Label vs capture day (NMI)",
+   "value": 0.816,
+   "severity": "FAIL",
+   "detail": "33 days"
+  },
+  {
+   "code": "C3",
+   "check": "Host recoverable inside a class",
+   "value": 0.891,
+   "severity": "WARN",
+   "detail": "FTP: 1.00 over 2 hosts; SSH: 1.00 over 2 hosts; other: 0.86 over 7 hosts; HTTPS: 0.89 over 10 hosts"
+  }
+ ],
+ "top_single_features": {
+  "Packet Length Max": 0.958,
+  "Fwd Packet Length Mean": 0.912,
+  "Fwd Segment Size Avg": 0.912,
+  "Subflow Fwd Bytes": 0.908,
+  "Flow Duration": 0.905,
+  "Fwd Packet Length Max": 0.899,
+  "Average Packet Size": 0.865,
+  "Subflow Fwd Packets": 0.856,
+  "Packet Length Mean": 0.855,
+  "Subflow Bwd Bytes": 0.853
+ },
+ "accuracy": {
+  "as_published": 0.9997555555515061,
+  "random_clean": 0.9997733149047415,
+  "host_disjoint": 0.6795799586531545,
+  "host_disjoint_classes": 6,
+  "time_forward": 0.999522476527359,
+  "worst_honest": 0.6795799586531545,
+  "inflation": 0.3201755968983516
+ }
+}

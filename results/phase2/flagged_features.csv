@@ -1,0 +1,17 @@
+feature
+Packet Length Max
+Fwd Segment Size Avg
+Fwd Packet Length Mean
+Subflow Fwd Bytes
+Fwd Packet Length Max
+Average Packet Size
+Packet Length Mean
+Subflow Fwd Packets
+Subflow Bwd Bytes
+Bwd Header Length
+Flow IAT Std
+Fwd Act Data Pkts
+Fwd IAT Std
+Fwd IAT Mean
+Packet Length Std
+Packet Length Variance

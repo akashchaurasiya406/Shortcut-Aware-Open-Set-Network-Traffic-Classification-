@@ -1,0 +1,46 @@
+  darknet_cat unknown=Non-Tor: AUROC maxprob 0.90 knn 0.86 iforest 0.68 | new-class recall retrain 0.10 replay 0.38
+  darknet_cat unknown=NonVPN: AUROC maxprob 0.60 knn 0.28 iforest 0.52 | new-class recall retrain 0.01 replay 0.15
+  darknet_cat unknown=Tor: AUROC maxprob 0.72 knn 0.97 iforest 0.96 | new-class recall retrain 0.07 replay 0.26
+  darknet_cat unknown=VPN: AUROC maxprob 0.80 knn 0.53 iforest 0.58 | new-class recall retrain 0.00 replay 0.00
+  darknet_app unknown=audio-streaming: AUROC maxprob 0.65 knn 0.63 iforest 0.61 | new-class recall retrain 0.00 replay 0.00
+  darknet_app unknown=browsing: AUROC maxprob 0.54 knn 0.74 iforest 0.50 | new-class recall retrain 0.03 replay 0.25
+  darknet_app unknown=chat: AUROC maxprob 0.67 knn 0.40 iforest 0.38 | new-class recall retrain 0.00 replay 0.16
+  darknet_app unknown=email: AUROC maxprob 0.56 knn 0.65 iforest 0.55 | new-class recall retrain 0.00 replay 0.00
+  darknet_app unknown=file-transfer: AUROC maxprob 0.53 knn 0.51 iforest 0.52 | new-class recall retrain 0.00 replay 0.00
+  darknet_app unknown=p2p: AUROC maxprob 0.62 knn 0.75 iforest 0.56 | new-class recall retrain 0.20 replay 0.47
+  darknet_app unknown=video-streaming: AUROC maxprob 0.54 knn 0.58 iforest 0.57 | new-class recall retrain 0.00 replay 0.00
+  darknet_app unknown=voip: AUROC maxprob 0.62 knn 0.42 iforest 0.40 | new-class recall retrain 0.04 replay 0.06
+  tor_b unknown=AUDIO: AUROC maxprob 0.80 knn 0.54 iforest 0.85 | new-class recall retrain 0.04 replay 0.14
+  tor_b unknown=BROWSING: AUROC maxprob 0.89 knn 0.61 iforest 0.83 | new-class recall retrain 0.00 replay 0.00
+  tor_b unknown=CHAT: AUROC maxprob 0.79 knn 0.61 iforest 0.86 | new-class recall retrain 0.01 replay 0.02
+  tor_b unknown=FILE-TRANSFER: AUROC maxprob 0.78 knn 0.76 iforest 0.54 | new-class recall retrain 0.02 replay 0.04
+  tor_b unknown=MAIL: AUROC maxprob 0.82 knn 0.65 iforest 0.72 | new-class recall retrain 0.00 replay 0.01
+  tor_b unknown=P2P: AUROC maxprob 0.70 knn 0.90 iforest 0.40 | new-class recall retrain 0.28 replay 0.60
+  tor_b unknown=VIDEO: AUROC maxprob 0.80 knn 0.72 iforest 0.66 | new-class recall retrain 0.03 replay 0.05
+  tor_b unknown=VOIP: AUROC maxprob 0.87 knn 0.89 iforest 0.48 | new-class recall retrain 0.58 replay 0.62
+  vnat unknown=chat: AUROC maxprob 0.99 knn 0.98 iforest 0.91 | new-class recall retrain 0.62 replay 0.76
+  vnat unknown=command: AUROC maxprob 0.98 knn 0.91 iforest 0.49 | new-class recall retrain 0.69 replay 0.88
+  vnat unknown=file_transfer: AUROC maxprob 0.99 knn 0.98 iforest 0.42 | new-class recall retrain 0.91 replay 0.91
+  vnat unknown=streaming: AUROC maxprob 1.00 knn 0.99 iforest 0.86 | new-class recall retrain 0.90 replay 0.89
+  vnat unknown=voip: AUROC maxprob 0.99 knn 0.97 iforest 0.47 | new-class recall retrain 0.97 replay 0.97
+  iscx_vpn unknown=BROWSING: AUROC maxprob 0.86 knn 0.85 iforest 0.70 | new-class recall retrain 0.01 replay 0.12
+  iscx_vpn unknown=CHAT: AUROC maxprob 0.82 knn 0.68 iforest 0.62 | new-class recall retrain 0.00 replay 0.06
+  iscx_vpn unknown=FT: AUROC maxprob 0.87 knn 0.76 iforest 0.61 | new-class recall retrain 0.01 replay 0.07
+  iscx_vpn unknown=MAIL: AUROC maxprob 0.85 knn 0.63 iforest 0.47 | new-class recall retrain 0.03 replay 0.10
+  iscx_vpn unknown=P2P: AUROC maxprob 0.84 knn 0.58 iforest 0.50 | new-class recall retrain 0.14 replay 0.23
+  iscx_vpn unknown=STREAMING: AUROC maxprob 0.87 knn 0.86 iforest 0.56 | new-class recall retrain 0.01 replay 0.17
+  iscx_vpn unknown=VOIP: AUROC maxprob 0.90 knn 0.89 iforest 0.50 | new-class recall retrain 0.89 replay 0.93
+                                                                    auroc_maxprob  auroc_knn  auroc_iforest  new_recall_retrain  new_recall_replay  old_recall_retrain  old_recall_replay
+dataset                task                                                                                                                                                              
+CIC-Darknet2020        8 application categories                             0.591      0.585          0.511               0.034              0.117               0.504              0.487
+                       Tor / Non-Tor / VPN / NonVPN                         0.752      0.661          0.686               0.045              0.196               0.924              0.901
+ISCX VPN-nonVPN 2016   7 application categories (scenario B, 15 s)          0.859      0.749          0.566               0.156              0.238               0.878              0.828
+ISCX-Tor2016           8 Tor application categories (scenario B)            0.807      0.710          0.667               0.120              0.185               0.727              0.745
+VNAT (MIT Lincoln Lab) 5 application categories                             0.989      0.967          0.629               0.817              0.883               0.989              0.977
+  cross ISCX-Tor2016 -> CIC-Darknet2020 standard: macro-F1 0.751 (Tor recall 0.48)
+  cross ISCX-Tor2016 -> CIC-Darknet2020 R1: macro-F1 0.647 (Tor recall 0.44)
+  cross ISCX-Tor2016 -> CIC-Darknet2020 RobustFlow: macro-F1 0.754 (Tor recall 0.65)
+  cross CIC-Darknet2020 -> ISCX-Tor2016 standard: macro-F1 0.427 (Tor recall 0.01)
+  cross CIC-Darknet2020 -> ISCX-Tor2016 R1: macro-F1 0.434 (Tor recall 0.01)
+  cross CIC-Darknet2020 -> ISCX-Tor2016 RobustFlow: macro-F1 0.596 (Tor recall 0.34)
+  shared features: 23

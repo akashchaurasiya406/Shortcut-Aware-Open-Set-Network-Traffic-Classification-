@@ -1,0 +1,33 @@
+dataset,task,split,unknown,auroc_maxprob,auroc_knn,auroc_iforest,new_recall_retrain,old_recall_retrain,new_recall_replay,old_recall_replay
+CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,time-forward,Non-Tor,0.901,0.861,0.676,0.096,0.867,0.377,0.852
+CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,time-forward,NonVPN,0.596,0.281,0.523,0.008,0.981,0.146,0.963
+CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,time-forward,Tor,0.716,0.974,0.965,0.074,0.87,0.258,0.836
+CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,time-forward,VPN,0.796,0.526,0.581,0.0,0.978,0.004,0.954
+CIC-Darknet2020,8 application categories,time-forward,audio-streaming,0.647,0.63,0.608,0.0,0.548,0.0,0.536
+CIC-Darknet2020,8 application categories,time-forward,browsing,0.539,0.741,0.501,0.03,0.513,0.249,0.432
+CIC-Darknet2020,8 application categories,time-forward,chat,0.668,0.404,0.38,0.0,0.448,0.16,0.464
+CIC-Darknet2020,8 application categories,time-forward,email,0.561,0.646,0.549,0.0,0.49,0.001,0.537
+CIC-Darknet2020,8 application categories,time-forward,file-transfer,0.527,0.508,0.517,0.0,0.575,0.0,0.544
+CIC-Darknet2020,8 application categories,time-forward,p2p,0.62,0.753,0.557,0.197,0.446,0.467,0.415
+CIC-Darknet2020,8 application categories,time-forward,video-streaming,0.541,0.576,0.571,0.0,0.515,0.002,0.504
+CIC-Darknet2020,8 application categories,time-forward,voip,0.623,0.42,0.402,0.045,0.494,0.059,0.468
+ISCX-Tor2016,8 Tor application categories (scenario B),random (no timestamps),AUDIO,0.803,0.536,0.852,0.039,0.721,0.143,0.743
+ISCX-Tor2016,8 Tor application categories (scenario B),random (no timestamps),BROWSING,0.894,0.611,0.83,0.0,0.813,0.003,0.808
+ISCX-Tor2016,8 Tor application categories (scenario B),random (no timestamps),CHAT,0.785,0.615,0.857,0.007,0.765,0.021,0.766
+ISCX-Tor2016,8 Tor application categories (scenario B),random (no timestamps),FILE-TRANSFER,0.783,0.762,0.541,0.02,0.69,0.036,0.727
+ISCX-Tor2016,8 Tor application categories (scenario B),random (no timestamps),MAIL,0.82,0.649,0.717,0.0,0.772,0.007,0.781
+ISCX-Tor2016,8 Tor application categories (scenario B),random (no timestamps),P2P,0.701,0.898,0.399,0.28,0.672,0.602,0.688
+ISCX-Tor2016,8 Tor application categories (scenario B),random (no timestamps),VIDEO,0.801,0.72,0.658,0.03,0.714,0.053,0.767
+ISCX-Tor2016,8 Tor application categories (scenario B),random (no timestamps),VOIP,0.871,0.892,0.482,0.581,0.672,0.615,0.681
+VNAT (MIT Lincoln Lab),5 application categories,time-forward,chat,0.989,0.985,0.911,0.616,0.983,0.763,0.974
+VNAT (MIT Lincoln Lab),5 application categories,time-forward,command,0.975,0.915,0.488,0.686,0.986,0.875,0.974
+VNAT (MIT Lincoln Lab),5 application categories,time-forward,file_transfer,0.994,0.976,0.42,0.906,0.992,0.907,0.979
+VNAT (MIT Lincoln Lab),5 application categories,time-forward,streaming,0.998,0.991,0.856,0.905,0.994,0.894,0.987
+VNAT (MIT Lincoln Lab),5 application categories,time-forward,voip,0.988,0.97,0.472,0.974,0.988,0.974,0.971
+ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random (no timestamps),BROWSING,0.857,0.846,0.703,0.008,0.886,0.124,0.83
+ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random (no timestamps),CHAT,0.823,0.678,0.619,0.005,0.906,0.057,0.859
+ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random (no timestamps),FT,0.868,0.761,0.608,0.01,0.897,0.067,0.864
+ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random (no timestamps),MAIL,0.854,0.634,0.468,0.025,0.873,0.096,0.81
+ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random (no timestamps),P2P,0.84,0.579,0.497,0.14,0.865,0.226,0.824
+ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random (no timestamps),STREAMING,0.869,0.86,0.564,0.011,0.872,0.168,0.82
+ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random (no timestamps),VOIP,0.901,0.886,0.502,0.893,0.845,0.927,0.788

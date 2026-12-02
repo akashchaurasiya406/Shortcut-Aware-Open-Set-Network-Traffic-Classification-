@@ -1,0 +1,5 @@
+id,dataset,task,split,variant,macro_f1,bal_acc,classes,info
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random_clean,standard,0.8744376070039932,0.8672054264984727,7,
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random_clean,R1,0.8728608462286844,0.8658783426445977,7,
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random_clean,R1+W,0.8728608462286844,0.8658783426445977,7,
+iscx_vpn,ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random_clean,select,0.8728608462286844,0.8658783426445977,7,R1 ()

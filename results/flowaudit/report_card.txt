@@ -1,0 +1,124 @@
+
+=== CIC-Darknet2020 – 8 application categories (158,616 flows, extractor CICFlowMeter-V3)
+  [FAIL] D1 Exact duplicate rows: 33.55  – 33.55% of rows are exact copies
+  [WARN] D2 Conflicting duplicates: 2.438  – 2.438% of distinct feature vectors carry more than one label
+  [WARN] D3 Invalid values: 0.001  – 0.001% NaN/inf cells; negative time columns: ['Flow IAT Min', 'Fwd IAT Min', 'Bwd IAT Min']
+  [WARN] D4 Constant columns: 15  – Bwd PSH Flags, Fwd URG Flags, Bwd URG Flags, URG Flag Count, CWE Flag Count, ECE Flag Count
+  [FAIL] E1 Extractor timestamp bug (Idle > Duration): 65.3  – share of rows per class: p2p 65%, browsing 59%, file-transfer 53%, video-streaming 48%
+  [OK  ] E2 Mixed time units: 0.0  – seconds 0% / microseconds 100% of rows; µs share per class: audio-streaming 100%, browsing 100%, chat 100%, email 100%, file-transfer 100%, p2p 100%, video-streaming 100%, voip 100%
+  [OK  ] S1 Single-feature predictability: 0.39  – best: Flow IAT Max (0.390); 0 features > 0.80; chance ≈ 0.12
+  [OK  ] S2 Identifier predictability (ports/protocol): 0.313  – Dst Port 0.31, Src Port 0.21, Protocol 0.09
+  [WARN] C1 Label vs capture host (NMI): 0.397  – 4026 hosts
+  [FAIL] C2 Label vs capture day (NMI): 0.609  – 27 days
+  [WARN] C3 Host recoverable inside a class: 0.888  – audio-streaming: 0.88 over 10 hosts; chat: 0.53 over 10 hosts; browsing: 0.64 over 10 hosts; email: 0.63 over 10 hosts; file-transfer: 0.88 over 10 hosts
+  accuracy: as_published=0.804, random_clean=0.756, host_disjoint=0.472, host_disjoint_classes=8, time_forward=0.466, worst_honest=0.466, inflation=0.338
+
+=== CIC-Darknet2020 – Tor / Non-Tor / VPN / NonVPN (158,616 flows, extractor CICFlowMeter-V3)
+  [FAIL] D1 Exact duplicate rows: 35.18  – 35.18% of rows are exact copies
+  [WARN] D2 Conflicting duplicates: 0.432  – 0.432% of distinct feature vectors carry more than one label
+  [WARN] D3 Invalid values: 0.001  – 0.001% NaN/inf cells; negative time columns: ['Flow IAT Min', 'Fwd IAT Min', 'Bwd IAT Min']
+  [WARN] D4 Constant columns: 15  – Bwd PSH Flags, Fwd URG Flags, Bwd URG Flags, URG Flag Count, CWE Flag Count, ECE Flag Count
+  [FAIL] E1 Extractor timestamp bug (Idle > Duration): 87.9  – share of rows per class: Tor 88%, Non-Tor 61%, NonVPN 29%, VPN 23%
+  [OK  ] E2 Mixed time units: 0.0  – seconds 0% / microseconds 100% of rows; µs share per class: Non-Tor 100%, NonVPN 100%, Tor 100%, VPN 100%
+  [OK  ] S1 Single-feature predictability: 0.66  – best: Flow IAT Min (0.660); 0 features > 0.80; chance ≈ 0.25
+  [OK  ] S2 Identifier predictability (ports/protocol): 0.478  – Dst Port 0.48, Src Port 0.36, Protocol 0.31
+  [WARN] C1 Label vs capture host (NMI): 0.483  – 4026 hosts
+  [FAIL] C2 Label vs capture day (NMI): 0.517  – 27 days
+  [FAIL] C3 Host recoverable inside a class: 0.994  – Non-Tor: 0.83 over 10 hosts; NonVPN: 0.51 over 10 hosts; Tor: 0.99 over 4 hosts; VPN: 0.79 over 10 hosts
+  accuracy: as_published=0.965, random_clean=0.943, host_disjoint=0.833, host_disjoint_classes=4, time_forward=0.799, worst_honest=0.799, inflation=0.166
+
+=== CIRA-CIC-DoHBrw-2020 – DoH vs non-DoH (120,000 flows, extractor DoHLyzer)
+  [FAIL] D1 Exact duplicate rows: 4.83  – 4.83% of rows are exact copies
+  [WARN] D2 Conflicting duplicates: 0.048  – 0.048% of distinct feature vectors carry more than one label
+  [WARN] D3 Invalid values: 0.032  – 0.032% NaN/inf cells; negative time columns: ['PacketTimeSkewFromMedian', 'PacketTimeSkewFromMode', 'PacketTimeCoefficientofVariation', 'ResponseTimeTimeVariance']
+  [OK  ] D4 Constant columns: 0  – 
+  [N/A ] E1 Extractor timestamp bug (Idle > Duration): None  – columns not available
+  [N/A ] E2 Mixed time units: None  – rate/count columns not available
+  [FAIL] S1 Single-feature predictability: 0.956  – best: PacketLengthMode (0.956); 9 features > 0.80; chance ≈ 0.50
+  [WARN] S2 Identifier predictability (ports/protocol): 0.719  – SourcePort 0.72, DestinationPort 0.50
+  [WARN] C1 Label vs capture host (NMI): 0.392  – 1044 hosts
+  [WARN] C2 Label vs capture day (NMI): 0.369  – 28 days
+  [FAIL] C3 Host recoverable inside a class: 0.988  – DoH: 0.45 over 10 hosts; NonDoH: 0.99 over 2 hosts
+  accuracy: as_published=0.995, random_clean=0.994, host_disjoint=0.855, host_disjoint_classes=2, time_forward=0.994, worst_honest=0.855, inflation=0.140
+
+=== CIRA-CIC-DoHBrw-2020 – benign vs malicious DoH (79,807 flows, extractor DoHLyzer)
+  [WARN] D1 Exact duplicate rows: 0.87  – 0.87% of rows are exact copies
+  [OK  ] D2 Conflicting duplicates: 0.0  – 0.000% of distinct feature vectors carry more than one label
+  [WARN] D3 Invalid values: 0.011  – 0.011% NaN/inf cells; negative time columns: ['PacketTimeSkewFromMedian', 'PacketTimeSkewFromMode', 'PacketTimeCoefficientofVariation', 'ResponseTimeTimeVariance']
+  [OK  ] D4 Constant columns: 0  – 
+  [N/A ] E1 Extractor timestamp bug (Idle > Duration): None  – columns not available
+  [N/A ] E2 Mixed time units: None  – rate/count columns not available
+  [FAIL] S1 Single-feature predictability: 0.988  – best: PacketLengthMode (0.988); 11 features > 0.80; chance ≈ 0.50
+  [WARN] S2 Identifier predictability (ports/protocol): 0.64  – SourcePort 0.64, DestinationPort 0.45
+  [WARN] C1 Label vs capture host (NMI): 0.32  – 21 hosts
+  [WARN] C2 Label vs capture day (NMI): 0.358  – 28 days
+  [FAIL] C3 Host recoverable inside a class: 0.974  – Benign: 0.97 over 7 hosts; Malicious: 0.46 over 10 hosts
+  accuracy: as_published=0.999, random_clean=0.999, host_disjoint=0.998, host_disjoint_classes=2, time_forward=0.947, worst_honest=0.947, inflation=0.052
+
+=== ISCX VPN-nonVPN 2016 – 7 application categories (scenario B, 15 s) (18,758 flows, extractor ISCXFlowMeter (time-based))
+  [FAIL] D1 Exact duplicate rows: 3.76  – 3.76% of rows are exact copies
+  [WARN] D2 Conflicting duplicates: 0.172  – 0.172% of distinct feature vectors carry more than one label
+  [WARN] D3 Invalid values: 0.0  – 0.000% NaN/inf cells; negative time columns: ['total_fiat', 'total_biat', 'min_fiat', 'min_biat']
+  [OK  ] D4 Constant columns: 0  – 
+  [N/A ] E1 Extractor timestamp bug (Idle > Duration): None  – columns not available
+  [N/A ] E2 Mixed time units: None  – rate/count columns not available
+  [OK  ] S1 Single-feature predictability: 0.393  – best: max_fiat (0.393); 0 features > 0.80; chance ≈ 0.14
+  [N/A ] C1 Label vs capture host (NMI): None  – no host information released
+  [N/A ] C2 Label vs capture day (NMI): None  – no timestamps released
+  accuracy: as_published=0.863, random_clean=0.873, worst_honest=0.873, inflation=-0.010
+
+=== Own dataset (case study) – 6 protocol classes (249,792 flows, extractor CICFlowMeter (two versions))
+  [FAIL] D1 Exact duplicate rows: 21.96  – 21.96% of rows are exact copies
+  [WARN] D2 Conflicting duplicates: 0.002  – 0.002% of distinct feature vectors carry more than one label
+  [WARN] D3 Invalid values: 0.0  – 0.000% NaN/inf cells; negative time columns: ['Flow IAT Min', 'Fwd IAT Min', 'Bwd IAT Min']
+  [WARN] D4 Constant columns: 1  – Bwd URG Flags
+  [FAIL] E1 Extractor timestamp bug (Idle > Duration): 100.0  – share of rows per class: other 100%, DNS 0%, FTP 0%, HTTPS 0%
+  [FAIL] E2 Mixed time units: 40.3  – seconds 60% / microseconds 40% of rows; µs share per class: DNS 100%, FTP 16%, HTTPS 0%, SSH 43%, VPN 0%, other 100%
+  [FAIL] S1 Single-feature predictability: 0.958  – best: Packet Length Max (0.958); 15 features > 0.80; chance ≈ 0.17
+  [WARN] S2 Identifier predictability (ports/protocol): 0.855  – Dst Port 0.85, Src Port 0.34, Protocol 0.21
+  [FAIL] C1 Label vs capture host (NMI): 0.864  – 546 hosts
+  [FAIL] C2 Label vs capture day (NMI): 0.816  – 33 days
+  [WARN] C3 Host recoverable inside a class: 0.891  – FTP: 1.00 over 2 hosts; SSH: 1.00 over 2 hosts; other: 0.86 over 7 hosts; HTTPS: 0.89 over 10 hosts
+  accuracy: as_published=1.000, random_clean=1.000, host_disjoint=0.680, host_disjoint_classes=6, time_forward=1.000, worst_honest=0.680, inflation=0.320
+
+=== ISCX-Tor2016 – Tor vs non-Tor (scenario A) (84,194 flows, extractor ISCXFlowMeter (5 s windows))
+  [FAIL] D1 Exact duplicate rows: 11.68  – 11.68% of rows are exact copies
+  [WARN] D2 Conflicting duplicates: 0.019  – 0.019% of distinct feature vectors carry more than one label
+  [WARN] D3 Invalid values: 0.001  – 0.001% NaN/inf cells; negative time columns: ['Flow IAT Min', 'Fwd IAT Min', 'Bwd IAT Min']
+  [WARN] D4 Constant columns: 2  – Active Std, Idle Std
+  [OK  ] E1 Extractor timestamp bug (Idle > Duration): 0.0  – share of rows per class: TOR 0%, nonTOR 0%
+  [N/A ] E2 Mixed time units: None  – rate/count columns not available
+  [WARN] S1 Single-feature predictability: 0.865  – best: Bwd IAT Max (0.865); 9 features > 0.80; chance ≈ 0.50
+  [WARN] S2 Identifier predictability (ports/protocol): 0.858  – Destination Port 0.86, Protocol 0.81, Source Port 0.74
+  [WARN] C1 Label vs capture host (NMI): 0.216  – 766 hosts
+  [N/A ] C2 Label vs capture day (NMI): None  – no timestamps released
+  [WARN] C3 Host recoverable inside a class: 0.789  – nonTOR: 0.79 over 10 hosts; TOR: 0.85 over 4 hosts
+  accuracy: as_published=0.989, random_clean=0.978, host_disjoint=0.792, host_disjoint_classes=2, worst_honest=0.792, inflation=0.197
+
+=== ISCX-Tor2016 – 8 Tor application categories (scenario B) (14,508 flows, extractor ISCXFlowMeter (5 s windows))
+  [WARN] D1 Exact duplicate rows: 0.5  – 0.50% of rows are exact copies
+  [WARN] D2 Conflicting duplicates: 0.285  – 0.285% of distinct feature vectors carry more than one label
+  [WARN] D3 Invalid values: 0.001  – 0.001% NaN/inf cells; negative time columns: ['Flow IAT Min', 'Fwd IAT Min', 'Bwd IAT Min']
+  [WARN] D4 Constant columns: 2  – Active Std, Idle Std
+  [OK  ] E1 Extractor timestamp bug (Idle > Duration): 0.0  – share of rows per class: AUDIO 0%, BROWSING 0%, CHAT 0%, FILE-TRANSFER 0%
+  [N/A ] E2 Mixed time units: None  – rate/count columns not available
+  [OK  ] S1 Single-feature predictability: 0.402  – best: Fwd IAT Mean (0.402); 0 features > 0.80; chance ≈ 0.12
+  [OK  ] S2 Identifier predictability (ports/protocol): 0.471  – Source Port 0.47, Destination Port 0.39, Protocol 0.06
+  [WARN] C1 Label vs capture host (NMI): 0.441  – 10 hosts
+  [N/A ] C2 Label vs capture day (NMI): None  – no timestamps released
+  [FAIL] C3 Host recoverable inside a class: 0.994  – CHAT: 0.75 over 3 hosts; VIDEO: 0.98 over 2 hosts; VOIP: 0.99 over 2 hosts
+  accuracy: as_published=0.929, random_clean=0.720, host_disjoint=0.203, host_disjoint_classes=7, worst_honest=0.203, inflation=0.726
+
+=== VNAT (MIT Lincoln Lab) – 5 application categories (33,711 flows, extractor own extraction from VNAT packet lists)
+  [FAIL] D1 Exact duplicate rows: 59.92  – 59.92% of rows are exact copies
+  [OK  ] D2 Conflicting duplicates: 0.0  – 0.000% of distinct feature vectors carry more than one label
+  [WARN] D3 Invalid values: 0.0  – 0.000% NaN/inf cells; negative time columns: ['iat_min']
+  [OK  ] D4 Constant columns: 0  – 
+  [N/A ] E1 Extractor timestamp bug (Idle > Duration): None  – columns not available
+  [N/A ] E2 Mixed time units: None  – rate/count columns not available
+  [WARN] S1 Single-feature predictability: 0.863  – best: len_bwd_min (0.863); 5 features > 0.80; chance ≈ 0.20
+  [WARN] S2 Identifier predictability (ports/protocol): 0.623  – dst_port 0.62, src_port 0.45, proto 0.27
+  [FAIL] C1 Label vs capture host (NMI): 0.651  – 165 hosts
+  [FAIL] C2 Label vs capture day (NMI): 0.65  – 29 days
+  [OK  ] C3 Host recoverable inside a class: 0.605  – streaming: 0.60 over 6 hosts; file_transfer: 0.28 over 9 hosts; command: 0.35 over 5 hosts; voip: 0.39 over 6 hosts
+  accuracy: as_published=0.997, random_clean=0.997, host_disjoint=0.783, host_disjoint_classes=5, time_forward=0.992, worst_honest=0.783, inflation=0.214

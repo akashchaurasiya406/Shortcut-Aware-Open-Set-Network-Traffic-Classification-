@@ -1,0 +1,97 @@
+  [darknet_cat] D1 Exact duplicates removed         random 0.940  honest 0.621  (10,538 rows removed)
+  [darknet_cat] D2 Conflicting duplicates removed   random 0.941  honest 0.570  (199 rows removed)
+  [darknet_cat] D3 Invalid values cleaned           random 0.941  honest 0.587  (38 NaN/inf cells and 185 negative times set to 0)
+  [darknet_cat] D4 Constant columns dropped         random 0.944  honest 0.621  (15 columns dropped)
+  [darknet_cat] E1 Idle timestamp bug zeroed        random 0.925  honest 0.573  (55.1% of rows fixed)
+  [darknet_cat] E2 Time units unified               random 0.925  honest 0.573  (units already consistent (no change))
+  [darknet_cat] S1 Single-feature shortcuts dropped random 0.925  honest 0.573  (no feature above 0.90 (no change))
+  [darknet_cat] S2 Ports/protocol dropped           random 0.921  honest 0.725  (dropped Src Port, Dst Port, Protocol)
+  [darknet_cat] C1 Host weighting                   random 0.914  honest 0.748  (2,058 hosts)
+  [darknet_cat] C2 Day weighting                    random 0.914  honest 0.735  (27 days)
+  [darknet_cat] C3 log1p (speed fingerprint)        random 0.910  honest 0.738  (log1p on heavy-tailed features)
+[darknet_cat] done in 63s
+report_card.csv and the side file are both open; table kept in per_check_effect.csv only
+  [darknet_app] D1 Exact duplicates removed         random 0.767  honest 0.449  (9,674 rows removed)
+  [darknet_app] D2 Conflicting duplicates removed   random 0.811  honest 0.474  (1,716 rows removed)
+  [darknet_app] D3 Invalid values cleaned           random 0.812  honest 0.473  (30 NaN/inf cells and 189 negative times set to 0)
+  [darknet_app] D4 Constant columns dropped         random 0.815  honest 0.461  (15 columns dropped)
+  [darknet_app] E1 Idle timestamp bug zeroed        random 0.761  honest 0.435  (56.1% of rows fixed)
+  [darknet_app] E2 Time units unified               random 0.761  honest 0.435  (units already consistent (no change))
+  [darknet_app] S1 Single-feature shortcuts dropped random 0.761  honest 0.435  (no feature above 0.90 (no change))
+  [darknet_app] S2 Ports/protocol dropped           random 0.734  honest 0.423  (dropped Src Port, Dst Port, Protocol)
+  [darknet_app] C1 Host weighting                   random 0.728  honest 0.434  (1,908 hosts)
+  [darknet_app] C2 Day weighting                    random 0.713  honest 0.439  (27 days)
+  [darknet_app] C3 log1p (speed fingerprint)        random 0.712  honest 0.445  (log1p on heavy-tailed features)
+[darknet_app] done in 69s
+report_card.csv and the side file are both open; table kept in per_check_effect.csv only
+  [doh_l1] D1 Exact duplicates removed         random 0.994  honest 0.990  (2,371 rows removed)
+  [doh_l1] D2 Conflicting duplicates removed   random 0.994  honest 0.986  (50 rows removed)
+  [doh_l1] D3 Invalid values cleaned           random 0.994  honest 0.989  (252 NaN/inf cells and 62,945 negative times set to 0)
+  [doh_l1] D4 Constant columns dropped         random 0.994  honest 0.989  (0 columns dropped)
+  [doh_l1] S1 Single-feature shortcuts dropped random 0.993  honest 0.975  (1 dropped: PacketLengthMode)
+  [doh_l1] S2 Ports/protocol dropped           random 0.993  honest 0.977  (dropped SourcePort, DestinationPort)
+  [doh_l1] C1 Host weighting                   random 0.992  honest 0.978  (577 hosts)
+  [doh_l1] C2 Day weighting                    random 0.991  honest 0.970  (28 days)
+  [doh_l1] C3 log1p (speed fingerprint)        random 0.991  honest 0.970  (log1p on heavy-tailed features)
+[doh_l1] done in 55s
+report_card.csv and the side file are both open; table kept in per_check_effect.csv only
+  [doh_l2] D1 Exact duplicates removed         random 0.999  honest 0.951  (481 rows removed)
+  [doh_l2] D2 Conflicting duplicates removed   random 0.999  honest 0.951  (0 rows removed)
+  [doh_l2] D3 Invalid values cleaned           random 0.999  honest 0.951  (90 NaN/inf cells and 55,592 negative times set to 0)
+  [doh_l2] D4 Constant columns dropped         random 0.999  honest 0.951  (0 columns dropped)
+  [doh_l2] S1 Single-feature shortcuts dropped random 0.995  honest 0.928  (2 dropped: PacketLengthMedian, PacketLengthMode)
+  [doh_l2] S2 Ports/protocol dropped           random 0.996  honest 0.932  (dropped SourcePort, DestinationPort)
+  [doh_l2] C1 Host weighting                   random 0.996  honest 0.921  (21 hosts)
+  [doh_l2] C2 Day weighting                    random 0.996  honest 0.919  (28 days)
+  [doh_l2] C3 log1p (speed fingerprint)        random 0.996  honest 0.919  (log1p on heavy-tailed features)
+[doh_l2] done in 51s
+report_card.csv and the side file are both open; table kept in per_check_effect.csv only
+  [tor_a] D1 Exact duplicates removed         random 0.986  honest 0.693  (5,723 rows removed)
+  [tor_a] D2 Conflicting duplicates removed   random 0.987  honest 0.681  (12 rows removed)
+  [tor_a] D3 Invalid values cleaned           random 0.987  honest 0.695  (2 NaN/inf cells and 346 negative times set to 0)
+  [tor_a] D4 Constant columns dropped         random 0.985  honest 0.701  (2 columns dropped)
+  [tor_a] E1 Idle timestamp bug zeroed        random 0.985  honest 0.701  (0.0% of rows fixed)
+  [tor_a] S1 Single-feature shortcuts dropped random 0.985  honest 0.701  (no feature above 0.90 (no change))
+  [tor_a] S2 Ports/protocol dropped           random 0.976  honest 0.673  (dropped Source Port, Destination Port, Protocol)
+  [tor_a] C1 Host weighting                   random 0.975  honest 0.669  (604 hosts)
+  [tor_a] C3 log1p (speed fingerprint)        random 0.975  honest 0.668  (log1p on heavy-tailed features)
+[tor_a] done in 29s
+report_card.csv and the side file are both open; table kept in per_check_effect.csv only
+  [tor_b] D1 Exact duplicates removed         random 0.939  honest 0.098  (73 rows removed)
+  [tor_b] D2 Conflicting duplicates removed   random 0.941  honest 0.098  (98 rows removed)
+  [tor_b] D3 Invalid values cleaned           random 0.940  honest 0.102  (2 NaN/inf cells and 407 negative times set to 0)
+  [tor_b] D4 Constant columns dropped         random 0.937  honest 0.092  (2 columns dropped)
+  [tor_b] E1 Idle timestamp bug zeroed        random 0.937  honest 0.092  (0.0% of rows fixed)
+  [tor_b] S1 Single-feature shortcuts dropped random 0.937  honest 0.092  (no feature above 0.90 (no change))
+  [tor_b] S2 Ports/protocol dropped           random 0.743  honest 0.202  (dropped Source Port, Destination Port, Protocol)
+  [tor_b] C1 Host weighting                   random 0.743  honest 0.205  (10 hosts)
+  [tor_b] C3 log1p (speed fingerprint)        random 0.743  honest 0.206  (log1p on heavy-tailed features)
+[tor_b] done in 13s
+report_card.csv and the side file are both open; table kept in per_check_effect.csv only
+  [iscx_vpn] D1 Exact duplicates removed         random 0.873  honest nan  (706 rows removed)
+  [iscx_vpn] D2 Conflicting duplicates removed   random 0.874  honest nan  (68 rows removed)
+  [iscx_vpn] D3 Invalid values cleaned           random 0.877  honest nan  (0 NaN/inf cells and 52,258 negative times set to 0)
+  [iscx_vpn] D4 Constant columns dropped         random 0.877  honest nan  (0 columns dropped)
+  [iscx_vpn] S1 Single-feature shortcuts dropped random 0.877  honest nan  (no feature above 0.90 (no change))
+  [iscx_vpn] C3 log1p (speed fingerprint)        random 0.874  honest nan  (log1p on heavy-tailed features)
+[iscx_vpn] done in 8s
+report_card.csv and the side file are both open; table kept in per_check_effect.csv only
+  [vnat] D1 Exact duplicates removed         random 0.997  honest 0.995  (20,199 rows removed)
+  [vnat] D2 Conflicting duplicates removed   random 0.997  honest 0.995  (0 rows removed)
+  [vnat] D3 Invalid values cleaned           random 0.997  honest 0.995  (0 NaN/inf cells and 246 negative times set to 0)
+  [vnat] D4 Constant columns dropped         random 0.997  honest 0.995  (0 columns dropped)
+  [vnat] S1 Single-feature shortcuts dropped random 0.997  honest 0.995  (no feature above 0.90 (no change))
+  [vnat] S2 Ports/protocol dropped           random 0.997  honest 0.979  (dropped src_port, dst_port, proto)
+  [vnat] C1 Host weighting                   random 0.997  honest 0.983  (164 hosts)
+  [vnat] C2 Day weighting                    random 0.997  honest 0.995  (29 days)
+  [vnat] C3 log1p (speed fingerprint)        random 0.997  honest 0.997  (log1p on heavy-tailed features)
+[vnat] done in 15s
+report_card.csv and the side file are both open; table kept in per_check_effect.csv only
+  [own] D1 Exact duplicates removed         random 1.000  honest 0.827  (9,471 rows removed)
+  [own] D2 Conflicting duplicates removed   random 1.000  honest 0.827  (0 rows removed)
+  [own] D3 Invalid values cleaned           random 1.000  honest 0.828  (6 NaN/inf cells and 1,069 negative times set to 0)
+  [own] D4 Constant columns dropped         random 1.000  honest 0.811  (1 columns dropped)
+  [own] E1 Idle timestamp bug zeroed        random 0.999  honest 0.801  (5.0% of rows fixed)
+[own] FAILED: TypeError("Invalid value '[0.       0.       0.       ... 0.61626  8.881295 0.      ]' for dtype 'int64'")
+[own] done in 18s
+report_card.csv and the side file are both open; table kept in per_check_effect.csv only

@@ -1,0 +1,110 @@
+{
+ "dataset": "ISCX-Tor2016",
+ "task": "Tor vs non-Tor (scenario A)",
+ "extractor": "ISCXFlowMeter (5 s windows)",
+ "flows": 84194,
+ "classes": 2,
+ "features": 23,
+ "notes": [
+  "released without timestamps: time checks impossible"
+ ],
+ "findings": [
+  {
+   "code": "D1",
+   "check": "Exact duplicate rows",
+   "value": 11.68,
+   "severity": "FAIL",
+   "detail": "11.68% of rows are exact copies"
+  },
+  {
+   "code": "D2",
+   "check": "Conflicting duplicates",
+   "value": 0.019,
+   "severity": "WARN",
+   "detail": "0.019% of distinct feature vectors carry more than one label"
+  },
+  {
+   "code": "D3",
+   "check": "Invalid values",
+   "value": 0.001,
+   "severity": "WARN",
+   "detail": "0.001% NaN/inf cells; negative time columns: ['Flow IAT Min', 'Fwd IAT Min', 'Bwd IAT Min']"
+  },
+  {
+   "code": "D4",
+   "check": "Constant columns",
+   "value": 2,
+   "severity": "WARN",
+   "detail": "Active Std, Idle Std"
+  },
+  {
+   "code": "E1",
+   "check": "Extractor timestamp bug (Idle > Duration)",
+   "value": 0.0,
+   "severity": "OK",
+   "detail": "share of rows per class: TOR 0%, nonTOR 0%"
+  },
+  {
+   "code": "E2",
+   "check": "Mixed time units",
+   "value": null,
+   "severity": "N/A",
+   "detail": "rate/count columns not available"
+  },
+  {
+   "code": "S1",
+   "check": "Single-feature predictability",
+   "value": 0.865,
+   "severity": "WARN",
+   "detail": "best: Bwd IAT Max (0.865); 9 features > 0.80; chance \u2248 0.50"
+  },
+  {
+   "code": "S2",
+   "check": "Identifier predictability (ports/protocol)",
+   "value": 0.858,
+   "severity": "WARN",
+   "detail": "Destination Port 0.86, Protocol 0.81, Source Port 0.74"
+  },
+  {
+   "code": "C1",
+   "check": "Label vs capture host (NMI)",
+   "value": 0.216,
+   "severity": "WARN",
+   "detail": "766 hosts"
+  },
+  {
+   "code": "C2",
+   "check": "Label vs capture day (NMI)",
+   "value": null,
+   "severity": "N/A",
+   "detail": "no timestamps released"
+  },
+  {
+   "code": "C3",
+   "check": "Host recoverable inside a class",
+   "value": 0.789,
+   "severity": "WARN",
+   "detail": "nonTOR: 0.79 over 10 hosts; TOR: 0.85 over 4 hosts"
+  }
+ ],
+ "top_single_features": {
+  "Bwd IAT Max": 0.865,
+  "Bwd IAT Std": 0.862,
+  "Bwd IAT Mean": 0.854,
+  "Fwd IAT Std": 0.836,
+  "Flow Bytes/s": 0.815,
+  "Fwd IAT Max": 0.811,
+  "Fwd IAT Mean": 0.81,
+  "Flow IAT Min": 0.808,
+  "Flow IAT Std": 0.803,
+  "Bwd IAT Min": 0.799
+ },
+ "accuracy": {
+  "as_published": 0.9886387336614623,
+  "random_clean": 0.9779729378019695,
+  "host_disjoint": 0.7918913360383886,
+  "host_disjoint_classes": 2,
+  "worst_honest": 0.7918913360383886,
+  "inflation": 0.1967473976230737
+ }
+}

@@ -1,0 +1,24 @@
+  loaded l1-nondoh.csv: 250,000 flows
+  loaded l2-benign.csv: 19,807 flows
+  loaded l2-malicious.csv: 249,836 flows
+  519,643 flows, 29 features
+  [binary] P1 paper (SMOTE before split): XGBoost acc 1.0000 F1 1.0000, RF acc 0.9985 F1 0.9985, KNN acc 0.9976 F1 0.9976  (46s)
+  [binary] P2 corrected (SMOTE on training only): XGBoost acc 1.0000 F1 0.9999, RF acc 0.9971 F1 0.9896, KNN acc 0.9963 F1 0.9866  (50s)
+  [binary] P3 unseen clients (133,689 test flows): XGBoost acc 0.9826 F1 0.6761, RF acc 0.9307 F1 0.5440, KNN acc 0.8658 F1 0.4975  (46s)
+  [binary] P4 later traffic (time-forward): XGBoost acc 0.9905 F1 0.9653, RF acc 0.9802 F1 0.9242, KNN acc 0.9622 F1 0.8629  (44s)
+  [multiclass] P1 paper (SMOTE before split): XGBoost acc 0.9893 F1 0.9893, RF acc 0.9706 F1 0.9706, KNN acc 0.9747 F1 0.9746  (182s)
+  [multiclass] P2 corrected (SMOTE on training only): XGBoost acc 0.9939 F1 0.9725, RF acc 0.9782 F1 0.9177, KNN acc 0.9724 F1 0.9157  (124s)
+  [multiclass] P3 unseen clients (246,671 test flows): XGBoost acc 0.9594 F1 0.8026, RF acc 0.9257 F1 0.7396, KNN acc 0.8570 F1 0.6749  (72s)
+  [multiclass] P4 later traffic (time-forward): XGBoost acc 0.9829 F1 0.9025, RF acc 0.9742 F1 0.8845, KNN acc 0.9572 F1 0.8473  (85s)
+
+Accuracy (paper reports binary 0.999 / multiclass 0.995):
+model                                                 KNN      RF  XGBoost
+task       protocol                                                       
+binary     P1 paper (SMOTE before split)           0.9976  0.9985   1.0000
+           P2 corrected (SMOTE on training only)   0.9963  0.9971   1.0000
+           P3 unseen clients (133,689 test flows)  0.8658  0.9307   0.9826
+           P4 later traffic (time-forward)         0.9622  0.9802   0.9905
+multiclass P1 paper (SMOTE before split)           0.9747  0.9706   0.9893
+           P2 corrected (SMOTE on training only)   0.9724  0.9782   0.9939
+           P3 unseen clients (246,671 test flows)  0.8570  0.9257   0.9594
+           P4 later traffic (time-forward)         0.9572  0.9742   0.9829

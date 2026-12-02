@@ -1,0 +1,109 @@
+{
+ "dataset": "CIC-Darknet2020",
+ "task": "8 application categories",
+ "extractor": "CICFlowMeter-V3",
+ "flows": 158616,
+ "classes": 8,
+ "features": 76,
+ "notes": [],
+ "findings": [
+  {
+   "code": "D1",
+   "check": "Exact duplicate rows",
+   "value": 33.55,
+   "severity": "FAIL",
+   "detail": "33.55% of rows are exact copies"
+  },
+  {
+   "code": "D2",
+   "check": "Conflicting duplicates",
+   "value": 2.438,
+   "severity": "WARN",
+   "detail": "2.438% of distinct feature vectors carry more than one label"
+  },
+  {
+   "code": "D3",
+   "check": "Invalid values",
+   "value": 0.001,
+   "severity": "WARN",
+   "detail": "0.001% NaN/inf cells; negative time columns: ['Flow IAT Min', 'Fwd IAT Min', 'Bwd IAT Min']"
+  },
+  {
+   "code": "D4",
+   "check": "Constant columns",
+   "value": 15,
+   "severity": "WARN",
+   "detail": "Bwd PSH Flags, Fwd URG Flags, Bwd URG Flags, URG Flag Count, CWE Flag Count, ECE Flag Count"
+  },
+  {
+   "code": "E1",
+   "check": "Extractor timestamp bug (Idle > Duration)",
+   "value": 65.3,
+   "severity": "FAIL",
+   "detail": "share of rows per class: p2p 65%, browsing 59%, file-transfer 53%, video-streaming 48%"
+  },
+  {
+   "code": "E2",
+   "check": "Mixed time units",
+   "value": 0.0,
+   "severity": "OK",
+   "detail": "seconds 0% / microseconds 100% of rows; \u00b5s share per class: audio-streaming 100%, browsing 100%, chat 100%, email 100%, file-transfer 100%, p2p 100%, video-streaming 100%, voip 100%"
+  },
+  {
+   "code": "S1",
+   "check": "Single-feature predictability",
+   "value": 0.39,
+   "severity": "OK",
+   "detail": "best: Flow IAT Max (0.390); 0 features > 0.80; chance \u2248 0.12"
+  },
+  {
+   "code": "S2",
+   "check": "Identifier predictability (ports/protocol)",
+   "value": 0.313,
+   "severity": "OK",
+   "detail": "Dst Port 0.31, Src Port 0.21, Protocol 0.09"
+  },
+  {
+   "code": "C1",
+   "check": "Label vs capture host (NMI)",
+   "value": 0.397,
+   "severity": "WARN",
+   "detail": "4026 hosts"
+  },
+  {
+   "code": "C2",
+   "check": "Label vs capture day (NMI)",
+   "value": 0.609,
+   "severity": "FAIL",
+   "detail": "27 days"
+  },
+  {
+   "code": "C3",
+   "check": "Host recoverable inside a class",
+   "value": 0.888,
+   "severity": "WARN",
+   "detail": "audio-streaming: 0.88 over 10 hosts; chat: 0.53 over 10 hosts; browsing: 0.64 over 10 hosts; email: 0.63 over 10 hosts; file-transfer: 0.88 over 10 hosts"
+  }
+ ],
+ "top_single_features": {
+  "Flow IAT Max": 0.39,
+  "Idle Max": 0.39,
+  "Flow Duration": 0.371,
+  "Fwd Packets/s": 0.37,
+  "Flow IAT Min": 0.36,
+  "Flow IAT Mean": 0.357,
+  "Flow Packets/s": 0.352,
+  "Flow Bytes/s": 0.341,
+  "Idle Mean": 0.336,
+  "Fwd IAT Max": 0.327
+ },
+ "accuracy": {
+  "as_published": 0.8035459716801857,
+  "random_clean": 0.7558749359702635,
+  "host_disjoint": 0.47210455707396154,
+  "host_disjoint_classes": 8,
+  "time_forward": 0.46566692069809656,
+  "worst_honest": 0.46566692069809656,
+  "inflation": 0.33787905098208915
+ }
+}

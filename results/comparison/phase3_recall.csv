@@ -1,0 +1,9 @@
+,with other,with other,with other,with other,without other,without other,without other,without other
+,random_split,time_forward,unseen_day,unseen_host,random_split,time_forward,unseen_day,unseen_host
+class,,,,,,,,
+DNS,1.0,1.0,1.0,,1.0,1.0,1.0,
+FTP,1.0,1.0,,1.0,1.0,1.0,,1.0
+HTTPS,0.999,0.998,1.0,0.854,0.999,1.0,1.0,0.853
+SSH,1.0,1.0,1.0,0.97,1.0,1.0,1.0,0.97
+VPN,1.0,0.999,,,1.0,0.999,,
+other,1.0,1.0,1.0,0.881,,,,

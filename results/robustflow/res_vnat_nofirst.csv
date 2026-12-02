@@ -1,0 +1,19 @@
+id,dataset,task,split,variant,macro_f1,bal_acc,classes,info
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],random_clean,standard,0.9977233199886089,0.9983954242446972,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],random_clean,R1,0.9961989779167147,0.9975543510409057,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],random_clean,R1+W,0.9967630450768071,0.9976251291027847,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],random_clean,R1+P,0.9982077438011384,0.9986270119025914,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],random_clean,R1+W+P,0.9976276465652084,0.9982247757805333,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],random_clean,select,0.9982077438011384,0.9986270119025914,5,"R1+P (R1 0.923, R1+W 0.924, R1+P 0.972, R1+W+P 0.970)"
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],host_disjoint,standard,0.7146868672318719,0.7983517918712778,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],host_disjoint,R1,0.7725792163852334,0.7936655272600508,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],host_disjoint,R1+W,0.7134535685130043,0.7954994253474037,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],host_disjoint,R1+P,0.7822415213349327,0.7976164977536307,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],host_disjoint,R1+W+P,0.7203725860113017,0.7985294117647059,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],host_disjoint,select,0.7822415213349327,0.7976164977536307,5,"R1+P (R1 0.882, R1+W 0.882, R1+P 0.895, R1+W+P 0.893)"
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],time_forward,standard,0.9950851294882807,0.9958298968463588,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],time_forward,R1,0.9918482084684734,0.9912965865253657,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],time_forward,R1+W,0.9955093073313932,0.9953616823610716,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],time_forward,R1+P,0.9947680191832117,0.9957201875759253,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],time_forward,R1+W+P,0.9969040634027039,0.9970239617800051,5,
+vnat [no first-10 packets],VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],time_forward,select,0.9947680191832117,0.9957201875759253,5,"R1+P (R1 0.663, R1+W 0.660, R1+P 0.718, R1+W+P 0.716)"

@@ -1,0 +1,6 @@
+,random_split,time_forward,unseen_host,unseen_day
+DNS,1.0,1.0,,1.0
+FTP,1.0,0.9999,1.0,
+HTTPS,0.9989,0.9995,0.8533,0.9996
+SSH,0.9999,0.9999,0.9702,0.9999
+VPN,0.9996,0.9991,,

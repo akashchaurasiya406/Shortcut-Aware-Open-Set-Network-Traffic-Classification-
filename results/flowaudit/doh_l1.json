@@ -1,0 +1,109 @@
+{
+ "dataset": "CIRA-CIC-DoHBrw-2020",
+ "task": "DoH vs non-DoH",
+ "extractor": "DoHLyzer",
+ "flows": 120000,
+ "classes": 2,
+ "features": 29,
+ "notes": [],
+ "findings": [
+  {
+   "code": "D1",
+   "check": "Exact duplicate rows",
+   "value": 4.83,
+   "severity": "FAIL",
+   "detail": "4.83% of rows are exact copies"
+  },
+  {
+   "code": "D2",
+   "check": "Conflicting duplicates",
+   "value": 0.048,
+   "severity": "WARN",
+   "detail": "0.048% of distinct feature vectors carry more than one label"
+  },
+  {
+   "code": "D3",
+   "check": "Invalid values",
+   "value": 0.032,
+   "severity": "WARN",
+   "detail": "0.032% NaN/inf cells; negative time columns: ['PacketTimeSkewFromMedian', 'PacketTimeSkewFromMode', 'PacketTimeCoefficientofVariation', 'ResponseTimeTimeVariance']"
+  },
+  {
+   "code": "D4",
+   "check": "Constant columns",
+   "value": 0,
+   "severity": "OK",
+   "detail": ""
+  },
+  {
+   "code": "E1",
+   "check": "Extractor timestamp bug (Idle > Duration)",
+   "value": null,
+   "severity": "N/A",
+   "detail": "columns not available"
+  },
+  {
+   "code": "E2",
+   "check": "Mixed time units",
+   "value": null,
+   "severity": "N/A",
+   "detail": "rate/count columns not available"
+  },
+  {
+   "code": "S1",
+   "check": "Single-feature predictability",
+   "value": 0.956,
+   "severity": "FAIL",
+   "detail": "best: PacketLengthMode (0.956); 9 features > 0.80; chance \u2248 0.50"
+  },
+  {
+   "code": "S2",
+   "check": "Identifier predictability (ports/protocol)",
+   "value": 0.719,
+   "severity": "WARN",
+   "detail": "SourcePort 0.72, DestinationPort 0.50"
+  },
+  {
+   "code": "C1",
+   "check": "Label vs capture host (NMI)",
+   "value": 0.392,
+   "severity": "WARN",
+   "detail": "1044 hosts"
+  },
+  {
+   "code": "C2",
+   "check": "Label vs capture day (NMI)",
+   "value": 0.369,
+   "severity": "WARN",
+   "detail": "28 days"
+  },
+  {
+   "code": "C3",
+   "check": "Host recoverable inside a class",
+   "value": 0.988,
+   "severity": "FAIL",
+   "detail": "DoH: 0.45 over 10 hosts; NonDoH: 0.99 over 2 hosts"
+  }
+ ],
+ "top_single_features": {
+  "PacketLengthMode": 0.956,
+  "PacketLengthMean": 0.834,
+  "Duration": 0.83,
+  "PacketLengthVariance": 0.827,
+  "PacketLengthStandardDeviation": 0.827,
+  "PacketTimeMean": 0.817,
+  "PacketLengthMedian": 0.809,
+  "PacketTimeVariance": 0.801,
+  "PacketTimeStandardDeviation": 0.801,
+  "PacketLengthCoefficientofVariation": 0.793
+ },
+ "accuracy": {
+  "as_published": 0.994999983194388,
+  "random_clean": 0.9941205670877842,
+  "host_disjoint": 0.8550759875021658,
+  "host_disjoint_classes": 2,
+  "time_forward": 0.9937655499917148,
+  "worst_honest": 0.8550759875021658,
+  "inflation": 0.13992399569222214
+ }
+}

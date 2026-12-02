@@ -1,0 +1,109 @@
+{
+ "dataset": "CIRA-CIC-DoHBrw-2020",
+ "task": "benign vs malicious DoH",
+ "extractor": "DoHLyzer",
+ "flows": 79807,
+ "classes": 2,
+ "features": 29,
+ "notes": [],
+ "findings": [
+  {
+   "code": "D1",
+   "check": "Exact duplicate rows",
+   "value": 0.87,
+   "severity": "WARN",
+   "detail": "0.87% of rows are exact copies"
+  },
+  {
+   "code": "D2",
+   "check": "Conflicting duplicates",
+   "value": 0.0,
+   "severity": "OK",
+   "detail": "0.000% of distinct feature vectors carry more than one label"
+  },
+  {
+   "code": "D3",
+   "check": "Invalid values",
+   "value": 0.011,
+   "severity": "WARN",
+   "detail": "0.011% NaN/inf cells; negative time columns: ['PacketTimeSkewFromMedian', 'PacketTimeSkewFromMode', 'PacketTimeCoefficientofVariation', 'ResponseTimeTimeVariance']"
+  },
+  {
+   "code": "D4",
+   "check": "Constant columns",
+   "value": 0,
+   "severity": "OK",
+   "detail": ""
+  },
+  {
+   "code": "E1",
+   "check": "Extractor timestamp bug (Idle > Duration)",
+   "value": null,
+   "severity": "N/A",
+   "detail": "columns not available"
+  },
+  {
+   "code": "E2",
+   "check": "Mixed time units",
+   "value": null,
+   "severity": "N/A",
+   "detail": "rate/count columns not available"
+  },
+  {
+   "code": "S1",
+   "check": "Single-feature predictability",
+   "value": 0.988,
+   "severity": "FAIL",
+   "detail": "best: PacketLengthMode (0.988); 11 features > 0.80; chance \u2248 0.50"
+  },
+  {
+   "code": "S2",
+   "check": "Identifier predictability (ports/protocol)",
+   "value": 0.64,
+   "severity": "WARN",
+   "detail": "SourcePort 0.64, DestinationPort 0.45"
+  },
+  {
+   "code": "C1",
+   "check": "Label vs capture host (NMI)",
+   "value": 0.32,
+   "severity": "WARN",
+   "detail": "21 hosts"
+  },
+  {
+   "code": "C2",
+   "check": "Label vs capture day (NMI)",
+   "value": 0.358,
+   "severity": "WARN",
+   "detail": "28 days"
+  },
+  {
+   "code": "C3",
+   "check": "Host recoverable inside a class",
+   "value": 0.974,
+   "severity": "FAIL",
+   "detail": "Benign: 0.97 over 7 hosts; Malicious: 0.46 over 10 hosts"
+  }
+ ],
+ "top_single_features": {
+  "PacketLengthMode": 0.988,
+  "PacketLengthMedian": 0.95,
+  "FlowBytesReceived": 0.847,
+  "FlowBytesSent": 0.847,
+  "PacketTimeVariance": 0.829,
+  "PacketTimeStandardDeviation": 0.829,
+  "PacketLengthCoefficientofVariation": 0.828,
+  "PacketLengthMean": 0.82,
+  "Duration": 0.813,
+  "PacketLengthVariance": 0.807
+ },
+ "accuracy": {
+  "as_published": 0.9989932603897217,
+  "random_clean": 0.9993684227724476,
+  "host_disjoint": 0.9977241061395695,
+  "host_disjoint_classes": 2,
+  "time_forward": 0.9467359281651009,
+  "worst_honest": 0.9467359281651009,
+  "inflation": 0.05225733222462081
+ }
+}

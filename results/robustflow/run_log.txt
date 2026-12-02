@@ -1,0 +1,54 @@
+  own random_clean: standard=1.000, R1=1.000, R1+W=1.000, R1+P=1.000, R1+W+P=1.000, select=1.000  | select -> R1+W (R1 0.689, R1+W 0.689, R1+P 0.645, R1+W+P 0.645)
+  own host_disjoint: standard=0.824, R1=0.716, R1+W=0.763, R1+P=0.783, R1+W+P=0.817, select=0.783  | select -> R1+P (R1 0.673, R1+W 0.638, R1+P 0.673, R1+W+P 0.638)
+  own time_forward: standard=1.000, R1=1.000, R1+W=0.999, R1+P=1.000, R1+W+P=1.000, select=1.000  | select -> R1+W+P (R1 0.584, R1+W 0.584, R1+P 0.599, R1+W+P 0.670)
+  darknet_cat random_clean: standard=0.949, R1=0.943, R1+W=0.942, R1+P=0.944, R1+W+P=0.942, select=0.944  | select -> R1+P (R1 0.783, R1+W 0.771, R1+P 0.784, R1+W+P 0.772)
+  darknet_cat host_disjoint: standard=0.640, R1=0.851, R1+W=0.863, R1+P=0.851, R1+W+P=0.863, select=0.851  | select -> R1+P (R1 0.537, R1+W 0.495, R1+P 0.548, R1+W+P 0.521)
+  darknet_cat time_forward: standard=0.897, R1=0.886, R1+W=0.893, R1+P=0.883, R1+W+P=0.896, select=0.896  | select -> R1+W+P (R1 0.637, R1+W 0.662, R1+P 0.627, R1+W+P 0.674)
+  darknet_app random_clean: standard=0.793, R1=0.752, R1+W=0.750, R1+P=0.771, R1+W+P=0.769, select=0.771  | select -> R1+P (R1 0.535, R1+W 0.522, R1+P 0.591, R1+W+P 0.586)
+  darknet_app host_disjoint: standard=0.544, R1=0.475, R1+W=0.467, R1+P=0.548, R1+W+P=0.536, select=0.548  | select -> R1+P (R1 0.445, R1+W 0.455, R1+P 0.542, R1+W+P 0.521)
+  darknet_app time_forward: standard=0.494, R1=0.499, R1+W=0.502, R1+P=0.539, R1+W+P=0.536, select=0.536  | select -> R1+W+P (R1 0.566, R1+W 0.559, R1+P 0.608, R1+W+P 0.608)
+  doh_l1 random_clean: standard=0.995, R1=0.994, R1+W=0.994, R1+P=0.994, R1+W+P=0.994, select=0.994  | select -> R1 (R1 0.794, R1+W 0.793, R1+P 0.794, R1+W+P 0.793)
+  doh_l1 host_disjoint: standard=0.854, R1=0.856, R1+W=0.855, R1+P=0.856, R1+W+P=0.855, select=0.856  | select -> R1 (R1 0.793, R1+W 0.787, R1+P 0.793, R1+W+P 0.787)
+  doh_l1 time_forward: standard=0.995, R1=0.994, R1+W=0.993, R1+P=0.994, R1+W+P=0.993, select=0.994  | select -> R1 (R1 0.823, R1+W 0.820, R1+P 0.823, R1+W+P 0.820)
+  doh_l2 random_clean: standard=0.999, R1=0.999, R1+W=0.999, R1+P=0.999, R1+W+P=0.999, select=0.999  | select -> R1 (R1 0.959, R1+W 0.950, R1+P 0.959, R1+W+P 0.950)
+  doh_l2 host_disjoint: standard=0.998, R1=0.998, R1+W=0.998, R1+P=0.998, R1+W+P=0.998, select=0.998  | select -> R1+W (R1 0.985, R1+W 0.994, R1+P 0.985, R1+W+P 0.994)
+  doh_l2 time_forward: standard=0.962, R1=0.971, R1+W=0.941, R1+P=0.971, R1+W+P=0.941, select=0.941  | select -> R1+W (R1 0.851, R1+W 0.993, R1+P 0.851, R1+W+P 0.993)
+  tor_a random_clean: standard=0.988, R1=0.978, R1+W=0.977, R1+P=0.983, R1+W+P=0.983, select=0.983  | select -> R1+W+P (R1 0.564, R1+W 0.572, R1+P 0.572, R1+W+P 0.577)
+  tor_a host_disjoint: standard=0.404, R1=0.785, R1+W=0.850, R1+P=0.922, R1+W+P=0.935, select=0.785  | select -> R1 (R1 0.566, R1+W 0.558, R1+P 0.559, R1+W+P 0.560)
+  tor_b random_clean: standard=0.937, R1=0.723, R1+W=0.725, R1+P=0.773, R1+W+P=0.774, select=0.774  | select -> R1+W+P (R1 0.327, R1+W 0.352, R1+P 0.350, R1+W+P 0.368)
+  tor_b host_disjoint: standard=0.089, R1=0.203, R1+W=0.210, R1+P=0.209, R1+W+P=0.211, select=0.209  | select -> R1+P (R1 0.200, R1+W 0.450, R1+P 0.583, R1+W+P 0.583)
+  iscx_vpn random_clean: standard=0.874, R1=0.873, R1+W=0.873, select=0.873  | select -> R1 ()
+  vnat random_clean: standard=0.997, R1=0.997, R1+W=0.997, R1+P=0.997, R1+W+P=0.997, select=0.997  | select -> R1+W+P (R1 0.971, R1+W 0.969, R1+P 0.970, R1+W+P 0.975)
+  vnat host_disjoint: standard=0.714, R1=0.784, R1+W=0.778, R1+P=0.714, R1+W+P=0.780, select=0.780  | select -> R1+W+P (R1 0.894, R1+W 0.900, R1+P 0.903, R1+W+P 0.907)
+  vnat time_forward: standard=0.994, R1=0.989, R1+W=0.990, R1+P=0.995, R1+W+P=0.996, select=0.996  | select -> R1+W+P (R1 0.697, R1+W 0.713, R1+P 0.718, R1+W+P 0.720)
+  vnat [no first-10 packets] random_clean: standard=0.998, R1=0.996, R1+W=0.997, R1+P=0.998, R1+W+P=0.998, select=0.998  | select -> R1+P (R1 0.923, R1+W 0.924, R1+P 0.972, R1+W+P 0.970)
+  vnat [no first-10 packets] host_disjoint: standard=0.715, R1=0.773, R1+W=0.713, R1+P=0.782, R1+W+P=0.720, select=0.782  | select -> R1+P (R1 0.882, R1+W 0.882, R1+P 0.895, R1+W+P 0.893)
+  vnat [no first-10 packets] time_forward: standard=0.995, R1=0.992, R1+W=0.996, R1+P=0.995, R1+W+P=0.997, select=0.995  | select -> R1+P (R1 0.663, R1+W 0.660, R1+P 0.718, R1+W+P 0.716)
+variant                                                                                standard     R1   R1+W   R1+P  R1+W+P  select  select - standard
+dataset                  task                                           split                                                                          
+CIC-Darknet2020          8 application categories                       host_disjoint     0.544  0.475  0.467  0.548   0.536   0.548              0.004
+                                                                        random_clean      0.793  0.752  0.750  0.771   0.769   0.771             -0.022
+                                                                        time_forward      0.494  0.499  0.502  0.539   0.536   0.536              0.042
+                         Tor / Non-Tor / VPN / NonVPN                   host_disjoint     0.640  0.851  0.863  0.851   0.863   0.851              0.211
+                                                                        random_clean      0.949  0.943  0.942  0.944   0.942   0.944             -0.005
+                                                                        time_forward      0.897  0.886  0.893  0.883   0.896   0.896             -0.001
+CIRA-CIC-DoHBrw-2020     DoH vs non-DoH                                 host_disjoint     0.854  0.856  0.855  0.856   0.855   0.856              0.001
+                                                                        random_clean      0.995  0.994  0.994  0.994   0.994   0.994             -0.000
+                                                                        time_forward      0.995  0.994  0.993  0.994   0.993   0.994             -0.001
+                         benign vs malicious DoH                        host_disjoint     0.998  0.998  0.998  0.998   0.998   0.998              0.001
+                                                                        random_clean      0.999  0.999  0.999  0.999   0.999   0.999              0.000
+                                                                        time_forward      0.962  0.971  0.941  0.971   0.941   0.941             -0.021
+ISCX VPN-nonVPN 2016     7 application categories (scenario B, 15 s)    random_clean      0.874  0.873  0.873    NaN     NaN   0.873             -0.002
+ISCX-Tor2016             8 Tor application categories (scenario B)      host_disjoint     0.089  0.203  0.210  0.209   0.211   0.209              0.119
+                                                                        random_clean      0.937  0.723  0.725  0.773   0.774   0.774             -0.163
+                         Tor vs non-Tor (scenario A)                    host_disjoint     0.404  0.785  0.850  0.922   0.935   0.785              0.380
+                                                                        random_clean      0.988  0.978  0.977  0.983   0.983   0.983             -0.005
+Own dataset (case study) 6 protocol classes                             host_disjoint     0.824  0.716  0.763  0.783   0.817   0.783             -0.041
+                                                                        random_clean      1.000  1.000  1.000  1.000   1.000   1.000             -0.000
+                                                                        time_forward      1.000  1.000  0.999  1.000   1.000   1.000             -0.000
+VNAT (MIT Lincoln Lab)   5 application categories                       host_disjoint     0.714  0.784  0.778  0.714   0.780   0.780              0.065
+                                                                        random_clean      0.997  0.997  0.997  0.997   0.997   0.997             -0.000
+                                                                        time_forward      0.994  0.989  0.990  0.995   0.996   0.996              0.001
+                         5 application categories [no first-10 packets] host_disjoint     0.715  0.773  0.713  0.782   0.720   0.782              0.068
+                                                                        random_clean      0.998  0.996  0.997  0.998   0.998   0.998              0.000
+                                                                        time_forward      0.995  0.992  0.996  0.995   0.997   0.995             -0.000

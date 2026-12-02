@@ -1,0 +1,109 @@
+{
+ "dataset": "CIC-Darknet2020",
+ "task": "Tor / Non-Tor / VPN / NonVPN",
+ "extractor": "CICFlowMeter-V3",
+ "flows": 158616,
+ "classes": 4,
+ "features": 76,
+ "notes": [],
+ "findings": [
+  {
+   "code": "D1",
+   "check": "Exact duplicate rows",
+   "value": 35.18,
+   "severity": "FAIL",
+   "detail": "35.18% of rows are exact copies"
+  },
+  {
+   "code": "D2",
+   "check": "Conflicting duplicates",
+   "value": 0.432,
+   "severity": "WARN",
+   "detail": "0.432% of distinct feature vectors carry more than one label"
+  },
+  {
+   "code": "D3",
+   "check": "Invalid values",
+   "value": 0.001,
+   "severity": "WARN",
+   "detail": "0.001% NaN/inf cells; negative time columns: ['Flow IAT Min', 'Fwd IAT Min', 'Bwd IAT Min']"
+  },
+  {
+   "code": "D4",
+   "check": "Constant columns",
+   "value": 15,
+   "severity": "WARN",
+   "detail": "Bwd PSH Flags, Fwd URG Flags, Bwd URG Flags, URG Flag Count, CWE Flag Count, ECE Flag Count"
+  },
+  {
+   "code": "E1",
+   "check": "Extractor timestamp bug (Idle > Duration)",
+   "value": 87.9,
+   "severity": "FAIL",
+   "detail": "share of rows per class: Tor 88%, Non-Tor 61%, NonVPN 29%, VPN 23%"
+  },
+  {
+   "code": "E2",
+   "check": "Mixed time units",
+   "value": 0.0,
+   "severity": "OK",
+   "detail": "seconds 0% / microseconds 100% of rows; \u00b5s share per class: Non-Tor 100%, NonVPN 100%, Tor 100%, VPN 100%"
+  },
+  {
+   "code": "S1",
+   "check": "Single-feature predictability",
+   "value": 0.66,
+   "severity": "OK",
+   "detail": "best: Flow IAT Min (0.660); 0 features > 0.80; chance \u2248 0.25"
+  },
+  {
+   "code": "S2",
+   "check": "Identifier predictability (ports/protocol)",
+   "value": 0.478,
+   "severity": "OK",
+   "detail": "Dst Port 0.48, Src Port 0.36, Protocol 0.31"
+  },
+  {
+   "code": "C1",
+   "check": "Label vs capture host (NMI)",
+   "value": 0.483,
+   "severity": "WARN",
+   "detail": "4026 hosts"
+  },
+  {
+   "code": "C2",
+   "check": "Label vs capture day (NMI)",
+   "value": 0.517,
+   "severity": "FAIL",
+   "detail": "27 days"
+  },
+  {
+   "code": "C3",
+   "check": "Host recoverable inside a class",
+   "value": 0.994,
+   "severity": "FAIL",
+   "detail": "Non-Tor: 0.83 over 10 hosts; NonVPN: 0.51 over 10 hosts; Tor: 0.99 over 4 hosts; VPN: 0.79 over 10 hosts"
+  }
+ ],
+ "top_single_features": {
+  "Flow IAT Min": 0.66,
+  "Total Length of Fwd Packet": 0.643,
+  "Bwd Header Length": 0.637,
+  "Packet Length Mean": 0.636,
+  "Fwd Header Length": 0.63,
+  "Average Packet Size": 0.628,
+  "Flow Duration": 0.626,
+  "Fwd Packet Length Max": 0.617,
+  "FWD Init Win Bytes": 0.605,
+  "Flow Bytes/s": 0.605
+ },
+ "accuracy": {
+  "as_published": 0.9650153579345945,
+  "random_clean": 0.9425203324211224,
+  "host_disjoint": 0.8331272738838269,
+  "host_disjoint_classes": 4,
+  "time_forward": 0.7989405260349827,
+  "worst_honest": 0.7989405260349827,
+  "inflation": 0.1660748318996118
+ }
+}

@@ -1,0 +1,19 @@
+id,dataset,task,split,variant,macro_f1,bal_acc,classes,info
+own,Own dataset (case study),6 protocol classes,random_clean,standard,0.9997959890638407,0.9997963880236332,6,
+own,Own dataset (case study),6 protocol classes,random_clean,R1,0.9997733149047415,0.9997733550404013,6,
+own,Own dataset (case study),6 protocol classes,random_clean,R1+W,0.9997506406456926,0.9997503220571692,6,
+own,Own dataset (case study),6 protocol classes,random_clean,R1+P,0.9997732618256178,0.9997725442793914,6,
+own,Own dataset (case study),6 protocol classes,random_clean,R1+W+P,0.9998639576843916,0.9998639576843916,6,
+own,Own dataset (case study),6 protocol classes,random_clean,select,0.9997506406456926,0.9997503220571692,6,"R1+W (R1 0.689, R1+W 0.689, R1+P 0.645, R1+W+P 0.645)"
+own,Own dataset (case study),6 protocol classes,host_disjoint,standard,0.8235159052104023,0.825541819231002,6,
+own,Own dataset (case study),6 protocol classes,host_disjoint,R1,0.715954059010461,0.7972370948385312,6,
+own,Own dataset (case study),6 protocol classes,host_disjoint,R1+W,0.7627668445503449,0.8047499798902819,6,
+own,Own dataset (case study),6 protocol classes,host_disjoint,R1+P,0.7826029115938349,0.8085243397236109,6,
+own,Own dataset (case study),6 protocol classes,host_disjoint,R1+W+P,0.816757609433601,0.8278701760425441,6,
+own,Own dataset (case study),6 protocol classes,host_disjoint,select,0.7826029115938349,0.8085243397236109,6,"R1+P (R1 0.673, R1+W 0.638, R1+P 0.673, R1+W+P 0.638)"
+own,Own dataset (case study),6 protocol classes,time_forward,standard,0.9997277088263857,0.9997316655825004,6,
+own,Own dataset (case study),6 protocol classes,time_forward,R1,0.9995454041942792,0.9995510618807861,6,
+own,Own dataset (case study),6 protocol classes,time_forward,R1+W,0.9987651049616649,0.9987709930527547,6,
+own,Own dataset (case study),6 protocol classes,time_forward,R1+P,0.999773313708043,0.9997769207879545,6,
+own,Own dataset (case study),6 protocol classes,time_forward,R1+W+P,0.999704976593291,0.9997092529180952,6,
+own,Own dataset (case study),6 protocol classes,time_forward,select,0.999704976593291,0.9997092529180952,6,"R1+W+P (R1 0.584, R1+W 0.584, R1+P 0.599, R1+W+P 0.670)"

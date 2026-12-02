@@ -1,0 +1,7 @@
+features,method,auroc_tor_vs_known
+cleaned - init window,maxprob,0.5724
+cleaned - init window,iforest,0.8712
+cleaned - init window,knn_dist,0.4168
+invariant,maxprob,0.6322
+invariant,iforest,0.6923
+invariant,knn_dist,0.1632

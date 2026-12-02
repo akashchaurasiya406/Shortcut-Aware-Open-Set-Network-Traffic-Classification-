@@ -1,0 +1,31 @@
+== RF, cleaned features / random 70/30 ==
+         DNS    FTP  HTTPS    SSH    VPN  other
+DNS    18364      0      0      0      0      0
+FTP        0  14175      0      0      0      0
+HTTPS      0      0   7345      0      7      0
+SSH        0      0      2  13691      0      0
+VPN        0      0      6      0  16974      0
+other      0      0      0      0      1   3184
+
+== RF, cleaned features / time-forward (earliest 70% -> latest 30%, per class) ==
+         DNS    FTP  HTTPS    SSH    VPN  other
+DNS    18363      0      0      0      0      0
+FTP        0  14173      2      0      0      0
+HTTPS      0      0   7339     13      0      0
+SSH        0      0      1  13691      0      0
+VPN        0      0     11      0  16969      0
+other      0      0      0      0      0   3184
+
+== RF, cleaned features / unseen host (train on each class's main host) ==
+       DNS   FTP  HTTPS  SSH  VPN  other
+FTP      0  7643      0    0    0      0
+HTTPS    0     0   4825    8  817      1
+SSH      8     0      6  456    0      0
+other  110     0      0    0  516   4652
+
+== RF, cleaned features / unseen day (last capture day of each multi-day class) ==
+         DNS  FTP  HTTPS    SSH  VPN  other
+DNS    29018    0      0      0    0      0
+HTTPS      0    0  11265      3    0      0
+SSH        0    0      1  15009    0      0
+other      0    0      0      0    0     12

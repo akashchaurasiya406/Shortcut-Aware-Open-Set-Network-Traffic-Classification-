@@ -1,0 +1,112 @@
+{
+ "dataset": "VNAT (MIT Lincoln Lab)",
+ "task": "5 application categories",
+ "extractor": "own extraction from VNAT packet lists",
+ "flows": 33711,
+ "classes": 5,
+ "features": 41,
+ "notes": [
+  "environment = capture session (pcap file), 165 sessions",
+  "features computed here from packet sizes/times/directions, incl. first-10 signed packet sizes"
+ ],
+ "findings": [
+  {
+   "code": "D1",
+   "check": "Exact duplicate rows",
+   "value": 59.92,
+   "severity": "FAIL",
+   "detail": "59.92% of rows are exact copies"
+  },
+  {
+   "code": "D2",
+   "check": "Conflicting duplicates",
+   "value": 0.0,
+   "severity": "OK",
+   "detail": "0.000% of distinct feature vectors carry more than one label"
+  },
+  {
+   "code": "D3",
+   "check": "Invalid values",
+   "value": 0.0,
+   "severity": "WARN",
+   "detail": "0.000% NaN/inf cells; negative time columns: ['iat_min']"
+  },
+  {
+   "code": "D4",
+   "check": "Constant columns",
+   "value": 0,
+   "severity": "OK",
+   "detail": ""
+  },
+  {
+   "code": "E1",
+   "check": "Extractor timestamp bug (Idle > Duration)",
+   "value": null,
+   "severity": "N/A",
+   "detail": "columns not available"
+  },
+  {
+   "code": "E2",
+   "check": "Mixed time units",
+   "value": null,
+   "severity": "N/A",
+   "detail": "rate/count columns not available"
+  },
+  {
+   "code": "S1",
+   "check": "Single-feature predictability",
+   "value": 0.863,
+   "severity": "WARN",
+   "detail": "best: len_bwd_min (0.863); 5 features > 0.80; chance \u2248 0.20"
+  },
+  {
+   "code": "S2",
+   "check": "Identifier predictability (ports/protocol)",
+   "value": 0.623,
+   "severity": "WARN",
+   "detail": "dst_port 0.62, src_port 0.45, proto 0.27"
+  },
+  {
+   "code": "C1",
+   "check": "Label vs capture host (NMI)",
+   "value": 0.651,
+   "severity": "FAIL",
+   "detail": "165 hosts"
+  },
+  {
+   "code": "C2",
+   "check": "Label vs capture day (NMI)",
+   "value": 0.65,
+   "severity": "FAIL",
+   "detail": "29 days"
+  },
+  {
+   "code": "C3",
+   "check": "Host recoverable inside a class",
+   "value": 0.605,
+   "severity": "OK",
+   "detail": "streaming: 0.60 over 6 hosts; file_transfer: 0.28 over 9 hosts; command: 0.35 over 5 hosts; voip: 0.39 over 6 hosts"
+  }
+ ],
+ "top_single_features": {
+  "len_bwd_min": 0.863,
+  "first_0": 0.835,
+  "len_fwd_min": 0.819,
+  "len_min": 0.818,
+  "len_fwd_max": 0.812,
+  "len_fwd_mean": 0.795,
+  "len_bwd_max": 0.771,
+  "len_bwd_mean": 0.752,
+  "len_max": 0.745,
+  "bytes_fwd": 0.729
+ },
+ "accuracy": {
+  "as_published": 0.9968103108915424,
+  "random_clean": 0.9967084670279747,
+  "host_disjoint": 0.7829743543143151,
+  "host_disjoint_classes": 5,
+  "time_forward": 0.9918185738699734,
+  "worst_honest": 0.7829743543143151,
+  "inflation": 0.21383595657722732
+ }
+}

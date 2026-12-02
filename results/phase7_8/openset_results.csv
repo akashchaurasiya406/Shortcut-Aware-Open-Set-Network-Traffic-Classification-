@@ -1,0 +1,37 @@
+features,unknown,method,auroc,unknown_detected@95known,known_kept
+cleaned (all 75),DNS,maxprob,1.0,1.0,0.9689
+cleaned (all 75),DNS,iforest,0.8092,0.0016,0.9663
+cleaned (all 75),DNS,knn_dist,0.9992,1.0,0.9347
+cleaned (all 75),FTP,maxprob,0.9863,0.9998,0.9709
+cleaned (all 75),FTP,iforest,0.9552,0.0,0.9668
+cleaned (all 75),FTP,knn_dist,0.9908,0.9999,0.9387
+cleaned (all 75),HTTPS,maxprob,0.9997,1.0,0.9964
+cleaned (all 75),HTTPS,iforest,0.96,0.568,0.9774
+cleaned (all 75),HTTPS,knn_dist,0.9984,1.0,0.9706
+cleaned (all 75),SSH,maxprob,0.986,1.0,0.9732
+cleaned (all 75),SSH,iforest,0.8962,0.0001,0.9601
+cleaned (all 75),SSH,knn_dist,0.9584,1.0,0.9417
+cleaned (all 75),VPN,maxprob,0.5168,0.051,0.9822
+cleaned (all 75),VPN,iforest,0.8426,0.011,0.965
+cleaned (all 75),VPN,knn_dist,0.8901,0.0327,0.9346
+cleaned (all 75),other,maxprob,0.9996,1.0,0.9773
+cleaned (all 75),other,iforest,0.9495,0.4636,0.9723
+cleaned (all 75),other,knn_dist,1.0,1.0,0.9479
+invariant,DNS,maxprob,0.9992,1.0,0.9691
+invariant,DNS,iforest,0.9515,0.999,0.9434
+invariant,DNS,knn_dist,0.9997,1.0,0.9451
+invariant,FTP,maxprob,0.9883,0.9996,0.975
+invariant,FTP,iforest,0.8783,0.0,0.9474
+invariant,FTP,knn_dist,0.9682,0.9999,0.9514
+invariant,HTTPS,maxprob,0.9999,1.0,0.9947
+invariant,HTTPS,iforest,0.9451,0.1593,0.9599
+invariant,HTTPS,knn_dist,0.9958,1.0,0.9759
+invariant,SSH,maxprob,0.9911,1.0,0.9724
+invariant,SSH,iforest,0.9006,0.0003,0.9486
+invariant,SSH,knn_dist,0.9684,0.9029,0.9459
+invariant,VPN,maxprob,0.5228,0.0676,0.9779
+invariant,VPN,iforest,0.945,0.9961,0.9444
+invariant,VPN,knn_dist,0.8993,0.0117,0.9454
+invariant,other,maxprob,0.9988,1.0,0.9782
+invariant,other,iforest,0.9884,0.9774,0.9658
+invariant,other,knn_dist,1.0,1.0,0.9465

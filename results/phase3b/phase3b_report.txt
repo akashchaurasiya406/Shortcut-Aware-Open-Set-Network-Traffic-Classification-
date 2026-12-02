@@ -1,0 +1,79 @@
+Darknet2020 flows mapped to our classes:
+Label
+DNS      16683
+HTTPS    11056
+VPN       8328
+Tor       1179
+SSH        109
+FTP         96
+
+ours->Darknet  cleaned (all 75)       RF     mean recall 0.000  DNS=0.002 FTP=0.000 HTTPS=0.000 SSH=0.000 VPN=0.000
+     DNS    predicted as: other 100%, DNS 0%
+     FTP    predicted as: other 100%
+     HTTPS  predicted as: other 100%
+     SSH    predicted as: other 100%
+     VPN    predicted as: other 99%, DNS 1%
+Darknet->ours  cleaned (all 75)       RF     mean recall 0.502  DNS=0.995 FTP=0.000 HTTPS=0.522 SSH=0.000 VPN=0.996
+
+ours->Darknet  cleaned (all 75)       HistGB mean recall 0.005  DNS=0.011 FTP=0.000 HTTPS=0.000 SSH=0.000 VPN=0.012
+     DNS    predicted as: other 99%, DNS 1%, HTTPS 0%
+     FTP    predicted as: other 100%
+     HTTPS  predicted as: other 100%, DNS 0%, VPN 0%
+     SSH    predicted as: other 100%
+     VPN    predicted as: other 95%, DNS 3%, VPN 1%
+Darknet->ours  cleaned (all 75)       HistGB mean recall 0.526  DNS=0.964 FTP=0.000 HTTPS=0.684 SSH=0.012 VPN=0.973
+
+ours->Darknet  cleaned - init window  RF     mean recall 0.001  DNS=0.003 FTP=0.000 HTTPS=0.000 SSH=0.000 VPN=0.000
+     DNS    predicted as: other 100%, DNS 0%
+     FTP    predicted as: other 100%
+     HTTPS  predicted as: other 100%
+     SSH    predicted as: other 100%
+     VPN    predicted as: other 99%, DNS 1%
+Darknet->ours  cleaned - init window  RF     mean recall 0.527  DNS=0.994 FTP=0.000 HTTPS=0.641 SSH=0.000 VPN=0.999
+
+ours->Darknet  cleaned - init window  HistGB mean recall 0.004  DNS=0.012 FTP=0.000 HTTPS=0.005 SSH=0.000 VPN=0.006
+     DNS    predicted as: other 99%, DNS 1%, HTTPS 0%
+     FTP    predicted as: other 100%
+     HTTPS  predicted as: other 100%, HTTPS 0%
+     SSH    predicted as: other 100%
+     VPN    predicted as: other 97%, DNS 2%, HTTPS 1%
+Darknet->ours  cleaned - init window  HistGB mean recall 0.534  DNS=0.964 FTP=0.000 HTTPS=0.703 SSH=0.011 VPN=0.993
+
+ours->Darknet  invariant              RF     mean recall 0.004  DNS=0.022 FTP=0.000 HTTPS=0.000 SSH=0.000 VPN=0.000
+     DNS    predicted as: other 98%, DNS 2%
+     FTP    predicted as: other 100%
+     HTTPS  predicted as: other 100%
+     SSH    predicted as: other 100%
+     VPN    predicted as: other 97%, DNS 3%
+Darknet->ours  invariant              RF     mean recall 0.573  DNS=0.995 FTP=0.000 HTTPS=0.870 SSH=0.000 VPN=0.999
+
+ours->Darknet  invariant              HistGB mean recall 0.003  DNS=0.013 FTP=0.000 HTTPS=0.001 SSH=0.000 VPN=0.000
+     DNS    predicted as: other 99%, DNS 1%, HTTPS 0%
+     FTP    predicted as: other 100%
+     HTTPS  predicted as: other 100%, HTTPS 0%
+     SSH    predicted as: other 100%
+     VPN    predicted as: other 97%, DNS 2%, HTTPS 2%
+Darknet->ours  invariant              HistGB mean recall 0.577  DNS=0.993 FTP=0.000 HTTPS=0.891 SSH=0.001 VPN=0.999
+
+Summary (mean per-class recall):
+direction                     Darknet->ours  ours->Darknet
+features              model                               
+cleaned (all 75)      HistGB          0.526          0.005
+                      RF              0.502          0.000
+cleaned - init window HistGB          0.534          0.004
+                      RF              0.527          0.001
+invariant             HistGB          0.577          0.003
+                      RF              0.573          0.004
+
+3. Extraction-tool shift (6 shared features). Training recall on ours = 1.000
+   DoHBrw DoH   : predicted HTTPS 88.1%; all predictions: {'HTTPS': 0.881, 'other': 0.068, 'VPN': 0.032, 'SSH': 0.018, 'DNS': 0.001}
+   DoHBrw NonDoH: predicted HTTPS 82.5%; all predictions: {'HTTPS': 0.825, 'other': 0.118, 'VPN': 0.023, 'DNS': 0.019, 'SSH': 0.014, 'FTP': 0.0}
+
+4. Open-set across datasets: train on ours, Darknet Tor = unknown
+             features   method  auroc_tor_vs_known
+cleaned - init window  maxprob               0.316
+cleaned - init window  iforest               0.879
+cleaned - init window knn_dist               0.350
+            invariant  maxprob               0.418
+            invariant  iforest               0.730
+            invariant knn_dist               0.328

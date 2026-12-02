@@ -1,0 +1,110 @@
+{
+ "dataset": "ISCX-Tor2016",
+ "task": "8 Tor application categories (scenario B)",
+ "extractor": "ISCXFlowMeter (5 s windows)",
+ "flows": 14508,
+ "classes": 8,
+ "features": 23,
+ "notes": [
+  "released without timestamps: time checks impossible"
+ ],
+ "findings": [
+  {
+   "code": "D1",
+   "check": "Exact duplicate rows",
+   "value": 0.5,
+   "severity": "WARN",
+   "detail": "0.50% of rows are exact copies"
+  },
+  {
+   "code": "D2",
+   "check": "Conflicting duplicates",
+   "value": 0.285,
+   "severity": "WARN",
+   "detail": "0.285% of distinct feature vectors carry more than one label"
+  },
+  {
+   "code": "D3",
+   "check": "Invalid values",
+   "value": 0.001,
+   "severity": "WARN",
+   "detail": "0.001% NaN/inf cells; negative time columns: ['Flow IAT Min', 'Fwd IAT Min', 'Bwd IAT Min']"
+  },
+  {
+   "code": "D4",
+   "check": "Constant columns",
+   "value": 2,
+   "severity": "WARN",
+   "detail": "Active Std, Idle Std"
+  },
+  {
+   "code": "E1",
+   "check": "Extractor timestamp bug (Idle > Duration)",
+   "value": 0.0,
+   "severity": "OK",
+   "detail": "share of rows per class: AUDIO 0%, BROWSING 0%, CHAT 0%, FILE-TRANSFER 0%"
+  },
+  {
+   "code": "E2",
+   "check": "Mixed time units",
+   "value": null,
+   "severity": "N/A",
+   "detail": "rate/count columns not available"
+  },
+  {
+   "code": "S1",
+   "check": "Single-feature predictability",
+   "value": 0.402,
+   "severity": "OK",
+   "detail": "best: Fwd IAT Mean (0.402); 0 features > 0.80; chance \u2248 0.12"
+  },
+  {
+   "code": "S2",
+   "check": "Identifier predictability (ports/protocol)",
+   "value": 0.471,
+   "severity": "OK",
+   "detail": "Source Port 0.47, Destination Port 0.39, Protocol 0.06"
+  },
+  {
+   "code": "C1",
+   "check": "Label vs capture host (NMI)",
+   "value": 0.441,
+   "severity": "WARN",
+   "detail": "10 hosts"
+  },
+  {
+   "code": "C2",
+   "check": "Label vs capture day (NMI)",
+   "value": null,
+   "severity": "N/A",
+   "detail": "no timestamps released"
+  },
+  {
+   "code": "C3",
+   "check": "Host recoverable inside a class",
+   "value": 0.994,
+   "severity": "FAIL",
+   "detail": "CHAT: 0.75 over 3 hosts; VIDEO: 0.98 over 2 hosts; VOIP: 0.99 over 2 hosts"
+  }
+ ],
+ "top_single_features": {
+  "Fwd IAT Mean": 0.402,
+  "Flow Packets/s": 0.393,
+  "Bwd IAT Min": 0.392,
+  "Flow IAT Mean": 0.388,
+  "Flow Bytes/s": 0.382,
+  "Bwd IAT Mean": 0.382,
+  "Flow IAT Min": 0.327,
+  "Fwd IAT Min": 0.324,
+  "Flow IAT Std": 0.31,
+  "Fwd IAT Max": 0.289
+ },
+ "accuracy": {
+  "as_published": 0.9288777071052945,
+  "random_clean": 0.7202655448064236,
+  "host_disjoint": 0.20259655967144866,
+  "host_disjoint_classes": 7,
+  "worst_honest": 0.20259655967144866,
+  "inflation": 0.7262811474338459
+ }
+}

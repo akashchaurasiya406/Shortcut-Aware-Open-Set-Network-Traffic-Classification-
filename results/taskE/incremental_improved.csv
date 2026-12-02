@@ -1,0 +1,121 @@
+features,new_class,k,method,new_recall,old_mean_recall,fit_seconds
+cleaned (all 75),DNS,10,retrain,0.9647,0.9988,2.8375
+cleaned (all 75),DNS,10,add_trees,0.9644,0.9979,0.2134
+cleaned (all 75),DNS,10,gated,0.9647,0.9993,0.3133
+cleaned (all 75),DNS,10,replay_rf,0.9647,0.9975,0.3637
+cleaned (all 75),DNS,50,retrain,1.0,0.9992,3.1018
+cleaned (all 75),DNS,50,add_trees,0.999,0.9993,0.1449
+cleaned (all 75),DNS,50,gated,0.999,0.9993,0.295
+cleaned (all 75),DNS,50,replay_rf,1.0,0.9979,0.2784
+cleaned (all 75),DNS,100,retrain,0.9997,0.9992,2.214
+cleaned (all 75),DNS,100,add_trees,0.9986,0.9992,0.1943
+cleaned (all 75),DNS,100,gated,0.999,0.9993,0.2744
+cleaned (all 75),DNS,100,replay_rf,1.0,0.9977,0.3047
+cleaned (all 75),FTP,10,retrain,0.9941,0.9981,2.5191
+cleaned (all 75),FTP,10,add_trees,0.7002,0.9988,0.1547
+cleaned (all 75),FTP,10,gated,0.9972,0.9994,0.2383
+cleaned (all 75),FTP,10,replay_rf,0.9994,0.9966,0.2512
+cleaned (all 75),FTP,50,retrain,0.9924,0.9975,1.9338
+cleaned (all 75),FTP,50,add_trees,0.9547,0.9989,0.1295
+cleaned (all 75),FTP,50,gated,0.9995,0.9994,0.2283
+cleaned (all 75),FTP,50,replay_rf,0.9996,0.9979,0.2503
+cleaned (all 75),FTP,100,retrain,0.9893,0.9994,2.1488
+cleaned (all 75),FTP,100,add_trees,0.9477,0.9988,0.1248
+cleaned (all 75),FTP,100,gated,0.9992,0.9994,0.2394
+cleaned (all 75),FTP,100,replay_rf,0.9997,0.9966,0.2467
+cleaned (all 75),HTTPS,10,retrain,0.7609,0.9998,1.5829
+cleaned (all 75),HTTPS,10,add_trees,0.2021,0.9997,0.1571
+cleaned (all 75),HTTPS,10,gated,0.8826,0.9997,0.229
+cleaned (all 75),HTTPS,10,replay_rf,0.9087,0.9977,0.2518
+cleaned (all 75),HTTPS,50,retrain,0.9544,0.9998,1.3364
+cleaned (all 75),HTTPS,50,add_trees,0.8409,0.9998,0.133
+cleaned (all 75),HTTPS,50,gated,0.9648,0.9976,0.2262
+cleaned (all 75),HTTPS,50,replay_rf,0.9883,0.9975,0.2491
+cleaned (all 75),HTTPS,100,retrain,0.9773,0.9998,1.3692
+cleaned (all 75),HTTPS,100,add_trees,0.9384,0.9997,0.1282
+cleaned (all 75),HTTPS,100,gated,0.9884,0.9992,0.241
+cleaned (all 75),HTTPS,100,replay_rf,0.9874,0.9969,0.2658
+cleaned (all 75),SSH,10,retrain,0.9996,0.9997,3.2758
+cleaned (all 75),SSH,10,add_trees,0.0,0.9994,0.3375
+cleaned (all 75),SSH,10,gated,0.9996,0.9996,0.3647
+cleaned (all 75),SSH,10,replay_rf,0.9996,0.9964,0.3341
+cleaned (all 75),SSH,50,retrain,0.9996,0.9996,1.9107
+cleaned (all 75),SSH,50,add_trees,0.961,0.9994,0.1814
+cleaned (all 75),SSH,50,gated,0.9996,0.9996,0.2638
+cleaned (all 75),SSH,50,replay_rf,0.9996,0.9964,0.3099
+cleaned (all 75),SSH,100,retrain,0.9995,0.9996,2.149
+cleaned (all 75),SSH,100,add_trees,0.9573,0.9994,0.1584
+cleaned (all 75),SSH,100,gated,0.9996,0.9995,0.2297
+cleaned (all 75),SSH,100,replay_rf,0.9996,0.9963,0.2459
+cleaned (all 75),VPN,10,retrain,0.4532,0.9997,1.8284
+cleaned (all 75),VPN,10,add_trees,0.0333,0.9984,0.132
+cleaned (all 75),VPN,10,gated,0.9952,0.9993,0.2235
+cleaned (all 75),VPN,10,replay_rf,0.9967,0.9972,0.2405
+cleaned (all 75),VPN,50,retrain,0.9609,0.9998,1.7473
+cleaned (all 75),VPN,50,add_trees,0.0411,0.9985,0.1298
+cleaned (all 75),VPN,50,gated,0.9952,0.9993,0.2271
+cleaned (all 75),VPN,50,replay_rf,0.9966,0.997,0.239
+cleaned (all 75),VPN,100,retrain,0.9584,0.9998,1.8783
+cleaned (all 75),VPN,100,add_trees,0.0433,0.9981,0.1484
+cleaned (all 75),VPN,100,gated,0.9952,0.9993,0.2492
+cleaned (all 75),VPN,100,replay_rf,0.997,0.9967,0.2874
+invariant,DNS,10,retrain,1.0,0.998,1.8279
+invariant,DNS,10,add_trees,0.9644,0.9984,0.1318
+invariant,DNS,10,gated,0.9996,0.9982,0.2364
+invariant,DNS,10,replay_rf,1.0,0.9963,0.242
+invariant,DNS,50,retrain,1.0,0.998,1.465
+invariant,DNS,50,add_trees,0.9986,0.9978,0.1219
+invariant,DNS,50,gated,1.0,0.9982,0.233
+invariant,DNS,50,replay_rf,1.0,0.9945,0.2465
+invariant,DNS,100,retrain,1.0,0.998,1.297
+invariant,DNS,100,add_trees,0.9986,0.9977,0.1214
+invariant,DNS,100,gated,1.0,0.9982,0.2483
+invariant,DNS,100,replay_rf,1.0,0.9953,0.2536
+invariant,FTP,10,retrain,0.9739,0.9991,1.1752
+invariant,FTP,10,add_trees,0.5821,0.9978,0.1217
+invariant,FTP,10,gated,0.9903,0.9975,0.2214
+invariant,FTP,10,replay_rf,0.9968,0.9966,0.2406
+invariant,FTP,50,retrain,0.9918,0.9989,1.3855
+invariant,FTP,50,add_trees,0.8531,0.9982,0.1451
+invariant,FTP,50,gated,0.992,0.9975,0.2322
+invariant,FTP,50,replay_rf,0.9982,0.9973,0.2499
+invariant,FTP,100,retrain,0.9919,0.999,1.1493
+invariant,FTP,100,add_trees,0.9397,0.9978,0.1276
+invariant,FTP,100,gated,0.9923,0.9975,0.2234
+invariant,FTP,100,replay_rf,0.9994,0.9966,0.2682
+invariant,HTTPS,10,retrain,0.8387,0.9998,1.1308
+invariant,HTTPS,10,add_trees,0.3409,0.9998,0.1521
+invariant,HTTPS,10,gated,0.7292,0.9998,0.2557
+invariant,HTTPS,10,replay_rf,0.9403,0.9994,0.2862
+invariant,HTTPS,50,retrain,0.9634,0.9998,1.0158
+invariant,HTTPS,50,add_trees,0.8898,0.9997,0.1509
+invariant,HTTPS,50,gated,0.9918,0.9995,0.2554
+invariant,HTTPS,50,replay_rf,0.9859,0.9994,0.306
+invariant,HTTPS,100,retrain,0.981,0.9998,1.1576
+invariant,HTTPS,100,add_trees,0.8098,0.9997,0.2372
+invariant,HTTPS,100,gated,0.9912,0.9994,0.2961
+invariant,HTTPS,100,replay_rf,0.9909,0.9994,0.2629
+invariant,SSH,10,retrain,0.9996,0.9994,2.1767
+invariant,SSH,10,add_trees,0.0679,0.9992,0.1595
+invariant,SSH,10,gated,0.9996,0.9982,0.3302
+invariant,SSH,10,replay_rf,0.9998,0.9962,0.2673
+invariant,SSH,50,retrain,0.9996,0.9994,1.487
+invariant,SSH,50,add_trees,0.0789,0.9992,0.1508
+invariant,SSH,50,gated,0.9996,0.9994,0.2274
+invariant,SSH,50,replay_rf,0.9998,0.9957,0.2333
+invariant,SSH,100,retrain,0.9996,0.9995,1.1731
+invariant,SSH,100,add_trees,0.1218,0.9992,0.1297
+invariant,SSH,100,gated,0.9996,0.9995,0.2277
+invariant,SSH,100,replay_rf,0.9998,0.9948,0.2386
+invariant,VPN,10,retrain,0.332,0.9998,1.5267
+invariant,VPN,10,add_trees,0.0217,0.9995,0.1476
+invariant,VPN,10,gated,0.9952,0.9992,0.249
+invariant,VPN,10,replay_rf,0.9966,0.9955,0.2548
+invariant,VPN,50,retrain,0.8376,0.9997,1.2697
+invariant,VPN,50,add_trees,0.0351,0.9998,0.1377
+invariant,VPN,50,gated,0.9979,0.9989,0.2198
+invariant,VPN,50,replay_rf,0.998,0.9962,0.2338
+invariant,VPN,100,retrain,0.9124,0.9997,1.2381
+invariant,VPN,100,add_trees,0.0436,0.9986,0.1313
+invariant,VPN,100,gated,0.9952,0.9991,0.2237
+invariant,VPN,100,replay_rf,0.9966,0.9962,0.2536

@@ -1,0 +1,54 @@
+cleaned (all 75)   unknown=DNS    AUROC maxprob=1.000 iforest=0.809 knn_dist=0.999
+cleaned (all 75)   unknown=FTP    AUROC maxprob=0.986 iforest=0.955 knn_dist=0.991
+cleaned (all 75)   unknown=HTTPS  AUROC maxprob=1.000 iforest=0.960 knn_dist=0.998
+cleaned (all 75)   unknown=SSH    AUROC maxprob=0.986 iforest=0.896 knn_dist=0.958
+cleaned (all 75)   unknown=VPN    AUROC maxprob=0.517 iforest=0.843 knn_dist=0.890
+cleaned (all 75)   unknown=other  AUROC maxprob=1.000 iforest=0.949 knn_dist=1.000
+invariant          unknown=DNS    AUROC maxprob=0.999 iforest=0.951 knn_dist=1.000
+invariant          unknown=FTP    AUROC maxprob=0.988 iforest=0.878 knn_dist=0.968
+invariant          unknown=HTTPS  AUROC maxprob=1.000 iforest=0.945 knn_dist=0.996
+invariant          unknown=SSH    AUROC maxprob=0.991 iforest=0.901 knn_dist=0.968
+invariant          unknown=VPN    AUROC maxprob=0.523 iforest=0.945 knn_dist=0.899
+invariant          unknown=other  AUROC maxprob=0.999 iforest=0.988 knn_dist=1.000
+
+Phase 7 - open-set, averaged over the 6 held-out classes:
+                           auroc  unknown_detected@95known  known_kept
+features         method                                               
+cleaned (all 75) iforest   0.902                     0.174       0.968
+                 knn_dist  0.973                     0.839       0.945
+                 maxprob   0.915                     0.842       0.978
+invariant        iforest   0.935                     0.522       0.952
+                 knn_dist  0.972                     0.819       0.952
+                 maxprob   0.917                     0.845       0.978
+
+Phase 7 - AUROC per held-out class (invariant features):
+method   iforest  knn_dist  maxprob
+unknown                            
+DNS        0.951     1.000    0.999
+FTP        0.878     0.968    0.988
+HTTPS      0.945     0.996    1.000
+SSH        0.901     0.968    0.991
+VPN        0.945     0.899    0.523
+other      0.988     1.000    0.999
+
+Phase 8 - incremental learning, averaged over the 6 new classes:
+                                new_recall  old_mean_recall
+features         method    k                               
+cleaned (all 75) add_trees 10        0.335            0.999
+                           50        0.771            0.999
+                           100       0.792            0.999
+                 prototype 10        0.635            0.703
+                           50        0.695            0.703
+                           100       0.690            0.703
+                 retrain   10        0.825            0.999
+                           50        0.983            0.999
+                           100       0.989            0.999
+invariant        add_trees 10        0.281            0.999
+                           50        0.751            0.999
+                           100       0.771            0.999
+                 prototype 10        0.672            0.699
+                           50        0.744            0.702
+                           100       0.649            0.702
+                 retrain   10        0.856            0.999
+                           50        0.966            0.999
+                           100       0.978            0.999

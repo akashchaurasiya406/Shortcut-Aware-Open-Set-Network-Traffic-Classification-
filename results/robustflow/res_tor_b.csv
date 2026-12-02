@@ -1,0 +1,13 @@
+id,dataset,task,split,variant,macro_f1,bal_acc,classes,info
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),random_clean,standard,0.9374944615593965,0.9264108464410558,8,
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),random_clean,R1,0.72267684880654,0.7067495762446538,8,
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),random_clean,R1+W,0.7253260025744357,0.7098077991243066,8,
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),random_clean,R1+P,0.7730536127627683,0.7533221982055436,8,
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),random_clean,R1+W+P,0.7744015662690032,0.757297488298845,8,
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),random_clean,select,0.7744015662690032,0.757297488298845,8,"R1+W+P (R1 0.327, R1+W 0.352, R1+P 0.350, R1+W+P 0.368)"
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),host_disjoint,standard,0.08933424895835551,0.09249467248784997,7,
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),host_disjoint,R1,0.20273098383790739,0.292682791730106,7,
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),host_disjoint,R1+W,0.20981472779287078,0.3036647949050351,7,
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),host_disjoint,R1+P,0.20875914934513026,0.29769536883557635,7,
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),host_disjoint,R1+W+P,0.2110730777200529,0.3101842768619903,7,
+tor_b,ISCX-Tor2016,8 Tor application categories (scenario B),host_disjoint,select,0.20875914934513026,0.29769536883557635,7,"R1+P (R1 0.200, R1+W 0.450, R1+P 0.583, R1+W+P 0.583)"

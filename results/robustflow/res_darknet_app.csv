@@ -1,0 +1,19 @@
+id,dataset,task,split,variant,macro_f1,bal_acc,classes,info
+darknet_app,CIC-Darknet2020,8 application categories,random_clean,standard,0.7931452666939476,0.7916304097978358,8,
+darknet_app,CIC-Darknet2020,8 application categories,random_clean,R1,0.751904867716457,0.7529382037690102,8,
+darknet_app,CIC-Darknet2020,8 application categories,random_clean,R1+W,0.7495316524239954,0.745585077503379,8,
+darknet_app,CIC-Darknet2020,8 application categories,random_clean,R1+P,0.771339778757445,0.7725170786001165,8,
+darknet_app,CIC-Darknet2020,8 application categories,random_clean,R1+W+P,0.7690541095648934,0.7653339573318791,8,
+darknet_app,CIC-Darknet2020,8 application categories,random_clean,select,0.771339778757445,0.7725170786001165,8,"R1+P (R1 0.535, R1+W 0.522, R1+P 0.591, R1+W+P 0.586)"
+darknet_app,CIC-Darknet2020,8 application categories,host_disjoint,standard,0.5435725255306496,0.5781084517046442,8,
+darknet_app,CIC-Darknet2020,8 application categories,host_disjoint,R1,0.4748949263216228,0.49549167120676474,8,
+darknet_app,CIC-Darknet2020,8 application categories,host_disjoint,R1+W,0.4666243233200021,0.5010230787266868,8,
+darknet_app,CIC-Darknet2020,8 application categories,host_disjoint,R1+P,0.5475309445514691,0.5770596678321657,8,
+darknet_app,CIC-Darknet2020,8 application categories,host_disjoint,R1+W+P,0.5356388815702933,0.5736648714207617,8,
+darknet_app,CIC-Darknet2020,8 application categories,host_disjoint,select,0.5475309445514691,0.5770596678321657,8,"R1+P (R1 0.445, R1+W 0.455, R1+P 0.542, R1+W+P 0.521)"
+darknet_app,CIC-Darknet2020,8 application categories,time_forward,standard,0.4935813884043322,0.4857547314548272,8,
+darknet_app,CIC-Darknet2020,8 application categories,time_forward,R1,0.49862936895881127,0.49926038936245487,8,
+darknet_app,CIC-Darknet2020,8 application categories,time_forward,R1+W,0.5020567424388647,0.5007854949759194,8,
+darknet_app,CIC-Darknet2020,8 application categories,time_forward,R1+P,0.538817088542023,0.5443314431190853,8,
+darknet_app,CIC-Darknet2020,8 application categories,time_forward,R1+W+P,0.535836075923422,0.5347825941142701,8,
+darknet_app,CIC-Darknet2020,8 application categories,time_forward,select,0.535836075923422,0.5347825941142701,8,"R1+W+P (R1 0.566, R1+W 0.559, R1+P 0.608, R1+W+P 0.608)"

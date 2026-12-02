@@ -1,0 +1,123 @@
+RESULTS WITH vs WITHOUT the 'other' class (option b)
+Metric: mean per-class recall unless stated. Higher is better.
+
+Phase 2 - Random Forest, random 70/30 split (macro-F1)
+                                with other without other
+                                  macro_f1      macro_f1
+setting                                                 
+clean, flagged features removed        1.0           1.0
+clean, no IP/port/time                 1.0           1.0
+raw, no IP/port/time                   1.0           1.0
+raw, with ports+protocol               1.0           1.0
+
+Phase 3 - Random Forest recall per class and split
+        with other                                     without other                                    
+      random_split time_forward unseen_day unseen_host  random_split time_forward unseen_day unseen_host
+class                                                                                                   
+DNS          1.000        1.000        1.0         NaN         1.000        1.000        1.0         NaN
+FTP          1.000        1.000        NaN       1.000         1.000        1.000        NaN       1.000
+HTTPS        0.999        0.998        1.0       0.854         0.999        1.000        1.0       0.853
+SSH          1.000        1.000        1.0       0.970         1.000        1.000        1.0       0.970
+VPN          1.000        0.999        NaN         NaN         1.000        0.999        NaN         NaN
+other        1.000        1.000        1.0       0.881           NaN          NaN        NaN         NaN
+
+Phase 3b - cross-dataset (mean recall)
+                                with other               without other              
+                             Darknet->ours ours->Darknet Darknet->ours ours->Darknet
+features              model                                                         
+cleaned (all 75)      HistGB         0.526         0.005         0.526         0.393
+                      RF             0.502         0.000         0.502         0.415
+cleaned - init window HistGB         0.534         0.004         0.534         0.440
+                      RF             0.527         0.001         0.527         0.420
+invariant             HistGB         0.577         0.003         0.577         0.422
+                      RF             0.573         0.004         0.573         0.422
+
+Phase 3b - ours -> Darknet recall per class
+                             with other                         without other                            
+                                    DNS  FTP  HTTPS  SSH    VPN           DNS    FTP  HTTPS    SSH    VPN
+features              model                                                                              
+cleaned (all 75)      HistGB      0.011  0.0  0.000  0.0  0.012           1.0  0.000  0.608  0.147  0.210
+                      RF          0.002  0.0  0.000  0.0  0.000           1.0  0.000  0.932  0.119  0.023
+cleaned - init window HistGB      0.012  0.0  0.005  0.0  0.006           1.0  0.219  0.565  0.165  0.252
+                      RF          0.003  0.0  0.000  0.0  0.000           1.0  0.000  0.914  0.119  0.066
+invariant             HistGB      0.013  0.0  0.001  0.0  0.000           1.0  0.021  0.892  0.110  0.089
+                      RF          0.022  0.0  0.000  0.0  0.000           1.0  0.000  0.895  0.138  0.075
+
+Phase 3b - open-set, Darknet Tor as unknown (AUROC)
+                                       with other      without other
+                               auroc_tor_vs_known auroc_tor_vs_known
+features              method                                        
+cleaned - init window iforest               0.879              0.871
+                      knn_dist              0.350              0.417
+                      maxprob               0.316              0.572
+invariant             iforest               0.730              0.692
+                      knn_dist              0.328              0.163
+                      maxprob               0.418              0.632
+
+Phase 6 - models x feature sets x splits
+                              with other without other
+                             unseen_host   unseen_host
+features              model                           
+cleaned (all 75)      HistGB       0.698         0.650
+                      MLP          0.965         0.963
+                      RF           0.926         0.941
+                      kNN          0.860         0.842
+cleaned - init window HistGB       0.675         0.626
+                      MLP          0.953         0.634
+                      RF           0.970         0.965
+                      kNN          0.763         0.684
+invariant             HistGB       0.900         0.874
+                      MLP          0.669         0.567
+                      RF           0.913         0.926
+                      kNN          0.668         0.575
+
+Phase 6 - worst environment split
+                                  with other   without other
+                             worst_env_split worst_env_split
+features              model                                 
+cleaned (all 75)      HistGB           0.698           0.650
+                      MLP              0.965           0.963
+                      RF               0.926           0.941
+                      kNN              0.860           0.842
+cleaned - init window HistGB           0.675           0.626
+                      MLP              0.953           0.634
+                      RF               0.970           0.965
+                      kNN              0.763           0.684
+invariant             HistGB           0.900           0.874
+                      MLP              0.669           0.567
+                      RF               0.913           0.926
+                      kNN              0.668           0.575
+
+Phase 7 - open-set AUROC (mean over held-out classes)
+                          with other without other
+                               auroc         auroc
+features         method                           
+cleaned (all 75) iforest       0.902         0.939
+                 knn_dist      0.973         0.884
+                 maxprob       0.915         0.899
+invariant        iforest       0.935         0.969
+                 knn_dist      0.972         0.875
+                 maxprob       0.917         0.814
+
+Phase 8 - incremental: recall on the NEW class
+                               with other without other
+                               new_recall    new_recall
+features         method    k                           
+cleaned (all 75) add_trees 10       0.335         0.380
+                           50       0.771         0.759
+                           100      0.792         0.777
+                 prototype 10       0.635         0.695
+                           50       0.695         0.755
+                           100      0.690         0.747
+                 retrain   10       0.825         0.834
+                           50       0.983         0.981
+                           100      0.989         0.985
+invariant        add_trees 10       0.281         0.395
+                           50       0.751         0.571
+                           100      0.771         0.583
+                 prototype 10       0.672         0.929
+                           50       0.744         0.754
+                           100      0.649         0.751
+                 retrain   10       0.856         0.829
+                           50       0.966         0.958
+                           100      0.978         0.977

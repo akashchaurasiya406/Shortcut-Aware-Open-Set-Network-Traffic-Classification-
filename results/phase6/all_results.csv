@@ -1,0 +1,49 @@
+features,n_feat,model,split,mean_recall,DNS,FTP,HTTPS,SSH,VPN,other
+cleaned (all 75),75,RF,random_split,0.9997,1.0,1.0,0.999,0.9999,0.9996,0.9997
+cleaned (all 75),75,RF,time_forward,0.9996,1.0,0.9999,0.9982,0.9999,0.9994,1.0
+cleaned (all 75),75,RF,unseen_host,0.9264,,1.0,0.8538,0.9702,,0.8814
+cleaned (all 75),75,RF,unseen_day,0.9999,1.0,,0.9997,0.9999,,1.0
+cleaned (all 75),75,HistGB,random_split,0.9997,1.0,0.9999,0.9988,0.9999,0.9998,0.9997
+cleaned (all 75),75,HistGB,time_forward,0.9996,0.9999,0.9999,0.9988,0.9999,0.999,1.0
+cleaned (all 75),75,HistGB,unseen_host,0.6982,,1.0,0.902,0.017,,0.8738
+cleaned (all 75),75,HistGB,unseen_day,0.9998,1.0,,0.9993,0.9999,,1.0
+cleaned (all 75),75,kNN,random_split,0.999,0.9998,0.9999,0.9967,0.9988,0.9992,0.9997
+cleaned (all 75),75,kNN,time_forward,0.998,0.9999,0.9996,0.9933,0.9998,0.9984,0.9969
+cleaned (all 75),75,kNN,unseen_host,0.8601,,0.535,0.9664,0.9702,,0.9687
+cleaned (all 75),75,kNN,unseen_day,0.9987,0.9998,,0.9957,0.9995,,1.0
+cleaned (all 75),75,MLP,random_split,0.999,1.0,0.9999,0.9965,0.9993,0.999,0.9997
+cleaned (all 75),75,MLP,time_forward,0.9991,1.0,0.9996,0.9997,0.9997,0.9962,0.9997
+cleaned (all 75),75,MLP,unseen_host,0.9648,,0.9534,0.9358,0.9723,,0.9977
+cleaned (all 75),75,MLP,unseen_day,0.9994,1.0,,0.998,0.9997,,1.0
+cleaned - init window,73,RF,random_split,0.9997,1.0,1.0,0.9989,0.9999,0.9997,1.0
+cleaned - init window,73,RF,time_forward,0.9998,1.0,0.9999,0.9995,0.9999,0.9994,1.0
+cleaned - init window,73,RF,unseen_host,0.9696,,1.0,0.9301,0.9702,,0.978
+cleaned - init window,73,RF,unseen_day,0.9999,1.0,,0.9996,0.9999,,1.0
+cleaned - init window,73,HistGB,random_split,0.9997,1.0,1.0,0.9988,0.9999,0.9998,0.9997
+cleaned - init window,73,HistGB,time_forward,0.9996,0.9999,0.9998,0.9984,0.9999,0.9994,1.0
+cleaned - init window,73,HistGB,unseen_host,0.675,,0.9198,0.8959,0.0106,,0.8738
+cleaned - init window,73,HistGB,unseen_day,0.9998,1.0,,0.9992,0.9999,,1.0
+cleaned - init window,73,kNN,random_split,0.999,0.9998,0.9996,0.9969,0.9988,0.9992,0.9997
+cleaned - init window,73,kNN,time_forward,0.9985,0.9999,0.9996,0.9963,0.9998,0.9984,0.9969
+cleaned - init window,73,kNN,unseen_host,0.7631,,0.1324,0.9673,0.9702,,0.9826
+cleaned - init window,73,kNN,unseen_day,0.9989,0.9998,,0.9962,0.9995,,1.0
+cleaned - init window,73,MLP,random_split,0.9993,1.0,0.9998,0.9985,0.9996,0.9984,0.9994
+cleaned - init window,73,MLP,time_forward,0.9992,1.0,0.9996,0.9999,0.9997,0.9962,1.0
+cleaned - init window,73,MLP,unseen_host,0.9526,,0.9208,0.934,0.9723,,0.9831
+cleaned - init window,73,MLP,unseen_day,0.9994,1.0,,0.9979,0.9997,,1.0
+invariant,40,RF,random_split,0.9998,1.0,1.0,0.999,0.9999,0.9996,1.0
+invariant,40,RF,time_forward,0.9998,1.0,0.9998,0.9997,0.9999,0.9992,1.0
+invariant,40,RF,unseen_host,0.9133,,0.998,0.8117,0.9702,,0.8732
+invariant,40,RF,unseen_day,0.9999,1.0,,0.9996,0.9999,,1.0
+invariant,40,HistGB,random_split,0.9998,1.0,1.0,0.9989,0.9998,0.9998,1.0
+invariant,40,HistGB,time_forward,0.9993,0.9999,0.9998,0.9981,1.0,0.9994,0.9987
+invariant,40,HistGB,unseen_host,0.8995,,0.9846,0.7707,0.9702,,0.8725
+invariant,40,HistGB,unseen_day,0.9993,1.0,,0.9974,0.9999,,1.0
+invariant,40,kNN,random_split,0.999,1.0,0.9996,0.9978,0.9988,0.9992,0.9987
+invariant,40,kNN,time_forward,0.9976,1.0,0.9992,0.991,0.9998,0.9984,0.9972
+invariant,40,kNN,unseen_host,0.6676,,0.0,0.8496,0.966,,0.8547
+invariant,40,kNN,unseen_day,0.9989,1.0,,0.996,0.9995,,1.0
+invariant,40,MLP,random_split,0.9985,1.0,0.9999,0.9954,0.9989,0.9987,0.9984
+invariant,40,MLP,time_forward,0.9995,1.0,0.9996,0.9989,0.9999,0.9987,1.0
+invariant,40,MLP,unseen_host,0.6691,,0.0,0.8312,0.9723,,0.8731
+invariant,40,MLP,unseen_day,0.9999,1.0,,0.9996,0.9998,,1.0

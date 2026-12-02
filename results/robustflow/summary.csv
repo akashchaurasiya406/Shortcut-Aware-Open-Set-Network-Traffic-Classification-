@@ -1,0 +1,27 @@
+dataset,task,split,standard,R1,R1+W,R1+P,R1+W+P,select,select - standard
+CIC-Darknet2020,8 application categories,host_disjoint,0.544,0.475,0.467,0.548,0.536,0.548,0.004
+CIC-Darknet2020,8 application categories,random_clean,0.793,0.752,0.75,0.771,0.769,0.771,-0.022
+CIC-Darknet2020,8 application categories,time_forward,0.494,0.499,0.502,0.539,0.536,0.536,0.042
+CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,host_disjoint,0.64,0.851,0.863,0.851,0.863,0.851,0.211
+CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,random_clean,0.949,0.943,0.942,0.944,0.942,0.944,-0.005
+CIC-Darknet2020,Tor / Non-Tor / VPN / NonVPN,time_forward,0.897,0.886,0.893,0.883,0.896,0.896,-0.001
+CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,host_disjoint,0.854,0.856,0.855,0.856,0.855,0.856,0.001
+CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,random_clean,0.995,0.994,0.994,0.994,0.994,0.994,-0.0
+CIRA-CIC-DoHBrw-2020,DoH vs non-DoH,time_forward,0.995,0.994,0.993,0.994,0.993,0.994,-0.001
+CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,host_disjoint,0.998,0.998,0.998,0.998,0.998,0.998,0.001
+CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,random_clean,0.999,0.999,0.999,0.999,0.999,0.999,0.0
+CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,time_forward,0.962,0.971,0.941,0.971,0.941,0.941,-0.021
+ISCX VPN-nonVPN 2016,"7 application categories (scenario B, 15 s)",random_clean,0.874,0.873,0.873,,,0.873,-0.002
+ISCX-Tor2016,8 Tor application categories (scenario B),host_disjoint,0.089,0.203,0.21,0.209,0.211,0.209,0.119
+ISCX-Tor2016,8 Tor application categories (scenario B),random_clean,0.937,0.723,0.725,0.773,0.774,0.774,-0.163
+ISCX-Tor2016,Tor vs non-Tor (scenario A),host_disjoint,0.404,0.785,0.85,0.922,0.935,0.785,0.38
+ISCX-Tor2016,Tor vs non-Tor (scenario A),random_clean,0.988,0.978,0.977,0.983,0.983,0.983,-0.005
+Own dataset (case study),6 protocol classes,host_disjoint,0.824,0.716,0.763,0.783,0.817,0.783,-0.041
+Own dataset (case study),6 protocol classes,random_clean,1.0,1.0,1.0,1.0,1.0,1.0,-0.0
+Own dataset (case study),6 protocol classes,time_forward,1.0,1.0,0.999,1.0,1.0,1.0,-0.0
+VNAT (MIT Lincoln Lab),5 application categories,host_disjoint,0.714,0.784,0.778,0.714,0.78,0.78,0.065
+VNAT (MIT Lincoln Lab),5 application categories,random_clean,0.997,0.997,0.997,0.997,0.997,0.997,-0.0
+VNAT (MIT Lincoln Lab),5 application categories,time_forward,0.994,0.989,0.99,0.995,0.996,0.996,0.001
+VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],host_disjoint,0.715,0.773,0.713,0.782,0.72,0.782,0.068
+VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],random_clean,0.998,0.996,0.997,0.998,0.998,0.998,0.0
+VNAT (MIT Lincoln Lab),5 application categories [no first-10 packets],time_forward,0.995,0.992,0.996,0.995,0.997,0.995,-0.0

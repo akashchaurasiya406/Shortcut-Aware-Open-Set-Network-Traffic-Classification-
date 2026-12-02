@@ -1,0 +1,32 @@
+
+=== cleaned (all 75): top 12 features by mean |SHAP| ===
+                          DNS     FTP   HTTPS     SSH     VPN  overall
+Fwd Packet Length Max  0.0103  0.0298  0.0526  0.1072  0.0147   0.0429
+Bwd Packet Length Min  0.0241  0.0288  0.0548  0.0768  0.0114   0.0392
+FWD Init Win Bytes     0.0100  0.0678  0.0446  0.0128  0.0116   0.0293
+Fwd Header Length      0.0558  0.0098  0.0232  0.0109  0.0131   0.0226
+ACK Flag Count         0.0123  0.0114  0.0371  0.0055  0.0314   0.0196
+Bwd Header Length      0.0192  0.0158  0.0147  0.0160  0.0280   0.0187
+Fwd Seg Size Min       0.0447  0.0078  0.0136  0.0070  0.0162   0.0179
+Bwd Packets/s          0.0025  0.0160  0.0146  0.0046  0.0178   0.0111
+Flow IAT Mean          0.0007  0.0216  0.0195  0.0024  0.0026   0.0093
+Bwd Segment Size Avg   0.0031  0.0053  0.0076  0.0073  0.0208   0.0088
+Fwd IAT Total          0.0092  0.0126  0.0111  0.0072  0.0039   0.0088
+Down/Up Ratio          0.0038  0.0085  0.0076  0.0056  0.0185   0.0088
+Share of total |SHAP| from environment-sensitive features: 40.5%
+
+=== invariant: top 12 features by mean |SHAP| ===
+                           DNS     FTP   HTTPS     SSH     VPN  overall
+Fwd Packet Length Max   0.0078  0.0458  0.0564  0.1187  0.0194   0.0496
+Bwd Packet Length Min   0.0335  0.0294  0.0538  0.0577  0.0271   0.0403
+fwd_hdr_per_pkt         0.0823  0.0120  0.0284  0.0147  0.0271   0.0329
+PSH Flag per pkt        0.0023  0.0780  0.0486  0.0130  0.0166   0.0317
+fwd_payload_pkt_share   0.0116  0.0167  0.0505  0.0347  0.0080   0.0243
+fwd_seg_size_min        0.0544  0.0089  0.0183  0.0102  0.0171   0.0218
+ACK Flag per pkt        0.0014  0.0083  0.0458  0.0104  0.0425   0.0217
+SYN Flag per pkt        0.0047  0.0143  0.0332  0.0101  0.0441   0.0213
+bwd_hdr_per_pkt         0.0300  0.0096  0.0157  0.0125  0.0096   0.0155
+Fwd Packet Length Mean  0.0010  0.0202  0.0146  0.0169  0.0083   0.0122
+Packet Length Min       0.0182  0.0059  0.0149  0.0167  0.0047   0.0121
+Bwd Packet Length Max   0.0017  0.0144  0.0148  0.0091  0.0177   0.0115
+Share of total |SHAP| from environment-sensitive features: 0.0%

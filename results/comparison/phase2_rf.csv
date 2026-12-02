@@ -1,0 +1,7 @@
+,with other,without other
+,macro_f1,macro_f1
+setting,,
+"clean, flagged features removed",1.0,1.0
+"clean, no IP/port/time",1.0,1.0
+"raw, no IP/port/time",1.0,1.0
+"raw, with ports+protocol",1.0,1.0

@@ -1,0 +1,7 @@
+train,test,model,macro_f1,tor_recall,nontor_recall
+ISCX-Tor2016,CIC-Darknet2020,standard,0.751,0.478,0.995
+ISCX-Tor2016,CIC-Darknet2020,R1,0.647,0.438,0.982
+ISCX-Tor2016,CIC-Darknet2020,RobustFlow,0.754,0.648,0.989
+CIC-Darknet2020,ISCX-Tor2016,standard,0.427,0.007,0.884
+CIC-Darknet2020,ISCX-Tor2016,R1,0.434,0.013,0.893
+CIC-Darknet2020,ISCX-Tor2016,RobustFlow,0.596,0.344,0.852

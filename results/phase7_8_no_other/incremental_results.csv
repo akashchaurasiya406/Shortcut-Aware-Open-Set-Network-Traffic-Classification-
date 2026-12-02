@@ -1,0 +1,91 @@
+features,new_class,k,method,new_recall,old_mean_recall
+cleaned (all 75),DNS,10,retrain,0.9647,0.9988
+cleaned (all 75),DNS,10,add_trees,0.9644,0.9979
+cleaned (all 75),DNS,10,prototype,0.999,0.6788
+cleaned (all 75),DNS,50,retrain,1.0,0.9992
+cleaned (all 75),DNS,50,add_trees,0.999,0.9993
+cleaned (all 75),DNS,50,prototype,0.999,0.6788
+cleaned (all 75),DNS,100,retrain,0.9997,0.9992
+cleaned (all 75),DNS,100,add_trees,0.9986,0.9992
+cleaned (all 75),DNS,100,prototype,0.999,0.6788
+cleaned (all 75),FTP,10,retrain,0.9941,0.9981
+cleaned (all 75),FTP,10,add_trees,0.7002,0.9988
+cleaned (all 75),FTP,10,prototype,0.9996,0.6612
+cleaned (all 75),FTP,50,retrain,0.9924,0.9975
+cleaned (all 75),FTP,50,add_trees,0.9547,0.9989
+cleaned (all 75),FTP,50,prototype,0.9996,0.6756
+cleaned (all 75),FTP,100,retrain,0.9893,0.9994
+cleaned (all 75),FTP,100,add_trees,0.9477,0.9988
+cleaned (all 75),FTP,100,prototype,0.9996,0.6736
+cleaned (all 75),HTTPS,10,retrain,0.7609,0.9998
+cleaned (all 75),HTTPS,10,add_trees,0.2021,0.9997
+cleaned (all 75),HTTPS,10,prototype,0.4808,0.9991
+cleaned (all 75),HTTPS,50,retrain,0.9544,0.9998
+cleaned (all 75),HTTPS,50,add_trees,0.8409,0.9998
+cleaned (all 75),HTTPS,50,prototype,0.7776,0.7492
+cleaned (all 75),HTTPS,100,retrain,0.9773,0.9998
+cleaned (all 75),HTTPS,100,add_trees,0.9384,0.9997
+cleaned (all 75),HTTPS,100,prototype,0.7397,0.7492
+cleaned (all 75),SSH,10,retrain,0.9996,0.9997
+cleaned (all 75),SSH,10,add_trees,0.0,0.9994
+cleaned (all 75),SSH,10,prototype,0.0,0.9135
+cleaned (all 75),SSH,50,retrain,0.9996,0.9996
+cleaned (all 75),SSH,50,add_trees,0.961,0.9994
+cleaned (all 75),SSH,50,prototype,0.0,0.9135
+cleaned (all 75),SSH,100,retrain,0.9995,0.9996
+cleaned (all 75),SSH,100,add_trees,0.9573,0.9994
+cleaned (all 75),SSH,100,prototype,0.0,0.9135
+cleaned (all 75),VPN,10,retrain,0.4532,0.9997
+cleaned (all 75),VPN,10,add_trees,0.0333,0.9984
+cleaned (all 75),VPN,10,prototype,0.9979,0.6838
+cleaned (all 75),VPN,50,retrain,0.9609,0.9998
+cleaned (all 75),VPN,50,add_trees,0.0411,0.9985
+cleaned (all 75),VPN,50,prototype,0.9983,0.6838
+cleaned (all 75),VPN,100,retrain,0.9584,0.9998
+cleaned (all 75),VPN,100,add_trees,0.0433,0.9981
+cleaned (all 75),VPN,100,prototype,0.9983,0.6838
+invariant,DNS,10,retrain,1.0,0.998
+invariant,DNS,10,add_trees,0.9644,0.9984
+invariant,DNS,10,prototype,1.0,0.6864
+invariant,DNS,50,retrain,1.0,0.998
+invariant,DNS,50,add_trees,0.9986,0.9978
+invariant,DNS,50,prototype,0.9999,0.6864
+invariant,DNS,100,retrain,1.0,0.998
+invariant,DNS,100,add_trees,0.9986,0.9977
+invariant,DNS,100,prototype,0.9997,0.6864
+invariant,FTP,10,retrain,0.9739,0.9991
+invariant,FTP,10,add_trees,0.5821,0.9978
+invariant,FTP,10,prototype,0.9729,0.704
+invariant,FTP,50,retrain,0.9918,0.9989
+invariant,FTP,50,add_trees,0.8531,0.9982
+invariant,FTP,50,prototype,0.9728,0.704
+invariant,FTP,100,retrain,0.9919,0.999
+invariant,FTP,100,add_trees,0.9397,0.9978
+invariant,FTP,100,prototype,0.9924,0.7034
+invariant,HTTPS,10,retrain,0.8387,0.9998
+invariant,HTTPS,10,add_trees,0.3409,0.9998
+invariant,HTTPS,10,prototype,0.6721,0.9883
+invariant,HTTPS,50,retrain,0.9634,0.9998
+invariant,HTTPS,50,add_trees,0.8898,0.9997
+invariant,HTTPS,50,prototype,0.7999,0.7432
+invariant,HTTPS,100,retrain,0.981,0.9998
+invariant,HTTPS,100,add_trees,0.8098,0.9997
+invariant,HTTPS,100,prototype,0.7643,0.7428
+invariant,SSH,10,retrain,0.9996,0.9994
+invariant,SSH,10,add_trees,0.0679,0.9992
+invariant,SSH,10,prototype,0.9998,0.945
+invariant,SSH,50,retrain,0.9996,0.9994
+invariant,SSH,50,add_trees,0.0789,0.9992
+invariant,SSH,50,prototype,0.0,0.9461
+invariant,SSH,100,retrain,0.9996,0.9995
+invariant,SSH,100,add_trees,0.1218,0.9992
+invariant,SSH,100,prototype,0.0,0.9461
+invariant,VPN,10,retrain,0.332,0.9998
+invariant,VPN,10,add_trees,0.0217,0.9995
+invariant,VPN,10,prototype,0.9979,0.6976
+invariant,VPN,50,retrain,0.8376,0.9997
+invariant,VPN,50,add_trees,0.0351,0.9998
+invariant,VPN,50,prototype,0.9979,0.6972
+invariant,VPN,100,retrain,0.9124,0.9997
+invariant,VPN,100,add_trees,0.0436,0.9986
+invariant,VPN,100,prototype,0.9979,0.6976

@@ -1,0 +1,13 @@
+direction,features,model,mean_recall,DNS,FTP,HTTPS,SSH,VPN
+ours->Darknet,cleaned (all 75),RF,0.0004,0.002,0.0,0.0,0.0,0.0
+Darknet->ours,cleaned (all 75),RF,0.5024,0.9946,0.0,0.5217,0.0,0.9958
+ours->Darknet,cleaned (all 75),HistGB,0.0046,0.0111,0.0,0.0002,0.0,0.0119
+Darknet->ours,cleaned (all 75),HistGB,0.5265,0.9639,0.0,0.6836,0.0116,0.9733
+ours->Darknet,cleaned - init window,RF,0.0007,0.0034,0.0,0.0,0.0,0.0
+Darknet->ours,cleaned - init window,RF,0.5269,0.994,0.0,0.641,0.0,0.9993
+ours->Darknet,cleaned - init window,HistGB,0.0044,0.0117,0.0,0.0047,0.0,0.0058
+Darknet->ours,cleaned - init window,HistGB,0.5341,0.9637,0.0,0.7031,0.0106,0.9933
+ours->Darknet,invariant,RF,0.0044,0.0218,0.0,0.0,0.0,0.0
+Darknet->ours,invariant,RF,0.5728,0.9948,0.0,0.8699,0.0,0.9994
+ours->Darknet,invariant,HistGB,0.0027,0.0128,0.0,0.0008,0.0,0.0001
+Darknet->ours,invariant,HistGB,0.5769,0.9932,0.0,0.8911,0.0012,0.9991

@@ -1,0 +1,19 @@
+id,dataset,task,split,variant,macro_f1,bal_acc,classes,info
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,random_clean,standard,0.9989088352430502,0.9990568179507857,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,random_clean,R1,0.9991961268083748,0.9994330355025061,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,random_clean,R1+W,0.99913896234947,0.9995238950424672,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,random_clean,R1+P,0.9991961268083748,0.9994330355025061,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,random_clean,R1+W+P,0.99913896234947,0.9995238950424672,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,random_clean,select,0.9991961268083748,0.9994330355025061,2,"R1 (R1 0.959, R1+W 0.950, R1+P 0.959, R1+W+P 0.950)"
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,host_disjoint,standard,0.9975907021412287,0.9975907021412287,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,host_disjoint,R1,0.9978575623945329,0.9976624948040185,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,host_disjoint,R1+W,0.9982596105773178,0.9981619979967951,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,host_disjoint,R1+P,0.9978575623945329,0.9976624948040185,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,host_disjoint,R1+W+P,0.9982596105773178,0.9981619979967951,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,host_disjoint,select,0.9982596105773178,0.9981619979967951,2,"R1+W (R1 0.985, R1+W 0.994, R1+P 0.985, R1+W+P 0.994)"
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,time_forward,standard,0.9616306991101056,0.9461881699629648,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,time_forward,R1,0.9709256633615164,0.9616587449397573,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,time_forward,R1+W,0.9411131324788687,0.9449890091122128,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,time_forward,R1+P,0.9709256633615164,0.9616587449397573,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,time_forward,R1+W+P,0.9411131324788687,0.9449890091122128,2,
+doh_l2,CIRA-CIC-DoHBrw-2020,benign vs malicious DoH,time_forward,select,0.9411131324788687,0.9449890091122128,2,"R1+W (R1 0.851, R1+W 0.993, R1+P 0.851, R1+W+P 0.993)"

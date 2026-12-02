@@ -1,0 +1,94 @@
+{
+ "dataset": "ISCX VPN-nonVPN 2016",
+ "task": "7 application categories (scenario B, 15 s)",
+ "extractor": "ISCXFlowMeter (time-based)",
+ "flows": 18758,
+ "classes": 7,
+ "features": 23,
+ "notes": [
+  "released without IPs, ports or timestamps: host and time checks impossible"
+ ],
+ "findings": [
+  {
+   "code": "D1",
+   "check": "Exact duplicate rows",
+   "value": 3.76,
+   "severity": "FAIL",
+   "detail": "3.76% of rows are exact copies"
+  },
+  {
+   "code": "D2",
+   "check": "Conflicting duplicates",
+   "value": 0.172,
+   "severity": "WARN",
+   "detail": "0.172% of distinct feature vectors carry more than one label"
+  },
+  {
+   "code": "D3",
+   "check": "Invalid values",
+   "value": 0.0,
+   "severity": "WARN",
+   "detail": "0.000% NaN/inf cells; negative time columns: ['total_fiat', 'total_biat', 'min_fiat', 'min_biat']"
+  },
+  {
+   "code": "D4",
+   "check": "Constant columns",
+   "value": 0,
+   "severity": "OK",
+   "detail": ""
+  },
+  {
+   "code": "E1",
+   "check": "Extractor timestamp bug (Idle > Duration)",
+   "value": null,
+   "severity": "N/A",
+   "detail": "columns not available"
+  },
+  {
+   "code": "E2",
+   "check": "Mixed time units",
+   "value": null,
+   "severity": "N/A",
+   "detail": "rate/count columns not available"
+  },
+  {
+   "code": "S1",
+   "check": "Single-feature predictability",
+   "value": 0.393,
+   "severity": "OK",
+   "detail": "best: max_fiat (0.393); 0 features > 0.80; chance \u2248 0.14"
+  },
+  {
+   "code": "C1",
+   "check": "Label vs capture host (NMI)",
+   "value": null,
+   "severity": "N/A",
+   "detail": "no host information released"
+  },
+  {
+   "code": "C2",
+   "check": "Label vs capture day (NMI)",
+   "value": null,
+   "severity": "N/A",
+   "detail": "no timestamps released"
+  }
+ ],
+ "top_single_features": {
+  "max_fiat": 0.393,
+  "flowBytesPerSecond": 0.373,
+  "min_fiat": 0.345,
+  "mean_flowiat": 0.337,
+  "max_biat": 0.337,
+  "std_flowiat": 0.332,
+  "max_flowiat": 0.317,
+  "mean_fiat": 0.313,
+  "mean_biat": 0.304,
+  "flowPktsPerSecond": 0.3
+ },
+ "accuracy": {
+  "as_published": 0.8634031195775134,
+  "random_clean": 0.8733932384021414,
+  "worst_honest": 0.8733932384021414,
+  "inflation": -0.00999011882462808
+ }
+}
